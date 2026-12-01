@@ -4296,12 +4296,16 @@ Object.assign(App, {
         const src = (meta.source_url || reg.url)
           ? '<a class="reg-official-link" href="' + Penetrator.esc(meta.source_url || reg.url) + '" target="_blank" rel="noopener">🔗 官方来源全文 ↗</a>' : '';
         const aiBtn = '<button type="button" class="reg-ai-btn" id="regAiExpandBtn" title="让 海云AI 拓展解读本条法规">🤖 AI 拓展解读</button>';
+        const transBtn = '<button type="button" class="reg-trans-btn" id="regTransFullBtn" title="AI 逐段精准翻译全文（中英互译 · 法规术语锁定）">🌐 翻译全文</button>' +
+          '<button type="button" class="reg-trans-btn ghost" id="regTransParaBtn" title="翻译当前光标所在段落（选中文字时优先翻译选中内容）">🌐 翻译本段</button>' +
+          '<select id="regTransLang" class="reg-trans-lang" title="翻译方向">' +
+          '<option value="auto">自动互译</option><option value="zh">译为中文</option><option value="en">译为英文</option></select>';
         reader.innerHTML =
           '<div class="reg-reader-inner">' +
           '<div class="reg-reader-head">' +
           '<div class="reg-reader-cat">' + Penetrator.esc(reg.cat || '') + '</div>' +
           '<h1 class="reg-reader-title">' + Penetrator.esc(reg.title) + '</h1>' +
-          '<div class="reg-reader-meta">' + metaLine + '</div>' + src + aiBtn +
+          '<div class="reg-reader-meta">' + metaLine + '</div>' + src + aiBtn + transBtn +
           '</div>' +
           '<div class="reg-tabs">' +
             '<button type="button" class="reg-tab active" data-tab="origin">📜 原文</button>' +
@@ -4312,6 +4316,7 @@ Object.assign(App, {
           '<div class="reg-tab-panel" id="regTabOrigin" style="display:block;">' +
             '<div class="reg-reader-body">' + bodyHtml + '</div>' +
             '<div class="reg-ai-box" id="regAiBox" style="display:none;"></div>' +
+            '<div class="reg-trans-box" id="regTransBox" style="display:none;"></div>' +
           '</div>' +
           '<div class="reg-tab-panel" id="regTabTerms" style="display:none;"></div>' +
           '<div class="reg-tab-panel" id="regTabRel" style="display:none;"></div>' +
@@ -4319,8 +4324,19 @@ Object.assign(App, {
           '</div>';
         const ab = reader.querySelector('#regAiExpandBtn');
         if (ab) ab.addEventListener('click', () => this._regAiExpand(reg));
+        const rtb = reader.querySelector('#regTransFullBtn');
+        if (rtb) rtb.addEventListener('click', () => this._regTranslate('doc'));
+        const rtp = reader.querySelector('#regTransParaBtn');
+        if (rtp) rtp.addEventListener('click', () => this._regTranslate('segment'));
         const bodyEl = reader.querySelector('#regTabOrigin .reg-reader-body');
-        if (bodyEl) this.penetrateDom(bodyEl);
+        if (bodyEl) {
+          this.penetrateDom(bodyEl);
+          // 记录最后点击的段落，供「翻译本段」定位
+          bodyEl.addEventListener('click', (e) => {
+            const p = e.target.closest && e.target.closest('p,li,h1,h2,h3,h4,blockquote');
+            if (p) this._regLastPara = (p.innerText || p.textContent || '').trim();
+          });
+        }
         // 计算徽标数量（术语 / 关系 / 产品）
         const terms = this._regFindTerms(body);
         const relArr = (globalThis.REG_RELATIONS && globalThis.REG_RELATIONS.byPath[reg.path]) || [];
@@ -4516,6 +4532,104 @@ Object.assign(App, {
     } catch (e) { return { fallback: true, error: String(e) }; }
   },
 
+  // AI 精准翻译（POST /api/translate）：mode=doc 全文 / segment 段落
+  async translateText(text, targetLang, mode, context) {
+    const url = this._apiUrl('/api/translate');
+    if (!url) return { fallback: true, error: 'no backend' };
+    try {
+      const resp = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          text: text,
+          target_lang: targetLang || 'auto',
+          mode: mode || 'doc',
+          context: context || ''
+        })
+      });
+      if (!resp.ok) {
+        const j = await resp.json().catch(() => ({}));
+        return { fallback: true, error: j.error || resp.status };
+      }
+      return await resp.json();
+    } catch (e) { return { fallback: true, error: String(e) }; }
+  },
+
+  // 法规阅读器：🌐 翻译全文 / 翻译本段
+  async _regTranslate(mode) {
+    const reader = document.getElementById('regReader');
+    if (!reader) return;
+    let box = document.getElementById('regTransBox');
+    if (!box) {
+      box = document.createElement('div');
+      box.className = 'reg-trans-box'; box.id = 'regTransBox';
+      const host = reader.querySelector('#regTabOrigin') || reader;
+      host.appendChild(box);
+    }
+    if (box.dataset.loading === '1') return;
+    const bodyEl = reader.querySelector('#regTabOrigin .reg-reader-body');
+    const langSel = document.getElementById('regTransLang');
+    const target = langSel ? langSel.value : 'auto';
+    let text = '';
+    if (mode === 'segment') {
+      const sel = window.getSelection && window.getSelection().toString().trim();
+      text = sel || this._regLastPara ||
+        (bodyEl && bodyEl.querySelector('p') ? bodyEl.querySelector('p').innerText : '') || '';
+      text = String(text).slice(0, 3000);
+    } else {
+      text = bodyEl ? (bodyEl.innerText || bodyEl.textContent || '').trim() : '';
+    }
+    if (!text) {
+      this._toast ? this._toast('未找到可翻译的正文，请先打开法规原文或选中一段文字。') : alert('未找到可翻译的正文');
+      return;
+    }
+    // 切回原文页，确保译文容器可见
+    const originTab = reader.querySelector('.reg-tab[data-tab="origin"]');
+    if (originTab) originTab.click();
+    box.dataset.loading = '1'; box.style.display = 'block';
+    box.innerHTML = '<div class="reg-trans-loading">🌐 海云AI 正在逐段精准翻译（药品法规术语锁定中）…</div>';
+    const reg = this.state.currentRegId ? (this._resolveRegId(this.state.currentRegId) || null) : null;
+    const ctx = reg ? reg.title : '';
+    try {
+      const resp = await this.translateText(text, target, mode, ctx);
+      if (resp && resp.fallback) {
+        const why = resp.error ? ('（' + Penetrator.esc(String(resp.error)) + '）') : '';
+        box.innerHTML = '<div class="reg-trans-res">⚠️ 翻译失败：当前未配置 AI 模型或调用受限' + why +
+          '。请在「AI 模型设置」中配置后重试。</div>';
+      } else if (resp && resp.segments && resp.segments.length) {
+        const dir = (resp.source_lang === 'zh' ? '中 → 英' : '英 → 中');
+        const pairs = resp.segments.map((s) =>
+          '<div class="trans-pair"><div class="trans-src">' + Penetrator.esc(s.source) + '</div>' +
+          '<div class="trans-dst">' + Penetrator.esc(s.translation) + '</div></div>').join('');
+        box.innerHTML =
+          '<div class="reg-trans-h"><b>🌐 AI 精准翻译</b>' +
+          '<span class="reg-trans-meta">' + dir + ' · ' + Penetrator.esc(resp.model || '') +
+          ' · 术语锁定 ' + (resp.terms_locked || 0) + ' 条' +
+          (resp.truncated ? ' · 超长已截断至 24000 字' : '') + '</span>' +
+          '<button type="button" class="reg-trans-copy" id="regTransCopy">复制译文</button>' +
+          '<button type="button" class="reg-trans-copy ghost" id="regTransClose">收起</button></div>' +
+          '<div class="reg-trans-list">' + pairs + '</div>';
+        const cp = box.querySelector('#regTransCopy');
+        if (cp) cp.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(resp.translation || '');
+            this._toast ? this._toast('译文已复制') : alert('译文已复制');
+          } catch (_) {
+            this._toast ? this._toast('浏览器未授权剪贴板，请手动选择译文复制') : null;
+          }
+        });
+        const cl = box.querySelector('#regTransClose');
+        if (cl) cl.addEventListener('click', () => { box.style.display = 'none'; });
+      } else {
+        box.innerHTML = '<div class="reg-trans-res">未获取到译文。</div>';
+      }
+    } catch (e) {
+      box.innerHTML = '<div class="reg-trans-res">翻译失败：' + Penetrator.esc(String(e)) + '</div>';
+    } finally {
+      box.dataset.loading = '0';
+    }
+  },
+
   // 法规阅读器中的「🤖 AI 拓展解读」
   // 结果容器：按 id 取；取不到时在原文面板/阅读器内查找，最后兜底新建。
   // 目的：杜绝「点击后无任何反应」（旧实现在找不到 #regAiBox 时静默 return）。
@@ -4600,8 +4714,11 @@ Object.assign(App, {
     const btn = document.createElement('button');
     btn.id = 'selAiBtn'; btn.className = 'sel-ai-btn'; btn.type = 'button';
     btn.textContent = '🤖 AI 解释'; btn.style.display = 'none';
-    document.body.appendChild(btn);
-    const hide = () => { btn.style.display = 'none'; };
+    const tbtn = document.createElement('button');
+    tbtn.id = 'selTransBtn'; tbtn.className = 'sel-ai-btn sel-trans-btn'; tbtn.type = 'button';
+    tbtn.textContent = '🌐 翻译'; tbtn.style.display = 'none';
+    document.body.appendChild(btn); document.body.appendChild(tbtn);
+    const hide = () => { btn.style.display = 'none'; tbtn.style.display = 'none'; };
     document.addEventListener('mouseup', (e) => {
       if (e.target.closest && e.target.closest('.sel-ai-btn')) return;
       setTimeout(() => {
@@ -4611,14 +4728,16 @@ Object.assign(App, {
         let rect = null;
         try { rect = sel.getRangeAt(0).getBoundingClientRect(); } catch (_) {}
         if (!rect || (rect.width === 0 && rect.height === 0)) { hide(); return; }
-        btn.style.display = 'block';
-        let left = rect.left + rect.width / 2 - 34;
+        btn.style.display = 'block'; tbtn.style.display = 'block';
+        let left = rect.left + rect.width / 2 - 88;
         let top = rect.top - 38;
         if (top < 8) top = rect.bottom + 8;
         if (left < 8) left = 8;
-        if (left + 88 > window.innerWidth - 8) left = window.innerWidth - 96;
+        if (left + 188 > window.innerWidth - 8) left = window.innerWidth - 196;
         btn.style.left = left + 'px'; btn.style.top = top + 'px';
+        tbtn.style.left = (left + 94) + 'px'; tbtn.style.top = top + 'px';
         btn.dataset.text = text.slice(0, 600);
+        tbtn.dataset.text = text.slice(0, 3000);
       }, 10);
     });
     document.addEventListener('mousedown', (e) => {
@@ -4637,6 +4756,44 @@ Object.assign(App, {
       } else {
         self._showSelAiPopover(text, resp && resp.explain ? resp.explain : '');
       }
+    });
+    tbtn.addEventListener('click', async () => {
+      const text = tbtn.dataset.text || ''; if (!text) return;
+      tbtn.textContent = '⏳ 翻译中…'; tbtn.disabled = true;
+      const resp = await self.translateText(text, 'auto', 'segment', '');
+      tbtn.disabled = false; tbtn.textContent = '🌐 翻译';
+      hide();
+      if (resp && resp.fallback) {
+        self._toast ? self._toast('翻译失败：未配置 AI 模型或调用受限（' + (resp.error || '') + '）') : alert('当前未配置 AI 模型');
+      } else {
+        self._showSelTransPopover(text, resp);
+      }
+    });
+  },
+
+  // 选中文字 → 翻译结果弹层（逐段对照 + 复制）
+  _showSelTransPopover(text, resp) {
+    let pop = document.getElementById('selTransPop');
+    if (!pop) { pop = document.createElement('div'); pop.id = 'selTransPop'; pop.className = 'sel-ai-pop sel-trans-pop'; document.body.appendChild(pop); }
+    const dir = (resp && resp.source_lang === 'zh' ? '中 → 英' : '英 → 中');
+    const meta = resp ? (dir + ' · ' + (resp.model || '') + ' · 术语锁定 ' + (resp.terms_locked || 0) + ' 条') : '';
+    pop.innerHTML =
+      '<div class="sel-ai-pop-h">🌐 AI 精准翻译<button type="button" class="sel-ai-pop-x" id="selTransPopX">×</button></div>' +
+      '<div class="sel-ai-pop-q">' + Penetrator.esc(text.slice(0, 140)) + '</div>' +
+      '<div class="reg-trans-meta">' + Penetrator.esc(meta) + '</div>' +
+      '<div class="trans-pair"><div class="trans-dst">' + Penetrator.esc(resp && resp.translation ? resp.translation : '（无译文）') + '</div></div>' +
+      '<button type="button" class="reg-trans-copy" id="selTransCopy">复制译文</button>';
+    pop.style.display = 'block';
+    pop.style.left = Math.max(12, window.innerWidth / 2 - 250) + 'px';
+    pop.style.top = Math.max(12, window.innerHeight / 2 - 170) + 'px';
+    const x = pop.querySelector('#selTransPopX');
+    if (x) x.addEventListener('click', () => { pop.style.display = 'none'; });
+    const cp = pop.querySelector('#selTransCopy');
+    if (cp) cp.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText((resp && resp.translation) || '');
+        this._toast ? this._toast('译文已复制') : null;
+      } catch (_) { this._toast ? this._toast('请手动选择译文复制') : null; }
     });
   },
 

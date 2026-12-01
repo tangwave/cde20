@@ -2927,6 +2927,273 @@ async def api_explain(request: Request):
     return JSONResponse({"text": text, "explain": explain, "source": "llm"})
 
 
+# ---------------------------------------------------------------- /api/translate（AI 精准翻译：中英互译，术语锁定）
+# 药品研发/注册/GxP 高频术语。翻译时作为强制对照表注入 system prompt，
+# 避免通用模型把 MAH 译成 "marketing authorization holder person"、把「有关物质」译成 "related material" 等硬伤。
+_TRANS_TERMS = {
+    "国家药品监督管理局": "National Medical Products Administration (NMPA)",
+    "国家药监局": "NMPA",
+    "药品审评中心": "Center for Drug Evaluation (CDE)",
+    "药品审核查验中心": "Center for Food and Drug Inspection (CFDI)",
+    "药品评价中心": "Center for Drug Reevaluation (CDR)",
+    "国家卫生健康委员会": "National Health Commission (NHC)",
+    "药物临床试验质量管理规范": "Good Clinical Practice (GCP)",
+    "药品生产质量管理规范": "Good Manufacturing Practice (GMP)",
+    "药物非临床研究质量管理规范": "Good Laboratory Practice (GLP)",
+    "药物警戒质量管理规范": "Good Pharmacovigilance Practice (GVP)",
+    "上市许可持有人": "Marketing Authorization Holder (MAH)",
+    "临床试验": "clinical trial",
+    "非临床研究": "nonclinical study",
+    "药品注册": "drug registration",
+    "生物等效性": "bioequivalence (BE)",
+    "说明书": "package insert (labeling)",
+    "药品标签": "drug labeling",
+    "不良反应": "adverse reaction (ADR)",
+    "严重不良事件": "serious adverse event (SAE)",
+    "特别关注的不良事件": "adverse event of special interest (AESI)",
+    "可疑且非预期严重不良反应": "suspected unexpected serious adverse reaction (SUSAR)",
+    "个例安全性报告": "individual case safety report (ICSR)",
+    "获益-风险": "benefit-risk",
+    "变更": "change",
+    "偏差": "deviation",
+    "纠正预防措施": "corrective and preventive action (CAPA)",
+    "验证": "validation",
+    "确认": "qualification",
+    "质量控制": "quality control (QC)",
+    "质量保证": "quality assurance (QA)",
+    "质量管理": "quality management",
+    "放行": "release",
+    "留样": "retained sample",
+    "稳定性": "stability",
+    "杂质": "impurity",
+    "有关物质": "related substances",
+    "含量测定": "assay",
+    "无菌": "sterility",
+    "细菌内毒素": "bacterial endotoxin",
+    "洁净区": "clean area",
+    "工艺验证": "process validation",
+    "清洁验证": "cleaning validation",
+    "计算机化系统": "computerized system",
+    "数据可靠性": "data integrity",
+    "审计追踪": "audit trail",
+    "电子记录": "electronic records",
+    "伦理委员会": "ethics committee",
+    "知情同意": "informed consent",
+    "研究者手册": "investigator's brochure",
+    "安全性参考信息": "Reference Safety Information (RSI)",
+    "药品不良反应监测": "adverse drug reaction monitoring",
+    "追溯码": "traceability code",
+    "处方药": "prescription drug",
+    "非处方药": "over-the-counter (OTC) drug",
+    "中药材": "Chinese medicinal material",
+    "中药饮片": "Chinese herbal decoction pieces",
+    "原料药": "active pharmaceutical ingredient (API)",
+    "制剂": "pharmaceutical formulation",
+    "临床试验申请": "investigational new drug application (IND)",
+    "上市申请": "new drug application (NDA)",
+    "通用技术文档": "Common Technical Document (CTD)",
+    "指导原则": "guideline",
+    "征求意见稿": "draft for public comment",
+    "现行有效": "currently in force",
+}
+_TRANS_TERMS_BLOCK = "\n".join("%s → %s" % (k, v) for k, v in _TRANS_TERMS.items())
+
+_TRANS_SYSTEM = """你是药品注册、GLP/GCP/GMP/GVP 领域的资深法规译审，负责精准的中英互译。
+铁律（违反即失败）：
+1. 逐句对译：不总结、不解释、不补充、不删减；保持原文段落、编号、序号与标点层级；
+2. 术语按下方「强制术语锁定表」逐条照译，大小写与缩写不得改写；表中未列的专业术语采用行业通行译法，不得自造；
+3. 文号、日期、数字、单位、限度、化学名、通用名、机构英文缩写、条款号一律原样保留（仅按目标语言调整语序）；
+4. 不确定的专有名词原样保留，绝不猜测或编造；译文不得出现「译者注」等额外内容；
+5. 严格输出 JSON：{"translations":[{"i":输入序号,"text":"译文"},...]}，序号一一对应，不要 Markdown 代码块，不要额外字段。
+
+强制术语锁定表（双向适用）：
+""" + _TRANS_TERMS_BLOCK
+
+_TRANS_PLAIN_SYSTEM = """你是药品注册与 GxP 法规译审。把给定的一段文字精准翻译成目标语言：逐句对译、不增删、不解释；保留文号/数字/日期/单位/缩写/药名；专业术语采用行业通行译法；只输出译文正文，不要 JSON、不要注释。"""
+
+_TRANS_CACHE = {}          # (text[:6000], target, mode) -> result
+_TRANS_CACHE_MAX = 120
+_TRANS_MAX_CHARS = 24000   # 全文翻译上限，避免免费模型长时间等待
+_TRANS_UNIT_CHARS = 850
+_TRANS_BATCH = 5
+
+
+def _trans_detect_lang(text):
+    """按汉字占比判断源语言：汉字多→zh（目标 en），否则→en（目标 zh）。"""
+    if not text:
+        return "zh"
+    sample = text[:3000]
+    han = len(re.findall(r"[\u4e00-\u9fff]", sample))
+    return "zh" if han >= max(3, len(sample) * 0.08) else "en"
+
+
+def _split_trans_units(text, max_chars=_TRANS_UNIT_CHARS):
+    """按空行→换行→句末标点切分，尽量保持条文/段落边界。"""
+    text = text.strip()
+    if not text:
+        return []
+    units = []
+    for para in re.split(r"\n\s*\n+", text):
+        para = para.strip()
+        if not para:
+            continue
+        while len(para) > max_chars:
+            cut = -1
+            for m in re.finditer(r"[。！？；\.!?;]", para[:max_chars]):
+                cut = m.end()
+            if cut < max_chars // 3:
+                cut = para.rfind("\n", 0, max_chars)
+            if cut < max_chars // 3:
+                cut = max_chars
+            units.append(para[:cut].strip())
+            para = para[cut:].strip()
+        if para:
+            units.append(para)
+    return units or [text]
+
+
+def _parse_translations(raw, expected):
+    """解析模型返回的 JSON；兼容代码块、包裹字段、字符串数组。返回 list[str] 或 None。"""
+    if not raw:
+        return None
+    s = raw.strip()
+    if s.startswith("```"):
+        s = re.sub(r"^```[a-zA-Z]*\n?", "", s)
+        s = re.sub(r"\n?```$", "", s).strip()
+    try:
+        j = json.loads(s)
+    except Exception:
+        m = re.search(r"[\[{]", s)
+        if not m:
+            return None
+        try:
+            j, _ = json.JSONDecoder().raw_decode(s[m.start():])
+        except Exception:
+            return None
+    items = None
+    if isinstance(j, list):
+        items = j
+    elif isinstance(j, dict):
+        for k in ("translations", "items", "result", "data"):
+            if isinstance(j.get(k), list):
+                items = j[k]
+                break
+    if not isinstance(items, list):
+        return None
+    out = []
+    for it in items:
+        if isinstance(it, dict):
+            t = it.get("text") or it.get("translation") or it.get("译文") or ""
+        else:
+            t = it
+        out.append(str(t).strip())
+    if len(out) != expected:
+        return None
+    if any(not x for x in out):
+        return None
+    return out
+
+
+def _translate_one(text, target_name, context):
+    usr = "目标语言：" + target_name + "\n"
+    if context:
+        usr += "语境（仅供理解，不要照抄）：" + context[:600] + "\n"
+    usr += "待译原文：\n" + text
+    raw = _call_llm(_TRANS_PLAIN_SYSTEM, usr, max_tokens=max(500, min(2400, len(text) * 2)))
+    if not raw:
+        return ""
+    s = raw.strip()
+    if s.startswith("```"):
+        s = re.sub(r"^```[a-zA-Z]*\n?", "", s)
+        s = re.sub(r"\n?```$", "", s).strip()
+    return s
+
+
+def _translate_batch(units, target_name, context):
+    """整批翻译；JSON 解析失败时逐段兜底，保证不漏段。"""
+    numbered = "\n".join('{"i":%d,"text":%s}' % (i + 1, json.dumps(u, ensure_ascii=False))
+                         for i, u in enumerate(units))
+    usr = "目标语言：" + target_name + "\n"
+    if context:
+        usr += "语境（仅供理解，不要照抄）：" + context[:600] + "\n"
+    usr += "待译片段（JSON 数组，请按 i 返回译文）：\n[" + numbered + "]"
+    raw = _call_llm(_TRANS_SYSTEM, usr,
+                    max_tokens=max(1200, min(6000, sum(len(u) for u in units) * 2)))
+    parsed = _parse_translations(raw, len(units))
+    if parsed is not None:
+        return parsed
+    out = []
+    for u in units:
+        one = _translate_one(u, target_name, context)
+        out.append(one or("[翻译失败，原文保留] " + u))
+    return out
+
+
+@app.post("/api/translate")
+async def api_translate(request: Request):
+    """AI 精准翻译。请求 {text, target_lang: 'auto|zh|en', mode: 'doc|segment', context?}
+    响应 {text, translation, segments[], source_lang, target_lang, source, model, terms_locked, truncated}。"""
+    try:
+        body = await request.json()
+    except Exception:
+        body = {}
+    if not isinstance(body, dict):
+        body = {}
+    text = (body.get("text") or "").strip()
+    if not text:
+        return JSONResponse({"error": "missing text"}, status_code=400)
+    mode = (body.get("mode") or "doc").strip()
+    target = (body.get("target_lang") or "auto").strip().lower()
+    context = (body.get("context") or "").strip()
+    src_lang = _trans_detect_lang(text)
+    if target == "auto":
+        target = "en" if src_lang == "zh" else "zh"
+    if target not in ("zh", "en"):
+        return JSONResponse({"error": "unsupported target_lang"}, status_code=400)
+    target_name = "简体中文（Chinese）" if target == "zh" else "英文（English）"
+    truncated = len(text) > _TRANS_MAX_CHARS
+    if truncated:
+        text = text[:_TRANS_MAX_CHARS]
+    units = [text] if mode == "segment" else _split_trans_units(text)
+    if not units:
+        return JSONResponse({"error": "empty text"}, status_code=400)
+    ck = (text[:4000], len(text), target, mode)
+    hit = _TRANS_CACHE.get(ck)
+    if hit:
+        return JSONResponse(hit)
+    if not _llm_configured():
+        return JSONResponse({"error": "llm not configured", "fallback": True}, status_code=503)
+    try:
+        translated = []
+        for start in range(0, len(units), _TRANS_BATCH):
+            translated.extend(_translate_batch(units[start:start + _TRANS_BATCH], target_name, context))
+    except _RateLimited:
+        return JSONResponse({"error": "rate limited", "fallback": True}, status_code=429)
+    except Exception as e:
+        return JSONResponse({"error": str(e), "fallback": True}, status_code=500)
+    # 全部失败才报错；个别失败段已在 _translate_batch 内标注并保留原文
+    if not translated or all(str(x).startswith("[翻译失败") for x in translated):
+        return JSONResponse({"error": "empty response", "fallback": True}, status_code=502)
+    segments = [{"i": i + 1, "source": u, "translation": t or u}
+                for i, (u, t) in enumerate(zip(units, translated))]
+    result = {
+        "text": text,
+        "translation": "\n\n".join(x[1] or x[0] for x in zip(units, translated)),
+        "segments": segments,
+        "source_lang": src_lang,
+        "target_lang": target,
+        "source": "llm",
+        "model": LLM_CFG.get("model", ""),
+        "terms_locked": len(_TRANS_TERMS),
+        "truncated": truncated,
+    }
+    _TRANS_CACHE[ck] = result
+    if len(_TRANS_CACHE) > _TRANS_CACHE_MAX:
+        for old in list(_TRANS_CACHE)[:_TRANS_CACHE_MAX // 3]:
+            _TRANS_CACHE.pop(old, None)
+    return JSONResponse(result)
+
+
 # ---------------------------------------------------------------- /api/llm-*（模型切换，免重启）
 
 @app.get("/api/llm-presets")

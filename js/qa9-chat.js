@@ -1147,6 +1147,20 @@
       }).catch(function (e) { return { fallback: true, error: String(e) }; });
     },
 
+    /* ===== AI 精准翻译（POST /api/translate） ===== */
+    translateText: function (text, targetLang, mode) {
+      var url = this._apiUrl('/api/translate');
+      if (!url) return Promise.resolve({ fallback: true, error: 'no backend' });
+      return fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ text: text, target_lang: targetLang || 'auto', mode: mode || 'segment', context: '' })
+      }).then(function (r) {
+        if (!r.ok) return r.json().catch(function () { return {}; }).then(function (j) { return { fallback: true, error: j.error || r.status }; });
+        return r.json();
+      }).catch(function (e) { return { fallback: true, error: String(e) }; });
+    },
+
     /* ===== 全局：选中文字 → 浮动「🤖 AI 解释」按钮（覆盖所有界面） ===== */
     initSelectionAI: function () {
       if (this._selAiInited) return; this._selAiInited = true;
@@ -1154,8 +1168,11 @@
       var btn = document.createElement('button');
       btn.id = 'selAiBtn'; btn.className = 'sel-ai-btn'; btn.type = 'button';
       btn.textContent = '🤖 AI 解释'; btn.style.display = 'none';
-      document.body.appendChild(btn);
-      var hide = function () { btn.style.display = 'none'; };
+      var tbtn = document.createElement('button');
+      tbtn.id = 'selTransBtn'; tbtn.className = 'sel-ai-btn sel-trans-btn'; tbtn.type = 'button';
+      tbtn.textContent = '🌐 翻译'; tbtn.style.display = 'none';
+      document.body.appendChild(btn); document.body.appendChild(tbtn);
+      var hide = function () { btn.style.display = 'none'; tbtn.style.display = 'none'; };
       document.addEventListener('mouseup', function (e) {
         if (e.target.closest && e.target.closest('.sel-ai-btn')) return;
         setTimeout(function () {
@@ -1165,14 +1182,16 @@
           var rect = null;
           try { rect = sel.getRangeAt(0).getBoundingClientRect(); } catch (_) {}
           if (!rect || (rect.width === 0 && rect.height === 0)) { hide(); return; }
-          btn.style.display = 'block';
-          var left = rect.left + rect.width / 2 - 34;
+          btn.style.display = 'block'; tbtn.style.display = 'block';
+          var left = rect.left + rect.width / 2 - 88;
           var top = rect.top - 38;
           if (top < 8) top = rect.bottom + 8;
           if (left < 8) left = 8;
-          if (left + 88 > window.innerWidth - 8) left = window.innerWidth - 96;
+          if (left + 188 > window.innerWidth - 8) left = window.innerWidth - 196;
           btn.style.left = left + 'px'; btn.style.top = top + 'px';
+          tbtn.style.left = (left + 94) + 'px'; tbtn.style.top = top + 'px';
           btn.dataset.text = text.slice(0, 600);
+          tbtn.dataset.text = text.slice(0, 3000);
         }, 10);
       });
       document.addEventListener('mousedown', function (e) {
@@ -1192,6 +1211,41 @@
             self._showSelAiPopover(text, resp && resp.explain ? resp.explain : '');
           }
         });
+      });
+      tbtn.addEventListener('click', function () {
+        var text = tbtn.dataset.text || ''; if (!text) return;
+        tbtn.textContent = '⏳ 翻译中…'; tbtn.disabled = true;
+        self.translateText(text, 'auto', 'segment').then(function (resp) {
+          tbtn.disabled = false; tbtn.textContent = '🌐 翻译';
+          hide();
+          if (resp && resp.fallback) {
+            self._toast('翻译失败：未配置 AI 模型或调用受限（' + (resp.error || '') + '）');
+          } else {
+            self._showSelTransPopover(text, resp);
+          }
+        });
+      });
+    },
+    _showSelTransPopover: function (text, resp) {
+      var self = this;
+      var pop = document.getElementById('selTransPop');
+      if (!pop) { pop = document.createElement('div'); pop.id = 'selTransPop'; pop.className = 'sel-ai-pop sel-trans-pop'; document.body.appendChild(pop); }
+      var dir = (resp && resp.source_lang === 'zh' ? '中 → 英' : '英 → 中');
+      var meta = resp ? (dir + ' · ' + (resp.model || '') + ' · 术语锁定 ' + (resp.terms_locked || 0) + ' 条') : '';
+      pop.innerHTML =
+        '<div class="sel-ai-pop-h">🌐 AI 精准翻译<button type="button" class="sel-ai-pop-x" id="selTransPopX">×</button></div>' +
+        '<div class="sel-ai-pop-q">“' + esc(text.slice(0, 140)) + '”</div>' +
+        '<div class="reg-trans-meta">' + esc(meta) + '</div>' +
+        '<div class="trans-pair"><div class="trans-dst">' + esc((resp && resp.translation) || '（无译文）') + '</div></div>' +
+        '<button type="button" class="reg-trans-copy" id="selTransCopy">复制译文</button>';
+      pop.style.display = 'block';
+      pop.style.left = Math.max(12, window.innerWidth / 2 - 250) + 'px';
+      pop.style.top = Math.max(12, window.innerHeight / 2 - 170) + 'px';
+      var x = pop.querySelector('#selTransPopX');
+      if (x) x.addEventListener('click', function () { pop.style.display = 'none'; });
+      var cp = pop.querySelector('#selTransCopy');
+      if (cp) cp.addEventListener('click', function () {
+        if (navigator.clipboard) navigator.clipboard.writeText((resp && resp.translation) || '').then(function () { self._toast('译文已复制'); });
       });
     },
     _showSelAiPopover: function (text, explain) {

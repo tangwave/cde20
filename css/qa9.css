@@ -462,6 +462,53 @@ details.qa9-think[open] .qa9-think-sum::before { content: '▾ '; }
 .reg-ai-res p, .qa9-ai-res p { margin: 6px 0; }
 .reg-reader-empty { color: var(--text-muted); font-style: italic; }
 
+/* 法规阅读器 · AI 精准翻译（全文 / 段落 / 选中文字） */
+.reg-trans-btn {
+  margin-left: 8px; padding: 5px 14px; font-size: 13px;
+  border: 1px solid #0d9488; border-radius: 16px; background: #fff;
+  color: #0f766e; cursor: pointer; transition: all .15s;
+}
+.reg-trans-btn:hover { background: #0d9488; color: #fff; }
+.reg-trans-btn.ghost { background: #f0fdfa; }
+.reg-trans-lang {
+  margin-left: 8px; padding: 5px 8px; font-size: 12.5px;
+  border: 1px solid var(--border-light); border-radius: 8px;
+  background: #fff; color: var(--text); cursor: pointer;
+}
+.reg-trans-box {
+  margin-top: 16px; padding: 14px 16px; background: #f8fdfb;
+  border: 1px solid var(--border-light); border-left: 3px solid #0d9488; border-radius: 10px;
+}
+.reg-trans-loading { color: var(--text-muted); font-style: italic; padding: 6px 0; }
+.reg-trans-res { color: var(--text); font-size: 13.5px; line-height: 1.7; }
+.reg-trans-h { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.reg-trans-h b { color: #0f766e; }
+.reg-trans-meta { font-size: 12px; color: var(--text-muted); }
+.reg-trans-copy {
+  margin-left: auto; border: 1px solid #0d9488; background: #fff;
+  color: #0f766e; font-size: 12px; padding: 4px 12px; border-radius: 14px; cursor: pointer;
+}
+.reg-trans-copy:hover { background: #0d9488; color: #fff; }
+.reg-trans-copy.ghost { border-color: var(--border-light); color: var(--text-muted); }
+.reg-trans-copy.ghost:hover { background: var(--border-light); color: var(--text); }
+.reg-trans-list { max-height: 520px; overflow: auto; }
+.trans-pair {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  padding: 10px 0; border-top: 1px dashed var(--border-light);
+}
+.trans-pair:first-child { border-top: none; }
+.trans-src, .trans-dst {
+  font-size: 13.5px; line-height: 1.75; white-space: pre-wrap;
+  word-break: break-word; color: var(--text);
+}
+.trans-src { color: var(--text-muted); }
+.trans-dst { color: #0f766e; }
+.sel-trans-btn { background: #0d9488; }
+.sel-trans-btn:hover { background: #0f766e; }
+.sel-trans-pop { width: 560px; }
+.sel-trans-pop .trans-pair { display: block; }
+@media (max-width: 760px) { .trans-pair { grid-template-columns: 1fr; } }
+
 /* QA 回答底部 AI 拓展按钮 */
 .qa9-expand { background: #fff; border-style: dashed; }
 .qa9-expand-btn {
