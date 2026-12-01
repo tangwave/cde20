@@ -1219,7 +1219,8 @@
           tbtn.disabled = false; tbtn.textContent = '🌐 翻译';
           hide();
           if (resp && resp.fallback) {
-            self._toast('翻译失败：未配置 AI 模型或调用受限（' + (resp.error || '') + '）');
+            var hint = String(resp.error || '') === 'empty response' ? '当前 AI 模型返回空响应，请切换模型后重试' : 'AI 模型未配置或调用受限';
+            self._toast('翻译失败：' + hint);
           } else {
             self._showSelTransPopover(text, resp);
           }

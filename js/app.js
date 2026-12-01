@@ -4593,9 +4593,13 @@ Object.assign(App, {
     try {
       const resp = await this.translateText(text, target, mode, ctx);
       if (resp && resp.fallback) {
-        const why = resp.error ? ('（' + Penetrator.esc(String(resp.error)) + '）') : '';
-        box.innerHTML = '<div class="reg-trans-res">⚠️ 翻译失败：当前未配置 AI 模型或调用受限' + why +
-          '。请在「AI 模型设置」中配置后重试。</div>';
+        const err = String(resp.error || '');
+        const hint = err === 'empty response' ? '当前 AI 模型返回空响应，请在「AI 模型设置」切换其他模型后重试'
+          : err === 'rate limited' ? '免费额度已限流，请稍后重试或更换模型'
+          : err === 'llm not configured' ? '尚未配置 AI 模型，请在「AI 模型设置」中配置'
+          : 'AI 调用失败，请在「AI 模型设置」中检查模型后重试';
+        box.innerHTML = '<div class="reg-trans-res">⚠️ 翻译失败：' + hint +
+          (err ? '（' + Penetrator.esc(err) + '）' : '') + '</div>';
       } else if (resp && resp.segments && resp.segments.length) {
         const dir = (resp.source_lang === 'zh' ? '中 → 英' : '英 → 中');
         const pairs = resp.segments.map((s) =>
@@ -4764,7 +4768,8 @@ Object.assign(App, {
       tbtn.disabled = false; tbtn.textContent = '🌐 翻译';
       hide();
       if (resp && resp.fallback) {
-        self._toast ? self._toast('翻译失败：未配置 AI 模型或调用受限（' + (resp.error || '') + '）') : alert('当前未配置 AI 模型');
+        const hint = String(resp.error || '') === 'empty response' ? '当前 AI 模型返回空响应，请切换模型后重试' : 'AI 模型未配置或调用受限';
+        self._toast ? self._toast('翻译失败：' + hint) : alert('翻译失败：' + hint);
       } else {
         self._showSelTransPopover(text, resp);
       }
