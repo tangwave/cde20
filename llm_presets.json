@@ -254,14 +254,11 @@
     "name": "Together AI（OpenAI 兼容 · -Free 模型永久免信用卡）",
     "base_url": "https://api.together.xyz/v1",
     "models": [
-      "black-forest-labs/FLUX.1-schnell-Free",
-      "Qwen/Qwen2.5-72B-Instruct-Turbo",
-      "meta-llama/Llama-Vision-Free",
-      "deepseek-ai/DeepSeek-R1-Distill-Llama-70B-free",
       "meta-llama/Llama-3.3-70B-Instruct-Turbo-Free",
-      "meta-llama/Llama-3.3-70B-Instruct-Turbo",
-      "deepseek-ai/DeepSeek-V3",
-      "MiniMaxAI/MiniMax-M3"
+      "deepseek-ai/DeepSeek-R1-Distill-Llama-70B-free",
+      "meta-llama/Llama-Vision-Free",
+      "black-forest-labs/FLUX.1-schnell-Free",
+      "Qwen/Qwen2.5-72B-Instruct-Turbo"
     ],
     "default_model": "meta-llama/Llama-3.3-70B-Instruct-Turbo-Free",
     "custom": false
@@ -271,11 +268,10 @@
     "name": "Cohere（La Plateforme · 免费试用 Key · Command/Rerank）",
     "base_url": "https://api.cohere.com/v2",
     "models": [
-      "aya-expanse-32b",
       "command-r-plus",
       "command-r",
-      "command-light",
-      "c4ai-aya-expanse-32b"
+      "aya-expanse-32b",
+      "command-light"
     ],
     "default_model": "command-r-plus",
     "custom": false
@@ -423,8 +419,7 @@
       "nemotron-3-super-free",
       "big-pickle"
     ],
-    "default_model": "deepseek-v4-flash-free",
-    "custom": false
+    "default_model": "deepseek-v4-flash-free"
   },
   {
     "id": "deepinfra",
@@ -436,8 +431,7 @@
       "Qwen/Qwen2.5-72B-Instruct",
       "google/gemma-3-27b-it"
     ],
-    "default_model": "deepseek-ai/DeepSeek-V3",
-    "custom": false
+    "default_model": "deepseek-ai/DeepSeek-V3"
   },
   {
     "id": "fireworks",
@@ -448,8 +442,7 @@
       "accounts/fireworks/models/deepseek-v3",
       "accounts/fireworks/models/qwen3-32b"
     ],
-    "default_model": "accounts/fireworks/models/llama-3.3-70b-instruct",
-    "custom": false
+    "default_model": "accounts/fireworks/models/llama-3.3-70b-instruct"
   },
   {
     "id": "perplexity",
@@ -460,8 +453,7 @@
       "sonar-pro",
       "sonar-reasoning"
     ],
-    "default_model": "sonar",
-    "custom": false
+    "default_model": "sonar"
   },
   {
     "id": "sensenova",
@@ -502,8 +494,7 @@
       "step-5-preview",
       "step-1-mini"
     ],
-    "default_model": "step-3.5-flash",
-    "custom": false
+    "default_model": "step-3.5-flash"
   },
   {
     "id": "nebius",
@@ -514,8 +505,7 @@
       "Qwen/Qwen3-235B-A22B",
       "deepseek-ai/DeepSeek-V3.1"
     ],
-    "default_model": "meta-llama/Llama-3.3-70B-Instruct",
-    "custom": false
+    "default_model": "meta-llama/Llama-3.3-70B-Instruct"
   },
   {
     "id": "hyperbolic",
@@ -526,8 +516,7 @@
       "Qwen/Qwen3-235B-A22B",
       "deepseek-ai/DeepSeek-V3.1"
     ],
-    "default_model": "meta-llama/Llama-3.3-70B-Instruct",
-    "custom": false
+    "default_model": "meta-llama/Llama-3.3-70B-Instruct"
   },
   {
     "id": "novita",
@@ -538,8 +527,7 @@
       "mistralai/mistral-large",
       "deepseek/deepseek-v3.1"
     ],
-    "default_model": "meta-llama/llama-3.3-70b-instruct",
-    "custom": false
+    "default_model": "meta-llama/llama-3.3-70b-instruct"
   },
   {
     "id": "bazaarlink",
@@ -548,8 +536,7 @@
     "models": [
       "auto:free"
     ],
-    "default_model": "auto:free",
-    "custom": false
+    "default_model": "auto:free"
   },
   {
     "id": "plugsky",
@@ -560,8 +547,7 @@
       "plugsky-micro",
       "plugsky-vision"
     ],
-    "default_model": "plugsky-lite",
-    "custom": false
+    "default_model": "plugsky-lite"
   },
   {
     "id": "nous_portal",
@@ -613,8 +599,7 @@
       "MiniMaxAI/MiniMax-M2.5-TEE",
       "google/gemma-4-31B-turbo-TEE"
     ],
-    "default_model": "deepseek-ai/DeepSeek-V4-Flash-0731-TEE",
-    "custom": false
+    "default_model": "deepseek-ai/DeepSeek-V4-Flash-0731-TEE"
   },
   {
     "id": "glhf_chat",
@@ -625,8 +610,7 @@
       "hf:meta-llama/Llama-3.3-70B-Instruct",
       "hf:mistralai/Mistral-Large"
     ],
-    "default_model": "hf:meta-llama/Meta-Llama-3.1-405B-Instruct",
-    "custom": false
+    "default_model": "hf:meta-llama/Meta-Llama-3.1-405B-Instruct"
   },
   {
     "id": "ovhcloud_ai",
@@ -638,8 +622,7 @@
       "mistral-small-3-2-24b-instruct",
       "meta-llama-3_3-70b-instruct"
     ],
-    "default_model": "qwen3.5-397b-a17b",
-    "custom": false
+    "default_model": "qwen3.5-397b-a17b"
   },
   {
     "id": "llm7",
