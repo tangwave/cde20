@@ -2,8 +2,8 @@ const KB_DATA = {
   "meta": {
     "title": "海云AI · 药品研发生产 QA 专家",
     "version": "3.3",
-    "lastUpdated": "2026-11-26",
-    "totalDocs": 2315,
+    "lastUpdated": "2026-12-10",
+    "totalDocs": 2332,
     "description": "深耕药品研发生产数十年的 QA 专家，熟悉全生命周期法规与各项注册申报要求"
   },
   "stages": [
@@ -833,6 +833,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -1284,6 +1289,16 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《化学药生物等效性试验备案范围和程序》及共性问题解答的通告（2026年第51号）",
                     "path": "04_技术指导原则/CDE_指导原则/化学药生物等效性试验备案范围和程序2026年第51号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1f54924a85bedc8459599f83e1923852"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
                   }
                 ]
               },
@@ -1762,6 +1777,16 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "脑胶质瘤治疗药物研发临床试验设计技术指导原则（2026年第59号）",
+                    "path": "04_技术指导原则/CDE_指导原则/脑胶质瘤治疗药物研发临床试验设计技术指导原则2026年第59号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/a287929d563b344d05baf38219fdc0c6"
                   }
                 ]
               },
@@ -1800,6 +1825,11 @@ const KB_DATA = {
                     "title": "FDA Early-Phase IND Protocol Recommendations for Solid Tumors; Draft Guidance for Industry (2026-11, docket FDA-2026-D-13432)",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry",
                     "source": "FDA"
+                  },
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
                   }
                 ]
               },
@@ -2116,6 +2146,16 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "关于服务支持重大创新项目有关事项的公告（征求意见稿）",
+                    "path": "03_部门规章/关于服务支持重大创新项目有关事项的公告（征求意见稿）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261130145254168.html"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -2706,6 +2746,21 @@ const KB_DATA = {
                     "title": "关于药品委托分段生产有关事项的公告（征求意见稿）",
                     "path": "03_部门规章/关于药品委托分段生产有关事项的公告征求意见稿.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261113111413106.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告（2026年第112号）",
+                    "path": "03_部门规章/关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告（2026年第112号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261127180612165.html"
+                  },
+                  {
+                    "title": "国家药监局关于修订氟康唑片等全身用氟康唑制剂说明书的公告（2026年第120号）",
+                    "path": "03_部门规章/国家药监局关于修订氟康唑片等全身用氟康唑制剂说明书的公告（2026年第120号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypshmshxdgg/20261209154018135.html"
                   }
                 ]
               },
@@ -2759,6 +2814,11 @@ const KB_DATA = {
                     "title": "EU GMP Chapter 5: Production",
                     "source": "EMA",
                     "url": "https://www.ema.europa.eu/"
+                  },
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
                   }
                 ]
               },
@@ -3578,6 +3638,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -4003,6 +4068,16 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《化学药生物等效性试验备案范围和程序》及共性问题解答的通告（2026年第51号）",
                     "path": "04_技术指导原则/CDE_指导原则/化学药生物等效性试验备案范围和程序2026年第51号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1f54924a85bedc8459599f83e1923852"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
                   }
                 ]
               },
@@ -4432,6 +4507,11 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
                   }
                 ]
               },
@@ -4456,6 +4536,11 @@ const KB_DATA = {
                     "title": "EU GMP Part II: Basic Requirements for Active Substances",
                     "source": "EMA",
                     "url": "https://www.ema.europa.eu/"
+                  },
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
                   }
                 ]
               },
@@ -4748,6 +4833,16 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "关于服务支持重大创新项目有关事项的公告（征求意见稿）",
+                    "path": "03_部门规章/关于服务支持重大创新项目有关事项的公告（征求意见稿）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261130145254168.html"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -5258,6 +5353,11 @@ const KB_DATA = {
                     "title": "关于药品委托分段生产有关事项的公告（征求意见稿）",
                     "path": "03_部门规章/关于药品委托分段生产有关事项的公告征求意见稿.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261113111413106.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
                   }
                 ]
               },
@@ -5306,6 +5406,11 @@ const KB_DATA = {
                     "title": "ICH Q12: Technical and Regulatory Considerations",
                     "source": "ICH",
                     "url": "https://www.ich.org/"
+                  },
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
                   }
                 ]
               },
@@ -6165,6 +6270,11 @@ const KB_DATA = {
                     "title": "放射性药品管理条例（征求意见稿）",
                     "path": "02_行政法规/放射性药品管理条例征求意见稿.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20260921165938116.html"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -6611,6 +6721,16 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于公开征求《〈放射性体内诊断药物非临床研究技术指导原则〉问答文件（征求意见稿）》《〈放射性治疗药物非临床研究技术指导原则〉问答文件（征求意见稿）》意见的通知（2026-10-26）",
                     "path": "04_技术指导原则/CDE_指导原则/放射性药物非临床研究技术指导原则问答文件征求意见稿.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/a7120fa784bd1ebad49c97ab4f0697e9"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
                   }
                 ]
               },
@@ -7091,6 +7211,11 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
                   }
                 ]
               },
@@ -7146,6 +7271,11 @@ const KB_DATA = {
                     "title": "WHO TRS 1010 Annex 3: Radiopharmaceuticals",
                     "source": "WHO",
                     "url": "https://www.who.int/"
+                  },
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
                   }
                 ]
               },
@@ -7442,6 +7572,11 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -8055,6 +8190,11 @@ const KB_DATA = {
                     "title": "关于药品委托分段生产有关事项的公告（征求意见稿）",
                     "path": "03_部门规章/关于药品委托分段生产有关事项的公告征求意见稿.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261113111413106.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
                   }
                 ]
               },
@@ -8126,6 +8266,11 @@ const KB_DATA = {
                     "title": "IAEA GSR Part 5: Predisposal Management of Radioactive Waste",
                     "source": "IAEA",
                     "url": "https://www.iaea.org/"
+                  },
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
                   }
                 ]
               },
@@ -8805,6 +8950,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -9136,6 +9286,16 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《化学药生物等效性试验备案范围和程序》及共性问题解答的通告（2026年第51号）",
                     "path": "04_技术指导原则/CDE_指导原则/化学药生物等效性试验备案范围和程序2026年第51号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1f54924a85bedc8459599f83e1923852"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
                   }
                 ]
               },
@@ -9523,6 +9683,26 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
+                    "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
+                  },
+                  {
+                    "title": "脑胶质瘤治疗药物研发临床试验设计技术指导原则（2026年第59号）",
+                    "path": "04_技术指导原则/CDE_指导原则/脑胶质瘤治疗药物研发临床试验设计技术指导原则2026年第59号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/a287929d563b344d05baf38219fdc0c6"
+                  },
+                  {
+                    "title": "慢性乙型肝炎肝纤维化治疗药物临床试验技术指导原则（2026年第63号）",
+                    "path": "04_技术指导原则/CDE_指导原则/慢性乙型肝炎肝纤维化治疗药物临床试验技术指导原则2026年第63号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2ac84aac943ac7ad2b106c4b13d29696"
                   }
                 ]
               },
@@ -9546,6 +9726,11 @@ const KB_DATA = {
                     "title": "FDA Early-Phase IND Protocol Recommendations for Solid Tumors; Draft Guidance for Industry (2026-11, docket FDA-2026-D-13432)",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry",
                     "source": "FDA"
+                  },
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
                   }
                 ]
               },
@@ -9816,6 +10001,16 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "关于服务支持重大创新项目有关事项的公告（征求意见稿）",
+                    "path": "03_部门规章/关于服务支持重大创新项目有关事项的公告（征求意见稿）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261130145254168.html"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -10250,6 +10445,16 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《化学药生物等效性试验备案范围和程序》及共性问题解答的通告（2026年第51号）",
                     "path": "04_技术指导原则/CDE_指导原则/化学药生物等效性试验备案范围和程序2026年第51号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1f54924a85bedc8459599f83e1923852"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
+                    "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
                   }
                 ]
               },
@@ -10268,7 +10473,13 @@ const KB_DATA = {
                     "guidance": ""
                   }
                 ],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  }
+                ]
               },
               "guidance": [],
               "cases": [],
@@ -11081,6 +11292,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -11557,6 +11773,16 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《化学药生物等效性试验备案范围和程序》及共性问题解答的通告（2026年第51号）",
                     "path": "04_技术指导原则/CDE_指导原则/化学药生物等效性试验备案范围和程序2026年第51号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1f54924a85bedc8459599f83e1923852"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
                   }
                 ]
               },
@@ -12047,6 +12273,31 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）",
+                    "path": "03_部门规章/国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261204150407154.html"
+                  },
+                  {
+                    "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
+                    "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
+                  },
+                  {
+                    "title": "脑胶质瘤治疗药物研发临床试验设计技术指导原则（2026年第59号）",
+                    "path": "04_技术指导原则/CDE_指导原则/脑胶质瘤治疗药物研发临床试验设计技术指导原则2026年第59号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/a287929d563b344d05baf38219fdc0c6"
+                  },
+                  {
+                    "title": "慢性乙型肝炎肝纤维化治疗药物临床试验技术指导原则（2026年第63号）",
+                    "path": "04_技术指导原则/CDE_指导原则/慢性乙型肝炎肝纤维化治疗药物临床试验技术指导原则2026年第63号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2ac84aac943ac7ad2b106c4b13d29696"
                   }
                 ]
               },
@@ -12080,6 +12331,11 @@ const KB_DATA = {
                     "title": "FDA Early-Phase IND Protocol Recommendations for Solid Tumors; Draft Guidance for Industry (2026-11, docket FDA-2026-D-13432)",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry",
                     "source": "FDA"
+                  },
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
                   }
                 ]
               },
@@ -12368,6 +12624,21 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）",
+                    "path": "03_部门规章/国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261204150407154.html"
+                  },
+                  {
+                    "title": "关于服务支持重大创新项目有关事项的公告（征求意见稿）",
+                    "path": "03_部门规章/关于服务支持重大创新项目有关事项的公告（征求意见稿）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261130145254168.html"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -12911,6 +13182,16 @@ const KB_DATA = {
                     "title": "关于药品委托分段生产有关事项的公告（征求意见稿）",
                     "path": "03_部门规章/关于药品委托分段生产有关事项的公告征求意见稿.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261113111413106.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
+                    "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
                   }
                 ]
               },
@@ -12964,6 +13245,11 @@ const KB_DATA = {
                     "title": "FDA 生物类似药上市后生产变更问答（Final 2026-10-09）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA生物类似药上市后生产变更问答指南2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/postapproval-manufacturing-changes-biosimilar-and-interchangeable-biosimilar-products-questions-and"
+                  },
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
                   }
                 ]
               },
@@ -13676,6 +13962,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -14037,6 +14328,16 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《化学药生物等效性试验备案范围和程序》及共性问题解答的通告（2026年第51号）",
                     "path": "04_技术指导原则/CDE_指导原则/化学药生物等效性试验备案范围和程序2026年第51号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1f54924a85bedc8459599f83e1923852"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
                   }
                 ]
               },
@@ -14394,6 +14695,11 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
                   }
                 ]
               },
@@ -14413,6 +14719,11 @@ const KB_DATA = {
                     "title": "21 CFR 600: Biological Products Regulations",
                     "source": "FDA",
                     "url": "https://www.ecfr.gov/"
+                  },
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
                   }
                 ]
               },
@@ -14663,6 +14974,11 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -15168,6 +15484,11 @@ const KB_DATA = {
                     "title": "关于药品委托分段生产有关事项的公告（征求意见稿）",
                     "path": "03_部门规章/关于药品委托分段生产有关事项的公告征求意见稿.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261113111413106.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
                   }
                 ]
               },
@@ -15212,6 +15533,11 @@ const KB_DATA = {
                     "title": "FDA Recommendations for Reducing the Risk of Transfusion-Transmitted Hepatitis B Virus; Guidance for Industry (Final, 2026-11, docket FDA-2024-D-5942)",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reducing-risk-transfusion-transmitted-hepatitis-b-virus",
                     "source": "FDA"
+                  },
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
                   }
                 ]
               },
@@ -15860,6 +16186,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -16223,6 +16554,16 @@ const KB_DATA = {
                     "title": "新型冠状病毒预防用mRNA疫苗平台技术药学研究与评价技术指导原则（征求意见稿）",
                     "path": "04_技术指导原则/CDE_指导原则/新型冠状病毒预防用mRNA疫苗平台技术药学研究与评价技术指导原则征求意见稿.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/0e89d95a040ae1bbd90e64c78d991986"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
                   }
                 ]
               },
@@ -16542,6 +16883,16 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
+                    "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
                   }
                 ]
               },
@@ -16568,6 +16919,11 @@ const KB_DATA = {
                   {
                     "title": "FDA Guidance: Content and Format of Chemistry, Manufacturing and Controls Information for a Vaccine",
                     "url": "https://www.fda.gov/"
+                  },
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
                   }
                 ]
               },
@@ -16810,6 +17166,11 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -17278,6 +17639,16 @@ const KB_DATA = {
                     "title": "关于药品委托分段生产有关事项的公告（征求意见稿）",
                     "path": "03_部门规章/关于药品委托分段生产有关事项的公告征求意见稿.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261113111413106.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
+                    "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
                   }
                 ]
               },
@@ -17304,6 +17675,11 @@ const KB_DATA = {
                   {
                     "title": "FDA Guidance: Content and Format of Chemistry, Manufacturing and Controls Information for a Vaccine",
                     "url": "https://www.fda.gov/"
+                  },
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
                   }
                 ]
               },
@@ -17899,6 +18275,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -18219,6 +18600,26 @@ const KB_DATA = {
                     "title": "FDA 行业草案指南：Individualized Human Genome Editing Products: Considerations for BLA Submission and Postapproval Management（2026-10-27，docket FDA-2026-D-11783）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA个体化人类基因组编辑产品BLA申报与上市后管理草案.md",
                     "url": "https://www.hhs.gov/press-room/fda-cms-advance-gene-therapies-rare-diseases-patient-access.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）",
+                    "path": "03_部门规章/国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261204150407154.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "细胞与基因治疗药品“先锐计划”（2026年第61号）",
+                    "path": "04_技术指导原则/CDE_指导原则/细胞与基因治疗药品先锐计划2026年第61号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d"
                   }
                 ]
               },
@@ -18568,6 +18969,26 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）",
+                    "path": "03_部门规章/国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261204150407154.html"
+                  },
+                  {
+                    "title": "细胞与基因治疗药品“先锐计划”（2026年第61号）",
+                    "path": "04_技术指导原则/CDE_指导原则/细胞与基因治疗药品先锐计划2026年第61号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d"
+                  },
+                  {
+                    "title": "脑胶质瘤治疗药物研发临床试验设计技术指导原则（2026年第59号）",
+                    "path": "04_技术指导原则/CDE_指导原则/脑胶质瘤治疗药物研发临床试验设计技术指导原则2026年第59号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/a287929d563b344d05baf38219fdc0c6"
                   }
                 ]
               },
@@ -18586,7 +19007,13 @@ const KB_DATA = {
                     "guidance": ""
                   }
                 ],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  }
+                ]
               },
               "guidance": [],
               "cases": [],
@@ -18848,6 +19275,26 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）",
+                    "path": "03_部门规章/国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261204150407154.html"
+                  },
+                  {
+                    "title": "关于服务支持重大创新项目有关事项的公告（征求意见稿）",
+                    "path": "03_部门规章/关于服务支持重大创新项目有关事项的公告（征求意见稿）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261130145254168.html"
+                  },
+                  {
+                    "title": "细胞与基因治疗药品“先锐计划”（2026年第61号）",
+                    "path": "04_技术指导原则/CDE_指导原则/细胞与基因治疗药品先锐计划2026年第61号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -19295,6 +19742,16 @@ const KB_DATA = {
                     "title": "关于药品委托分段生产有关事项的公告（征求意见稿）",
                     "path": "03_部门规章/关于药品委托分段生产有关事项的公告征求意见稿.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261113111413106.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）",
+                    "path": "03_部门规章/国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261204150407154.html"
                   }
                 ]
               },
@@ -19313,7 +19770,13 @@ const KB_DATA = {
                     "guidance": ""
                   }
                 ],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  }
+                ]
               },
               "guidance": [],
               "cases": [],
@@ -20033,6 +20496,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -20419,6 +20887,26 @@ const KB_DATA = {
                     "title": "培植牛黄研究技术指导原则（2026年第56号）",
                     "path": "04_技术指导原则/CDE_指导原则/培植牛黄研究技术指导原则2026年第56号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/69c8f33ed4f5976c55f519a67340fce4"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告（2026年第112号）",
+                    "path": "03_部门规章/关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告（2026年第112号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261127180612165.html"
+                  },
+                  {
+                    "title": "关于优化中药审评审批工作有关事项的公告（征求意见稿）",
+                    "path": "03_部门规章/关于优化中药审评审批工作有关事项的公告（征求意见稿）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261127180132139.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
                   }
                 ]
               },
@@ -20764,6 +21252,21 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告（2026年第112号）",
+                    "path": "03_部门规章/关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告（2026年第112号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261127180612165.html"
+                  },
+                  {
+                    "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
+                    "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
                   }
                 ]
               },
@@ -20779,6 +21282,11 @@ const KB_DATA = {
                     "title": "FDA Guidance: Botanical Drug Products",
                     "source": "FDA",
                     "url": "https://www.fda.gov/"
+                  },
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
                   }
                 ]
               },
@@ -21039,6 +21547,21 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告（2026年第112号）",
+                    "path": "03_部门规章/关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告（2026年第112号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261127180612165.html"
+                  },
+                  {
+                    "title": "关于优化中药审评审批工作有关事项的公告（征求意见稿）",
+                    "path": "03_部门规章/关于优化中药审评审批工作有关事项的公告（征求意见稿）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261127180132139.html"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -21582,6 +22105,21 @@ const KB_DATA = {
                     "title": "国家药监局关于保和颗粒等8个品种转换为非处方药的公告（2026年第111号）",
                     "path": "03_部门规章/国家药监局关于保和颗粒等8个品种转换为非处方药的公告（2026年第111号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261124180021130.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告（2026年第112号）",
+                    "path": "03_部门规章/关于推进药品上市许可持有人深入开展中药注射剂上市后研究和评价工作的公告（2026年第112号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261127180612165.html"
+                  },
+                  {
+                    "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
+                    "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
                   }
                 ]
               },
@@ -21613,6 +22151,11 @@ const KB_DATA = {
                     "title": "FDA Guidance: Changes to an Approved NDA",
                     "source": "FDA",
                     "url": "https://www.fda.gov/"
+                  },
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
                   }
                 ]
               },
@@ -22323,6 +22866,11 @@ const KB_DATA = {
                     "title": "中医药传统知识保护条例（国务院令第850号）",
                     "path": "02_行政法规/中医药传统知识保护条例.md",
                     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -22646,6 +23194,21 @@ const KB_DATA = {
                     "title": "培植牛黄研究技术指导原则（2026年第56号）",
                     "path": "04_技术指导原则/CDE_指导原则/培植牛黄研究技术指导原则2026年第56号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/69c8f33ed4f5976c55f519a67340fce4"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "关于优化中药审评审批工作有关事项的公告（征求意见稿）",
+                    "path": "03_部门规章/关于优化中药审评审批工作有关事项的公告（征求意见稿）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261127180132139.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
                   }
                 ]
               },
@@ -22904,12 +23467,23 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
                   }
                 ]
               },
               "international": {
                 "requirements": [],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  }
+                ]
               },
               "guidance": [
                 "临床用饮片应有完整追溯",
@@ -23132,6 +23706,16 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "关于优化中药审评审批工作有关事项的公告（征求意见稿）",
+                    "path": "03_部门规章/关于优化中药审评审批工作有关事项的公告（征求意见稿）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261127180132139.html"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -23583,6 +24167,11 @@ const KB_DATA = {
                     "title": "中医药传统知识保护条例（国务院令第850号）",
                     "path": "02_行政法规/中医药传统知识保护条例.md",
                     "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
                   }
                 ]
               },
@@ -23605,7 +24194,13 @@ const KB_DATA = {
                     "guidance": "指导：IV期安全性监测，药物警戒体系，变更分类管理，再注册前6个月申请。"
                   }
                 ],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  }
+                ]
               },
               "guidance": [
                 "药材产地变更应进行质量对比",
@@ -24248,6 +24843,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
+                    "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
                   }
                 ]
               },
@@ -24533,6 +25133,16 @@ const KB_DATA = {
                     "title": "推进新方法（NAMs）研究和应用试点计划（\"先锋计划\"）（2026年第46号）",
                     "path": "04_技术指导原则/CDE_指导原则/推进新方法NAMs先锋计划2026年第46号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/8b24b04aacebe3269470c30ac806a634"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）",
+                    "path": "03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html"
+                  },
+                  {
+                    "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
+                    "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
                   }
                 ]
               },
@@ -24803,12 +25413,23 @@ const KB_DATA = {
                     "title": "申办者临床试验期间安全性快速报告的信息收集、分析与报告技术指导原则（2026年第55号）",
                     "path": "04_技术指导原则/CDE_指导原则/申办者临床试验期间安全性快速报告技术指导原则2026年第55号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/4a6bfefc8335549472fb2f7a5b710a17"
+                  },
+                  {
+                    "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
+                    "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
                   }
                 ]
               },
               "international": {
                 "requirements": [],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  }
+                ]
               },
               "guidance": [
                 "建立追溯体系",
@@ -25014,6 +25635,11 @@ const KB_DATA = {
                     "title": "关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）",
                     "path": "03_部门规章/关于印发第六批鼓励研发申报儿童药品清单的通知（国卫办药政函〔2026〕358号）.md",
                     "url": "https://www.nhc.gov.cn/yaozs/c100098/202611/6c99b41c836b4707903fca5b3a9c6911.shtml"
+                  },
+                  {
+                    "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
+                    "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
                   }
                 ]
               },
@@ -25434,6 +26060,11 @@ const KB_DATA = {
                     "title": "国家药监局 海关总署关于在北京口岸开展进口药品通关电子化试点工作有关事项的公告（2026年第91号）",
                     "path": "03_部门规章/国家药监局海关总署关于在北京口岸开展进口药品通关电子化试点工作有关事项的公告(2026年第91号).md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20260921091608111.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+                    "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
                   }
                 ]
               },
@@ -25456,7 +26087,13 @@ const KB_DATA = {
                     "guidance": "指导：IV期安全性监测，药物警戒体系，变更分类管理，再注册前6个月申请。"
                   }
                 ],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  }
+                ]
               },
               "guidance": [
                 "关注纯化设备维护和更换",
@@ -26345,6 +26982,106 @@ const KB_DATA = {
           "生物等效性",
           "ICH",
           "药学研究"
+        ]
+      },
+      {
+        "term": "ICH M15 适用公告（2026年第119号）",
+        "definition": "NMPA 2026-12-09 公告：自 2027-06-08 起开始的相关研究均适用 ICH M15《模型引导的药物研发一般原则》，标志 MIDD 建模与模拟在中国正式实施。",
+        "see": [
+          "ICH",
+          "非临床与临床申报",
+          "药学研究",
+          "定量药理"
+        ]
+      },
+      {
+        "term": "ICH M11 适用公告（2026年第118号）",
+        "definition": "NMPA 2026-12-09 公告：自 2027-06-08 起提交的临床试验申请均适用 ICH M11（CeSHarP）指导原则、模板与技术规范，IND 方案须电子结构化。",
+        "see": [
+          "ICH",
+          "临床研究",
+          "新药上市申请",
+          "药物临床试验"
+        ]
+      },
+      {
+        "term": "E2D(R1) 适用公告（2026年第116号）",
+        "definition": "NMPA 2026-12-03 公告：2026-12-01 起个例安全性报告工作可适用 E2D(R1)，2027-06-01 起应当适用；药物警戒体系文件须按期转换。",
+        "see": [
+          "药物警戒",
+          "上市后研究",
+          "ICSR",
+          "ICH"
+        ]
+      },
+      {
+        "term": "细胞与基因治疗药品先锐计划",
+        "definition": "CDE 2026 年第 61 号通告发布的 CGT 专项支持计划，与 NMPA 2026 年第 115 号公告配套，提供 I 类会议、受理靠前服务、优先审评与注册检验早期介入。",
+        "see": [
+          "细胞与基因治疗产品",
+          "非临床与临床申报",
+          "新药上市申请",
+          "临床研究"
+        ]
+      },
+      {
+        "term": "中药注射剂上市后研究和评价（112号公告）",
+        "definition": "三部门 2026 年第 112 号公告：针对 2019 年药品管理法实施前已上市中药注射剂，要求物质基础/作用机制研究、临床价值获益风险评价；数据须真实准确完整可追溯。",
+        "see": [
+          "中药制剂",
+          "上市后研究",
+          "无菌药品",
+          "药品再评价"
+        ]
+      },
+      {
+        "term": "药品审评书面发补标准（2026修订）",
+        "definition": "CDE 2026 年第 62 号通告修订《补充资料工作程序》及附件《药品审评书面发补标准》，2020 年第 42 号试行版同时废止。",
+        "see": [
+          "新药上市申请",
+          "注册事务",
+          "发补",
+          "CDE"
+        ]
+      },
+      {
+        "term": "ICH Q3C(R10) 残留溶剂（Step 3 草案）",
+        "definition": "2026-12-10 CDE 征求 ICH Q3C(R10) 草案意见，截止 2027-01-15；关注二氯甲烷、DMF、乙二醇专属 PDE 修订，尚未生效。",
+        "see": [
+          "ICH",
+          "药学研究",
+          "杂质",
+          "残留溶剂"
+        ]
+      },
+      {
+        "term": "E6(R3) Annex 2（GCP 附件2）",
+        "definition": "ICH GCP 附件 2 最终版（FDA 2026-12-03 发布）：覆盖去中心化/实用性试验与真实世界数据，强调质量源于设计与风险相称框架。",
+        "see": [
+          "药物临床试验",
+          "ICH",
+          "真实世界证据",
+          "质量源于设计"
+        ]
+      },
+      {
+        "term": "病原微生物实验室生物安全分级",
+        "definition": "国务院令第424号（2026 第四次修订）：病原微生物分四类、实验室分四级；一/二级实验室市级备案，三/四级须国家认可（5年有效）并省级以上批准。",
+        "see": [
+          "GLP",
+          "生物制品",
+          "非临床与临床申报",
+          "生物安全"
+        ]
+      },
+      {
+        "term": "真实世界证据扩展儿童适应症",
+        "definition": "CDE 2026 年第 60 号（试行）：规范以真实世界研究支持已上市药品增加儿童适应症的沟通交流路径，为 2026-07-14 征求意见稿正式版。",
+        "see": [
+          "儿童用药",
+          "临床研究",
+          "真实世界证据",
+          "上市后研究"
         ]
       }
     ]

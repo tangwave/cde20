@@ -369,3 +369,17 @@
   .mindmap-portal-summary { gap: 8px; }
 }
 
+/* 2026-12 法规速递条：与现有门户卡片风格一致，无内联脚本 */
+.kb-update-strip { margin: 12px 0 16px; padding: 12px 14px; border: 1px solid var(--border-color, #d7e3f0); border-left: 4px solid #1565c0; border-radius: 10px; background: var(--card-bg, #f7fbff); }
+.kb-update-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+.kb-update-badge { font-weight: 700; color: #0c447c; font-size: 14px; }
+.kb-update-count { font-size: 12px; opacity: .75; }
+.kb-update-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.kb-update-link { display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 999px; border: 1px solid #cfe0f4; background: var(--card-bg, #fff); color: var(--text-color, #1f2937); font-size: 12px; text-decoration: none; transition: transform .12s ease, box-shadow .12s ease; }
+.kb-update-link:hover { transform: translateY(-1px); box-shadow: 0 2px 8px rgba(12,68,124,.14); text-decoration: none; }
+.kb-update-link em { font-style: normal; font-weight: 700; font-size: 11px; color: #fff; background: #1565c0; border-radius: 6px; padding: 1px 6px; }
+.kb-update-foot { margin-top: 8px; font-size: 11px; opacity: .68; }
+@media (prefers-color-scheme: dark) {
+  .kb-update-strip { border-color: #274867; background: #10243a; }
+  .kb-update-link { border-color: #2e5170; background: #142c45; color: #dce8f5; }
+}

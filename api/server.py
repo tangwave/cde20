@@ -338,6 +338,10 @@ LLM_PRESETS_DEFAULT = [
      "base_url": "https://api.upstage.ai/v1/solar",
      "models": ["solar-pro4", "solar-mini4"],
      "default_model": "solar-pro4"},
+    {"id": "coarena", "name": "Coarena（每日免费额度 · 免绑卡 · OpenAI/Anthropic 双协议 · 24款模型）",
+     "base_url": "https://coarena.ai/api/v1",
+     "models": ["deepseek-v4-1-flash-1017", "gemini-3-8-flash", "glm-5-3-flash", "gpt-6-luna", "ergo-1-0", "minimax-m3-1-flash", "qwen3-8-2-4t-a95b"],
+     "default_model": "deepseek-v4-1-flash-1017"},
 ]
 
 LLM_PRESETS_FILE = os.path.join(APP_DIR, "llm_presets.json")
