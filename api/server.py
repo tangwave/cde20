@@ -342,6 +342,22 @@ LLM_PRESETS_DEFAULT = [
      "base_url": "https://coarena.ai/api/v1",
      "models": ["deepseek-v4-1-flash-1017", "gemini-3-8-flash", "glm-5-3-flash", "gpt-6-luna", "ergo-1-0", "minimax-m3-1-flash", "qwen3-8-2-4t-a95b"],
      "default_model": "deepseek-v4-1-flash-1017"},
+    {"id": "zai", "name": "Z AI 智谱国际（GLM-4.7/4.5-Flash 永久免费 · 无限额 · 免信用卡）",
+     "base_url": "https://api.z.ai/api/paas/v4/",
+     "models": ["glm-4.7-flash", "glm-4.5-flash", "glm-4.6v-flash"],
+     "default_model": "glm-4.7-flash", "custom": False},
+    {"id": "sambanova", "name": "SambaNova Cloud（每模型 20 次/日 · 20 万 token/日 · 免绑卡）",
+     "base_url": "https://api.sambanova.ai/v1",
+     "models": ["gpt-oss-120b", "Meta-Llama-3.3-70B-Instruct", "Qwen3-235B-A22B", "DeepSeek-R1"],
+     "default_model": "gpt-oss-120b", "custom": False},
+    {"id": "aionlabs", "name": "Aion Labs（免费档 15 次/分 · 2 万 token/日 · OpenAI 兼容）",
+     "base_url": "https://api.aionlabs.ai/v1",
+     "models": ["aion-labs/aion-3.0-mini"],
+     "default_model": "aion-labs/aion-3.0-mini", "custom": False},
+    {"id": "typhoon", "name": "Typhoon（OpenTyphoon 泰语/多语开源 · 200 次/分 · 免费档）",
+     "base_url": "https://api.opentyphoon.ai/v1",
+     "models": ["typhoon-v2.5-30b-a3b-instruct"],
+     "default_model": "typhoon-v2.5-30b-a3b-instruct", "custom": False},
 ]
 
 LLM_PRESETS_FILE = os.path.join(APP_DIR, "llm_presets.json")

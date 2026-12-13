@@ -1,9 +1,9 @@
 const KB_DATA = {
   "meta": {
     "title": "海云AI · 药品研发生产 QA 专家",
-    "version": "3.3",
-    "lastUpdated": "2026-12-10",
-    "totalDocs": 2332,
+    "version": "3.4",
+    "lastUpdated": "2026-12-13",
+    "totalDocs": 2334,
     "description": "深耕药品研发生产数十年的 QA 专家，熟悉全生命周期法规与各项注册申报要求"
   },
   "stages": [
@@ -96,7 +96,7 @@ const KB_DATA = {
           "gmpAppendix": "GMP 附录1",
           "icon": "💉",
           "color": "#1565C0",
-          "description": "无菌药品是指法定药品标准中列有无菌检查项目的制剂和原料药，包括注射剂、滴眼剂、无菌软膏剂等。无菌药品的生产须满足无菌保证要求，严格控制微生物、微粒和细菌内毒素污染。",
+          "description": "无菌药品是指法定药品标准中列有无菌检查项目的制剂和原料药，包括注射剂、滴眼剂、无菌软膏剂等。无菌药品的生产须满足无菌保证要求，严格控制微生物、微粒和细菌内毒素污染。 【2026-12 动态】ICH Q1 稳定性试验合并版（Step4）发布，覆盖全生命周期稳定性研究。",
           "subCategories": [
             "注射剂（小容量注射剂、大容量注射剂）",
             "粉针剂（冻干粉针剂、无菌分装粉针剂）",
@@ -754,6 +754,16 @@ const KB_DATA = {
                     "按ICH Q2完成方法学验证",
                     "将方法纳入检验规程并做必要的方法转移"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -838,6 +848,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -1113,6 +1128,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -1299,6 +1324,16 @@ const KB_DATA = {
                     "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
                     "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
                     "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -1986,6 +2021,16 @@ const KB_DATA = {
                     "组织评审形成受控质量标准并随阶段更新",
                     "上市后依数据积累定期复评质量标准适用性"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -2156,6 +2201,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -2584,6 +2634,16 @@ const KB_DATA = {
                     "组织评审形成受控质量标准并随阶段更新",
                     "上市后依数据积累定期复评质量标准适用性"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -2761,6 +2821,11 @@ const KB_DATA = {
                     "title": "国家药监局关于修订氟康唑片等全身用氟康唑制剂说明书的公告（2026年第120号）",
                     "path": "03_部门规章/国家药监局关于修订氟康唑片等全身用氟康唑制剂说明书的公告（2026年第120号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypshmshxdgg/20261209154018135.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -3559,6 +3624,16 @@ const KB_DATA = {
                     "在稳定性考察中监测晶型稳定性",
                     "工艺/储存变更时复核晶型控制"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -3643,6 +3718,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -3911,6 +3991,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -4078,6 +4168,16 @@ const KB_DATA = {
                     "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
                     "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
                     "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -4685,6 +4785,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -4843,6 +4953,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -5217,6 +5332,16 @@ const KB_DATA = {
                     "组织评审形成受控质量标准并随阶段更新",
                     "上市后依数据积累定期复评质量标准适用性"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -5358,6 +5483,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
                     "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -6173,6 +6303,16 @@ const KB_DATA = {
                     "开展辐射剂量学评估与体内代谢研究",
                     "对放化纯度做趋势分析并持续评估辐射安全"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -6275,6 +6415,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -6524,6 +6669,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -6731,6 +6886,16 @@ const KB_DATA = {
                     "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
                     "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
                     "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -7413,6 +7578,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -7577,6 +7752,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -8017,6 +8197,16 @@ const KB_DATA = {
                     "开展辐射剂量学评估与体内代谢研究",
                     "对放化纯度做趋势分析并持续评估辐射安全"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -8195,6 +8385,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
                     "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -8888,6 +9083,16 @@ const KB_DATA = {
                     "将溶出度纳入质量标准与批放行",
                     "对溶出数据做趋势分析支持变更评估"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -8955,6 +9160,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -9164,6 +9374,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -9296,6 +9516,16 @@ const KB_DATA = {
                     "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
                     "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
                     "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -9868,6 +10098,16 @@ const KB_DATA = {
                     "在 Pre-IND/沟通交流中提出优先审评审批诉求",
                     "同步评估基本药物目录与医保目录衔接路径"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -10011,6 +10251,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -10324,6 +10569,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -10455,6 +10710,11 @@ const KB_DATA = {
                     "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
                     "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -10526,7 +10786,7 @@ const KB_DATA = {
           "gmpAppendix": "GMP 附录3",
           "icon": "🧬",
           "color": "#2E7D32",
-          "description": "生物制品包括疫苗、血液制品、生物技术制品等，以微生物、细胞、动物或人源组织和体液等为原料制备。生物制品具有分子结构复杂、质量属性多样的特点，对生产过程控制要求极高。（2026-09 动态：CDE 发布《联合疫苗分段生产药学研究技术要求（征求意见稿）》与《药物临床试验计算机化系统和电子数据指导原则》（2026年第44号），并公开征求 ICH E14/S7B 问答中文翻译稿及实施建议。）",
+          "description": "生物制品包括疫苗、血液制品、生物技术制品等，以微生物、细胞、动物或人源组织和体液等为原料制备。生物制品具有分子结构复杂、质量属性多样的特点，对生产过程控制要求极高。（2026-09 动态：CDE 发布《联合疫苗分段生产药学研究技术要求（征求意见稿）》与《药物临床试验计算机化系统和电子数据指导原则》（2026年第44号），并公开征求 ICH E14/S7B 问答中文翻译稿及实施建议。） 【2026-12 动态】ICH Q1 合并版纳入生物制品/疫苗稳定性；CFDI 发布 GLP 机构年度报告撰写指南正式版。",
           "subCategories": [
             "疫苗（灭活疫苗、减毒活疫苗、重组疫苗）",
             "重组蛋白制品",
@@ -11220,6 +11480,16 @@ const KB_DATA = {
                     "评估并监测产品免疫原性风险",
                     "趋势异常时调查并联动可比性/变更评估"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -11297,6 +11567,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -11612,6 +11887,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -11783,6 +12068,16 @@ const KB_DATA = {
                     "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
                     "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
                     "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -12490,6 +12785,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -12639,6 +12944,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -13030,6 +13340,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -13192,6 +13512,16 @@ const KB_DATA = {
                     "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
                     "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -13895,6 +14225,16 @@ const KB_DATA = {
                     "对成品做病毒安全性评估与批间一致性评价",
                     "持续评估病毒安全并形成评估报告"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -13967,6 +14307,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -14218,6 +14563,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -14338,6 +14693,16 @@ const KB_DATA = {
                     "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
                     "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
                     "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -14854,6 +15219,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -14979,6 +15354,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -15348,6 +15728,16 @@ const KB_DATA = {
                     "对成品做病毒安全性评估与批间一致性评价",
                     "持续评估病毒安全并形成评估报告"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -15489,6 +15879,16 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
                     "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -16124,6 +16524,16 @@ const KB_DATA = {
                     "开展菌毒种定期检定与安全性评估",
                     "上市后开展AEFI疫苗安全性监测"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -16191,6 +16601,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -16452,6 +16867,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -16564,6 +16989,16 @@ const KB_DATA = {
                     "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
                     "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
                     "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -17042,6 +17477,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -17171,6 +17616,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -17508,6 +17958,16 @@ const KB_DATA = {
                     "开展菌毒种定期检定与安全性评估",
                     "上市后开展AEFI疫苗安全性监测"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -17649,6 +18109,16 @@ const KB_DATA = {
                     "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
                     "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -17722,7 +18192,7 @@ const KB_DATA = {
           "gmpAppendix": "GMP附录(细胞治疗产品)",
           "icon": "🧬",
           "color": "#2E7D32",
-          "description": "细胞与基因治疗产品包括CAR-T、TCR-T、干细胞和基因治疗产品，是前沿的治疗手段。需关注细胞鉴别、无菌控制、载体拷贝数和效价测定。",
+          "description": "细胞与基因治疗产品包括CAR-T、TCR-T、干细胞和基因治疗产品，是前沿的治疗手段。需关注细胞鉴别、无菌控制、载体拷贝数和效价测定。 【2026-12 动态】ICH Q1 合并版将 ATMP/基因治疗纳入稳定性范围，生命周期管理要求强化。",
           "subCategories": [
             "CAR-T",
             "TCR-T",
@@ -18209,6 +18679,16 @@ const KB_DATA = {
                     "结合非临床/临床数据评估并形成安全性报告",
                     "上市后持续监测安全性并联动药物警戒/趋势分析"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -18280,6 +18760,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -18498,6 +18983,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -18620,6 +19115,16 @@ const KB_DATA = {
                     "title": "细胞与基因治疗药品“先锐计划”（2026年第61号）",
                     "path": "04_技术指导原则/CDE_指导原则/细胞与基因治疗药品先锐计划2026年第61号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -19136,6 +19641,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -19295,6 +19810,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -19610,6 +20130,16 @@ const KB_DATA = {
                     "对载体滴度/细胞活力等关键属性持续监测",
                     "结合患者长期随访做上市后安全性监测"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -19752,6 +20282,16 @@ const KB_DATA = {
                     "title": "国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）",
                     "path": "03_部门规章/国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261204150407154.html"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -19828,7 +20368,7 @@ const KB_DATA = {
           "gmpAppendix": "GMP 附录5",
           "icon": "🌿",
           "color": "#8D6E63",
-          "description": "中药制剂是指在中医药理论指导下，以中药饮片为原料，按规定处方和工艺制成的制剂。（2026-09 动态：国家药监局印发《优化中药补充申请审评审批程序改革工作方案》（国药监药注〔2026〕15号），省级药监局为除中药注射剂以外的中药药学变更、说明书安全性内容修订提供前置服务。）",
+          "description": "中药制剂是指在中医药理论指导下，以中药饮片为原料，按规定处方和工艺制成的制剂。（2026-09 动态：国家药监局印发《优化中药补充申请审评审批程序改革工作方案》（国药监药注〔2026〕15号），省级药监局为除中药注射剂以外的中药药学变更、说明书安全性内容修订提供前置服务。） 【2026-12 动态】ICH Q1 合并版稳定性要求适用于中药制剂全生命周期研究。",
           "subCategories": [
             "丸剂",
             "散剂",
@@ -20429,6 +20969,16 @@ const KB_DATA = {
                     "控制农残/重金属/真菌毒素等安全性指标",
                     "对指纹图谱与关键指标做趋势分析与持续监测"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -20501,6 +21051,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -20742,6 +21297,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -20907,6 +21472,16 @@ const KB_DATA = {
                     "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
                     "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
                     "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -21428,6 +22003,16 @@ const KB_DATA = {
                     "控制农残/重金属/真菌毒素等安全性指标",
                     "对指纹图谱与关键指标做趋势分析与持续监测"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -21562,6 +22147,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -21921,6 +22511,16 @@ const KB_DATA = {
                     "备案后切换包装指令，防止新旧说明书并行使用",
                     "将变更纳入年度药品质量回顾与上市后变更管理台账"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -22120,6 +22720,11 @@ const KB_DATA = {
                     "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
                     "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -22794,6 +23399,16 @@ const KB_DATA = {
                     "对饮片批次质量做趋势监测",
                     "依数据持续优化炮制工艺与标准"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -22871,6 +23486,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -23076,6 +23696,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -23209,6 +23839,16 @@ const KB_DATA = {
                     "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
                     "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
                     "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -23599,6 +24239,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -23716,6 +24366,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -24029,6 +24684,16 @@ const KB_DATA = {
                     "控制农残/重金属/真菌毒素等安全性指标",
                     "对指纹图谱与关键指标做趋势分析与持续监测"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -24172,6 +24837,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
                     "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -24793,6 +25463,16 @@ const KB_DATA = {
                     "监控批次间纯度一致性并做趋势分析",
                     "建立配送/输送系统持续维护机制"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -24848,6 +25528,11 @@ const KB_DATA = {
                     "title": "ICH Q3C（R10）：杂质：残留溶剂的指导原则（草案，第3阶段征求意见）",
                     "path": "04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -25053,6 +25738,16 @@ const KB_DATA = {
                     "对发现的缺陷分级(严重/主要/一般)并限期整改，保留整改证据链",
                     "准备检查员会议室、受控文档调阅清单与现场动线，确保检查高效合规"
                   ]
+                },
+                {
+                  "text": "GLP 机构年度报告合规（每年 1 月 31 日前报送）",
+                  "guidance": "按 CFDI《药物非临床安全性评价研究机构年度报告撰写指南》（2026-12 正式版）编写，报告纳入药品安全信用档案。",
+                  "detail": "年度报告须含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施 GLP 总体评估与下一年度预期变更；多证书机构分别编制并上传机构信息平台。",
+                  "ref": {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md"
+                  }
                 }
               ],
               "domestic": {
@@ -25143,6 +25838,16 @@ const KB_DATA = {
                     "title": "病原微生物实验室生物安全管理条例（国务院令第424号，2026年第四次修订）",
                     "path": "02_行政法规/病原微生物实验室生物安全管理条例（2026年第四次修订）.md",
                     "url": "https://www.nhc.gov.cn/fzs/c100048/202612/7c756376923b42fe9bbe3a2c79295cbb.shtml"
+                  },
+                  {
+                    "title": "药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）",
+                    "path": "04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md",
+                    "url": "https://www.cfdi.org.cn/cfdi/resource/news/17014.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -25545,6 +26250,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -25640,6 +26355,11 @@ const KB_DATA = {
                     "title": "药品审评中心补充资料工作程序（2026年修订，第62号）",
                     "path": "04_技术指导原则/CDE_指导原则/药品审评中心补充资料工作程序（2026年修订）第62号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -25947,6 +26667,16 @@ const KB_DATA = {
                     "监控批次间纯度一致性并做趋势分析",
                     "建立配送/输送系统持续维护机制"
                   ]
+                },
+                {
+                  "text": "按 ICH Q1（Step4合并版）建立全生命周期稳定性方案",
+                  "guidance": "ICH Q1 取代 Q1A-Q1F 与 Q5C，覆盖化药/生物药/疫苗/ATMP；稳定性数据用于确定复检期、货架期与各气候带贮藏条件。",
+                  "detail": "基于科学和风险设计稳定性研究：批次选择、贮藏条件、检测频率、使用中稳定性、短期贮藏与简化/矩阵设计均须有依据；涵盖上市后变更与生命周期管理，欧盟 2027-06-10 生效。",
+                  "ref": {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -26065,6 +26795,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
                     "path": "03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html"
+                  },
+                  {
+                    "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
+                    "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
+                    "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
                   }
                 ]
               },
@@ -27081,6 +27816,26 @@ const KB_DATA = {
           "儿童用药",
           "临床研究",
           "真实世界证据",
+          "上市后研究"
+        ]
+      },
+      {
+        "term": "GLP机构年度报告撰写指南（2026正式版）",
+        "definition": "CFDI 2026-12-03 正式发布，指导药物非临床安全性评价研究机构履行年度报告责任：内容含机构基本情况及变更、质量管理体系运行、研究工作实施、境内外检查、实施GLP总体评估与下一年度预期变更；每年1月31日前上传至机构信息平台，报告纳入药品安全信用档案。替代2026-08-04征求意见稿。",
+        "see": [
+          "GLP",
+          "非临床与临床申报",
+          "质量保证",
+          "药物非临床安全性评价"
+        ]
+      },
+      {
+        "term": "ICH Q1 稳定性试验（合并版）",
+        "definition": "ICH 2026-11-17 Step 4 通过、Step 5 实施的合并修订版稳定性指南，取代 ICH Q1A-Q1F 与 Q5C 七个分册；覆盖化药、生物技术药、疫苗、ATMP、基因治疗与药械组合产品，强化基于科学/风险的稳定性设计与生命周期管理。欧盟 2027-06-10 生效。",
+        "see": [
+          "ICH",
+          "药学研究",
+          "稳定性",
           "上市后研究"
         ]
       }

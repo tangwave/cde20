@@ -1,6 +1,6 @@
 # 药品法规知识库 · 总索引
 
-> 自动生成于 2026-12-10 ｜ 共 2332 篇文档 ｜ 由 `scripts/update_kb.py` 维护
+> 自动生成于 2026-12-13 ｜ 共 2334 篇文档 ｜ 由 `scripts/update_kb.py` 维护
 
 > 分类：法律 · 行政法规 · 部门规章 · 技术指导原则 · 行业共识
 
@@ -9,7 +9,7 @@
 - 法律：31 篇
 - 行政法规：31 篇
 - 部门规章：318 篇
-- 技术指导原则：1944 篇
+- 技术指导原则：1946 篇
 - 行业共识：8 篇
 
 ## 法律（31 篇）
@@ -407,7 +407,7 @@
 | [关于加强中药品种保护工作的公告（征求意见稿）](https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20260709173122148.html) | 国家药监局综合司 | （征求意见中） | 征求意见中（截止 2026-08-06） | [本地](03_部门规章/加强中药品种保护公告征求意见稿.md) |
 | ["国家药监局综合司公开征求《关于药品委托分段生产有关事项的公告（征求意见稿）》意见"](https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261113111413106.html) | 国家药监局综合司 | （征求意见中，尚未施行） | 征求意见中（截止 2026-11-30） | [本地](03_部门规章/关于药品委托分段生产有关事项的公告征求意见稿.md) |
 
-## 技术指导原则（1944 篇）
+## 技术指导原则（1946 篇）
 
 | 标题 | 发布机构 | 生效日期 | 状态 | 来源 |
 |------|----------|----------|------|------|
@@ -544,6 +544,7 @@
 | ["国家药监局 国家卫生健康委关于颁布2025年版《中华人民共和国药典》的公告（2025年第29号）"]("https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjyp/20250325183810122.html") | "国家药监局、国家卫生健康委" | "2025-10-01" | "现行有效" | [本地](04_技术指导原则/药典指导原则/ChP2025_颁布公告2025年第29号.md) |
 | ["国家药监局关于实施2025年版《中华人民共和国药典》有关事宜的公告（2025年第32号）"]("https://www.nmpa.gov.cn/xxgk/fgwj/gzwj/gzwjyp/20250325184202175.html") | "国家药品监督管理局" | "2025-10-01" | "现行有效" | [本地](04_技术指导原则/药典指导原则/ChP2025_实施公告2025年第32号.md) |
 | ["关于 ICH Q3C 及 2025 年版《中国药典》化学药物中残留溶剂风险评估与控制的问答"]("https://www.cnpharm.com/upload/resources/file/2026/01/23/183750.pdf") | "中国医药报（cnpharm）/ 国家药监局药审中心解读" | "2026-01-23" | "现行有效（基于 ICH Q3C 与 2025 版《中国药典》）" | [本地](04_技术指导原则/ICH_转化/Q3C_残留溶剂问答_cnpharm.md) |
+| ["药物非临床安全性评价研究机构年度报告撰写指南（2026-12 正式发布）"]("https://www.cfdi.org.cn/cfdi/resource/news/17014.html") | "国家药品监督管理局药品审核查验中心（CFDI）" | "2026-12-03（药物非临床安全性评价研究机构 2026 年年度报告即按本指南编写报送）" | "现行有效（正式发布；替代 2026-08-04《药物非临床研究机构年度报告指南（征求意见稿）》）" | [本地](04_技术指导原则/CFDI_检查指南/药物非临床安全性评价研究机构年度报告撰写指南（2026-12正式发布）.md) |
 | ["药物临床试验生物样品分析实验室合规性回顾报告（2026年第42号通告）"]("https://www.cde.org.cn/main/news/viewInfoCommon/a0a6727013b8c545df6f114f3f8dad1f") | "国家药品监督管理局药品审评中心（CDE）" | "2027-02-01" | "现行有效（自 2027-02-01 起受理的药品上市许可申请适用）" | [本地](04_技术指导原则/CDE_指导原则/药物临床试验生物样品分析实验室合规性回顾报告2026年第42号.md) |
 | ["ICH Q4B 附录13 粉末的堆密度和振实密度测定法（Bulk Density and Tapped Density of Powders）"]("https://db.ouryao.com/ich/content.php?lang=cn&id=29") | "ICH（Q4B 专家工作组 EWG）" | "Step 5（2010）" | "现行有效（ICH Q4B Annex 13 Step 5）" | [本地](04_技术指导原则/ICH_转化/ICH-Q4B-Annex13堆密度振实密度.md) |
 | ["USP<1058> 分析仪器确认（Analytical Instrument Qualification, AIQ）"]("https://www.drugfuture.com/Pharmacopoeia/usp35/ (USP35 镜像原文）") | "USP–NF" | "USP35（2012）" | 现行有效（USP35 版，供研究参考） | [本地](04_技术指导原则/药典指导原则/USP_1058.md) |
@@ -555,6 +556,7 @@
 | ["USP<71> 无菌检查法（Sterility Tests）"]("https://www.drugfuture.com/Pharmacopoeia/usp35/ (USP35 镜像原文）") | "USP–NF" | "USP35（2012）" | 现行有效（USP35 版，供研究参考） | [本地](04_技术指导原则/药典指导原则/USP_71.md) |
 | ["USP<788> 注射用粒及不溶性微粒检查法（Particulate Matter in Injections）"]("https://www.drugfuture.com/Pharmacopoeia/usp35/ (USP35 镜像原文）") | "USP–NF" | "USP35（2012）" | 现行有效（USP35 版，供研究参考） | [本地](04_技术指导原则/药典指导原则/USP_788.md) |
 | ["国家药监局综合司关于印发药品上市许可持有人委托生产现场检查指南的通知"]("https://www.nmpa.gov.cn/../xxgk/fgwj/gzwj/gzwjyp/20231024161543188.html") | "国家药监局" | "发布之日" | "现行有效" | [本地](04_技术指导原则/CFDI_检查指南/国家药监局综合司关于印发药品上市许可持有人委托生产现场检查指南的通知.md) |
+| ["ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）"]("https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf") | "ICH（国际人用药品注册技术协调会）" | "欧盟 Step 5 生效 2027-06-10；中国转化实施待 NMPA 公告" | "现行有效（ICH Step 5 实施阶段，2026-11-17 Step 4 通过）" | [本地](04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md) |
 | ["药品追溯系统基本技术要求（修订征求意见稿）"]("https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20260803112350117.html") | "国家药品监督管理局信息中心" | "（征求意见中）" | "征求意见中（截止 2026-09-03）" | [本地](04_技术指导原则/NMPA_指导原则/药品追溯系统基本技术要求修订征求意见稿.md) |
 | ["ICH S13 Nonclinical Safety Evaluation of Oligonucleotide-based Therapeutics（Draft Guideline，Step 2b）"](https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1124.pdf) | 国际人用药品注册技术协调会（ICH） | '' | 征求意见中（ICH Step 2b/Step 3，尚未生效；中国转化实施待NMPA/CDE发布） | [本地](04_技术指导原则/ICH_转化/ICH-S13-寡核苷酸类治疗药物非临床安全性评价草案.md) |
 | ["12岁以下儿童艾滋病信息披露指南"](https://www.cde.org.cn/zdyz/guideGwView/016a7b8dcc1f21ed68ced023a850d2b2) | 2011年WHO发布 | — | 现行有效 | [本地](04_技术指导原则/国外指导原则参考/12岁以下儿童艾滋病信息披露指南.md) |
