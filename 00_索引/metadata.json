@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T21:30:22",
-  "total": 2334,
+  "generated_at": "2026-12-17T20:02:50",
+  "total": 2336,
   "documents": [
     {
       "file": "01_法律\\专利法.md",
@@ -2783,6 +2783,19 @@
       "category": "03_部门规章",
       "category_label": "部门规章",
       "summary": "NMPA 2026年第85号公告，要求药品全品种赋码、全链条扫码（应赋尽赋、见码必扫），压实持有人、生产、经营、使用及追溯系统运营各方责任，强化追溯数据真实完整与异常预警。"
+    },
+    {
+      "file": "03_部门规章\\国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+      "title": "\"国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》国际人用药品注册技术协调会指导原则问答文件的公告（2026年第123号）\"",
+      "type": "部门规章",
+      "issuer": "国家药监局",
+      "publish_date": "2026-12-17",
+      "effective_date": "2027-06-15",
+      "source_url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html",
+      "status": "现行有效",
+      "category": "03_部门规章",
+      "category_label": "部门规章",
+      "summary": "\"NMPA 2026年第123号公告（12-15落款、12-17发布）：自2027年6月15日启动的药物临床试验和非临床研究相关要求适用ICH E14/S7B指导原则问答文件（致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答），与M11/M15/E2D(R1)同批国际接轨落地；CDE负责实施技术指导。\""
     },
     {
       "file": "03_部门规章\\国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md",
@@ -25598,6 +25611,19 @@
       "category": "04_技术指导原则",
       "category_label": "技术指导原则",
       "summary": "\"FDA 2026-12-07发布《以电子格式提交上市后安全性报告》修订草案（docket FDA-2001-D-0067，征求意见截止2027-02-05），修订2022年4月终版，规范个例安全性报告ICSR及附件等上市后安全报告电子提交；新增医用气体CGMP/认证/上市后安全报告与标签最终规则、OTC附加条件非处方药规则的衔接。\""
+    },
+    {
+      "file": "04_技术指导原则\\国外指导原则参考\\FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+      "title": "\"FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)\"",
+      "type": "技术指导原则",
+      "issuer": "美国食品药品监督管理局（FDA，CDER/CBER）",
+      "publish_date": "2026-12-16",
+      "effective_date": "",
+      "source_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements",
+      "status": "现行有效",
+      "category": "04_技术指导原则",
+      "category_label": "技术指导原则",
+      "summary": "\"FDA 2026-12-16发布《原料药、制剂及相关标签声明的稳定性考虑》草案（docket FDA-2026-D-11617，征求意见截止2027-02-16），涵盖制剂货架期与原料药复检期/货架期支持数据、制剂使用中稳定性(in-use stability)评价、基于稳定性研究贮存条件的标签声明；适用NDA/ANDA/BLA、II型原料药DMF及OTC专论药。该草案尚未反映新修订ICH Q1，终版将对齐Q1。\""
     },
     {
       "file": "04_技术指导原则\\国外指导原则参考\\FDA生物类似药上市后生产变更问答指南2026.md",

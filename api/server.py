@@ -358,6 +358,10 @@ LLM_PRESETS_DEFAULT = [
      "base_url": "https://api.opentyphoon.ai/v1",
      "models": ["typhoon-v2.5-30b-a3b-instruct"],
      "default_model": "typhoon-v2.5-30b-a3b-instruct", "custom": False},
+    {"id": "vaaya", "name": "Vaaya（20万token/日 · 30次/分 · 免绑卡，需 GitHub 账号≥90天）",
+     "base_url": "https://vaaya.ai/api/llm/v1",
+     "models": ["vaaya/free", "openai/gpt-oss-120b:free", "deepseek/deepseek-v4-flash:free", "google/gemma-4-26b-a4b-it:free", "openai/gpt-oss-20b:free"],
+     "default_model": "vaaya/free", "custom": False},
 ]
 
 LLM_PRESETS_FILE = os.path.join(APP_DIR, "llm_presets.json")

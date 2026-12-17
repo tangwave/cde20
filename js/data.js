@@ -1,9 +1,9 @@
 const KB_DATA = {
   "meta": {
     "title": "海云AI · 药品研发生产 QA 专家",
-    "version": "3.4",
-    "lastUpdated": "2026-12-13",
-    "totalDocs": 2334,
+    "version": "3.5",
+    "lastUpdated": "2026-12-17",
+    "totalDocs": 2336,
     "description": "深耕药品研发生产数十年的 QA 专家，熟悉全生命周期法规与各项注册申报要求"
   },
   "stages": [
@@ -890,6 +890,11 @@ const KB_DATA = {
                     "title": "ICH Q8(R2): Pharmaceutical Development",
                     "source": "ICH",
                     "url": "https://www.ich.org/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -1334,6 +1339,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -1431,6 +1441,11 @@ const KB_DATA = {
                     "title": "FDA Product-Specific Guidances（新增/修订草案 29 项，91 FR 75332）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA-产品特异性指南草案与修订草案2026-11-20.md",
                     "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23692/product-specific-guidances-draft-and-revised-draft-guidances-for-industry-availability"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -1822,6 +1837,11 @@ const KB_DATA = {
                     "title": "脑胶质瘤治疗药物研发临床试验设计技术指导原则（2026年第59号）",
                     "path": "04_技术指导原则/CDE_指导原则/脑胶质瘤治疗药物研发临床试验设计技术指导原则2026年第59号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/a287929d563b344d05baf38219fdc0c6"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -2243,6 +2263,11 @@ const KB_DATA = {
                     "title": "PIC/S PI 007: Aide-Memoire on Sterile",
                     "source": "PIC/S",
                     "url": "https://picscheme.org/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -2884,6 +2909,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -3765,6 +3795,11 @@ const KB_DATA = {
                     "title": "ICH Q3A(R2): Impurities in New Drug Substances",
                     "source": "ICH",
                     "url": "https://www.ich.org/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -4178,6 +4213,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -4260,6 +4300,11 @@ const KB_DATA = {
                     "title": "FDA Product-Specific Guidances（新增/修订草案 29 项，91 FR 75332）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA-产品特异性指南草案与修订草案2026-11-20.md",
                     "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23692/product-specific-guidances-draft-and-revised-draft-guidances-for-industry-availability"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -4612,6 +4657,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
                     "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -4995,6 +5045,11 @@ const KB_DATA = {
                     "title": "FDA OTC Monograph Order Requests: Format and Content（Final, 2026-11）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA-OTC专著申请命令格式与内容最终指南2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/over-counter-monograph-order-requests-format-and-content"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -5541,6 +5596,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -6467,6 +6527,11 @@ const KB_DATA = {
                     "title": "ICRP Publication 103: The 2007 Recommendations",
                     "source": "ICRP",
                     "url": "https://www.icrp.org/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -6896,6 +6961,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -7005,6 +7075,11 @@ const KB_DATA = {
                     "title": "ICH S13 寡核苷酸类治疗药物非临床安全性评价（Step 2b 草案，尚未生效）",
                     "path": "04_技术指导原则/ICH_转化/ICH-S13-寡核苷酸类治疗药物非临床安全性评价草案.md",
                     "url": "https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1124.pdf"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -7381,6 +7456,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
                     "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -7817,6 +7897,11 @@ const KB_DATA = {
                     "title": "IAEA GSR Part 3: Radiation Protection and Safety",
                     "source": "IAEA",
                     "url": "https://www.iaea.org/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -8466,6 +8551,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -9183,7 +9273,13 @@ const KB_DATA = {
                     "guidance": ""
                   }
                 ],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  }
+                ]
               },
               "guidance": [],
               "cases": [],
@@ -9526,6 +9622,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -9563,6 +9664,11 @@ const KB_DATA = {
                     "title": "FDA Product-Specific Guidances（新增/修订草案 29 项，91 FR 75332）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA-产品特异性指南草案与修订草案2026-11-20.md",
                     "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23692/product-specific-guidances-draft-and-revised-draft-guidances-for-industry-availability"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -9933,6 +10039,11 @@ const KB_DATA = {
                     "title": "慢性乙型肝炎肝纤维化治疗药物临床试验技术指导原则（2026年第63号）",
                     "path": "04_技术指导原则/CDE_指导原则/慢性乙型肝炎肝纤维化治疗药物临床试验技术指导原则2026年第63号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2ac84aac943ac7ad2b106c4b13d29696"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -10279,6 +10390,11 @@ const KB_DATA = {
                     "title": "FDA OTC Monograph Order Requests: Format and Content（Final, 2026-11）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA-OTC专著申请命令格式与内容最终指南2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/over-counter-monograph-order-requests-format-and-content"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -10738,6 +10854,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -11614,6 +11735,11 @@ const KB_DATA = {
                     "title": "FDA Points to Consider in the Manufacture and Testing of Monoclonal Antibody Products",
                     "source": "FDA",
                     "url": "https://www.fda.gov/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -12078,6 +12204,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -12156,6 +12287,11 @@ const KB_DATA = {
                     "title": "ICH S13 寡核苷酸类治疗药物非临床安全性评价（Step 2b 草案，尚未生效）",
                     "path": "04_技术指导原则/ICH_转化/ICH-S13-寡核苷酸类治疗药物非临床安全性评价草案.md",
                     "url": "https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1124.pdf"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -12593,6 +12729,11 @@ const KB_DATA = {
                     "title": "慢性乙型肝炎肝纤维化治疗药物临床试验技术指导原则（2026年第63号）",
                     "path": "04_技术指导原则/CDE_指导原则/慢性乙型肝炎肝纤维化治疗药物临床试验技术指导原则2026年第63号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/2ac84aac943ac7ad2b106c4b13d29696"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -12986,6 +13127,11 @@ const KB_DATA = {
                     "title": "FDA 生物类似药上市后生产变更问答（Final 2026-10-09）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA生物类似药上市后生产变更问答指南2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/postapproval-manufacturing-changes-biosimilar-and-interchangeable-biosimilar-products-questions-and"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -13580,6 +13726,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -14349,6 +14500,11 @@ const KB_DATA = {
                     "title": "WHO TRS 978 Annex 4: Guidelines on Quality Assurance for Blood Products",
                     "source": "WHO",
                     "url": "https://www.who.int/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -14703,6 +14859,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -14754,6 +14915,11 @@ const KB_DATA = {
                     "title": "ICH S13 寡核苷酸类治疗药物非临床安全性评价（Step 2b 草案，尚未生效）",
                     "path": "04_技术指导原则/ICH_转化/ICH-S13-寡核苷酸类治疗药物非临床安全性评价草案.md",
                     "url": "https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1124.pdf"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -15065,6 +15231,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
                     "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -15392,6 +15563,11 @@ const KB_DATA = {
                     "title": "FDA Recommendations for Reducing the Risk of Transfusion-Transmitted Hepatitis B Virus; Guidance for Industry (Final, 2026-11, docket FDA-2024-D-5942)",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reducing-risk-transfusion-transmitted-hepatitis-b-virus",
                     "source": "FDA"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -15938,6 +16114,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -16628,6 +16809,11 @@ const KB_DATA = {
                   {
                     "title": "FDA Guidance: Content and Format of Chemistry, Manufacturing and Controls Information for a Vaccine",
                     "url": "https://www.fda.gov/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -16999,6 +17185,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -17034,6 +17225,11 @@ const KB_DATA = {
                     "title": "ICH S13 寡核苷酸类治疗药物非临床安全性评价（Step 2b 草案，尚未生效）",
                     "path": "04_技术指导原则/ICH_转化/ICH-S13-寡核苷酸类治疗药物非临床安全性评价草案.md",
                     "url": "https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1124.pdf"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -17328,6 +17524,11 @@ const KB_DATA = {
                     "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
                     "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -17647,6 +17848,11 @@ const KB_DATA = {
                   {
                     "title": "FDA Guidance: Content and Format of Chemistry, Manufacturing and Controls Information for a Vaccine",
                     "url": "https://www.fda.gov/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -18150,6 +18356,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -18779,7 +18990,13 @@ const KB_DATA = {
                     "guidance": ""
                   }
                 ],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  }
+                ]
               },
               "guidance": [],
               "cases": [],
@@ -19125,6 +19342,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -19152,6 +19374,11 @@ const KB_DATA = {
                     "title": "ICH S13 寡核苷酸类治疗药物非临床安全性评价（Step 2b 草案，尚未生效）",
                     "path": "04_技术指导原则/ICH_转化/ICH-S13-寡核苷酸类治疗药物非临床安全性评价草案.md",
                     "url": "https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1124.pdf"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -19494,6 +19721,11 @@ const KB_DATA = {
                     "title": "脑胶质瘤治疗药物研发临床试验设计技术指导原则（2026年第59号）",
                     "path": "04_技术指导原则/CDE_指导原则/脑胶质瘤治疗药物研发临床试验设计技术指导原则2026年第59号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/a287929d563b344d05baf38219fdc0c6"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -19833,7 +20065,13 @@ const KB_DATA = {
                     "guidance": ""
                   }
                 ],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  }
+                ]
               },
               "guidance": [],
               "cases": [],
@@ -20315,6 +20553,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -21088,6 +21331,11 @@ const KB_DATA = {
                     "title": "EMA: Guideline on Quality of Herbal Medicinal Products",
                     "source": "EMA",
                     "url": "https://www.ema.europa.eu/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -21482,6 +21730,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -21523,6 +21776,11 @@ const KB_DATA = {
                     "title": "ICH S13 寡核苷酸类治疗药物非临床安全性评价（Step 2b 草案，尚未生效）",
                     "path": "04_技术指导原则/ICH_转化/ICH-S13-寡核苷酸类治疗药物非临床安全性评价草案.md",
                     "url": "https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1124.pdf"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -21842,6 +22100,11 @@ const KB_DATA = {
                     "title": "真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）（2026年第60号）",
                     "path": "04_技术指导原则/CDE_指导原则/真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）2026年第60号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -22171,6 +22434,11 @@ const KB_DATA = {
                     "title": "FDA Guidance: Botanical Drug Products",
                     "source": "FDA",
                     "url": "https://www.fda.gov/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -22761,6 +23029,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -23518,6 +23791,11 @@ const KB_DATA = {
                     "title": "WHO Guidelines on Quality Control for Herbal Medicines",
                     "source": "WHO",
                     "url": "https://www.who.int/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -23849,6 +24127,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -23873,6 +24156,11 @@ const KB_DATA = {
                     "title": "ICH S13 寡核苷酸类治疗药物非临床安全性评价（Step 2b 草案，尚未生效）",
                     "path": "04_技术指导原则/ICH_转化/ICH-S13-寡核苷酸类治疗药物非临床安全性评价草案.md",
                     "url": "https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1124.pdf"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -24112,6 +24400,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
                     "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -24376,7 +24669,13 @@ const KB_DATA = {
               },
               "international": {
                 "requirements": [],
-                "regulations": []
+                "regulations": [
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  }
+                ]
               },
               "guidance": [
                 "GMP检查重点关注炮制工艺和质控",
@@ -24869,6 +25168,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -25560,6 +25864,11 @@ const KB_DATA = {
                     "title": "European Pharmacopoeia: Medical Gases",
                     "source": "EDQM",
                     "url": "https://www.edqm.eu/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -25848,6 +26157,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -25877,6 +26191,11 @@ const KB_DATA = {
                     "title": "ICH S13 寡核苷酸类治疗药物非临床安全性评价（Step 2b 草案，尚未生效）",
                     "path": "04_技术指导原则/ICH_转化/ICH-S13-寡核苷酸类治疗药物非临床安全性评价草案.md",
                     "url": "https://database.ich.org/sites/default/files/ICH%20S13%20Draft%20Guideline_2026_1124.pdf"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -26123,6 +26442,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）",
                     "path": "03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html"
+                  },
+                  {
+                    "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
+                    "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
                   }
                 ]
               },
@@ -26375,6 +26699,11 @@ const KB_DATA = {
                     "title": "21 CFR 211: cGMP",
                     "source": "FDA",
                     "url": "https://www.ecfr.gov/"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -26827,6 +27156,11 @@ const KB_DATA = {
                     "title": "FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports（修订草案，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0"
+                  },
+                  {
+                    "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
                   }
                 ]
               },
@@ -27837,6 +28171,28 @@ const KB_DATA = {
           "药学研究",
           "稳定性",
           "上市后研究"
+        ]
+      },
+      {
+        "term": "E14/S7B 问答文件（2026适用）",
+        "definition": "NMPA 2026年第123号公告（12-17发布）：自2027年6月15日启动的药物临床试验和非临床研究适用ICH E14/S7B问答文件。E14规范临床QT/QTc间期延长评价（含C-QTc浓度-效应建模），S7B规范非临床致心律失常风险评价（hERG、动作电位、在体QT等）；与库内ICH E14/S7B问答R1英文原版及CDE中文翻译稿配套实施。",
+        "see": [
+          "ICH",
+          "QT/QTc",
+          "安全药理学",
+          "非临床与临床申报",
+          "临床研究"
+        ]
+      },
+      {
+        "term": "FDA稳定性与标签声明草案（2026）",
+        "definition": "FDA 2026-12-16发布草案（docket FDA-2026-D-11617，征求意见截止2027-02-16）：涵盖制剂货架期与原料药复检期支持数据、使用中稳定性(in-use stability)评价、基于贮存条件的标签声明；适用NDA/ANDA/BLA、II型DMF及OTC专论药。尚未反映新ICH Q1，终版将对齐。",
+        "see": [
+          "稳定性",
+          "ICH Q1",
+          "货架期",
+          "药学研究",
+          "上市申报"
         ]
       }
     ]
