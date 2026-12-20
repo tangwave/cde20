@@ -276,10 +276,10 @@ LLM_PRESETS_DEFAULT = [
      "base_url": "https://api.together.xyz/v1",
      "models": ["meta-llama/Llama-3.3-70B-Instruct-Turbo", "Qwen/Qwen2.5-72B-Instruct-Turbo", "deepseek-ai/DeepSeek-V3", "MiniMaxAI/MiniMax-M3"],
      "default_model": "meta-llama/Llama-3.3-70B-Instruct-Turbo", "custom": False},   # api.together.xyz 注册送试用额度(约$1), 200+开源权重模型, OpenAI 兼容
-    {"id": "cohere", "name": "Cohere（Command R 系列 · 试用密钥 1000 次/月 · OpenAI 兼容 /v2）",
+    {"id": "cohere", "name": "Cohere（Command A/R 系列 · 试用密钥 1000 次/月 · OpenAI 兼容 /compatibility/v1）",
      "base_url": "https://api.cohere.ai/compatibility/v1",
-     "models": ["command-r-plus", "command-r", "c4ai-aya-expanse-32b"],
-     "default_model": "command-r-plus", "custom": False},   # api.cohere.ai/compatibility/v1 试用密钥 1000 次/月(非生产), OpenAI 兼容
+     "models": ["command-a-plus-05-2026", "command-a-03-2026", "command-r-plus", "command-r", "command-a-reasoning-08-2025"],
+     "default_model": "command-a-plus-05-2026", "custom": False},   # api.cohere.ai/compatibility/v1 试用密钥 1000 次/月(非生产), OpenAI 兼容
     {"id": "chutes_ai", "name": "Chutes AI（llm.chutes.ai · 17 开源模型 DeepSeek/Qwen/GLM-5/MiniMax/Gemma · 免信用卡 · OpenAI 兼容 · TEE）",
      "base_url": "https://llm.chutes.ai/v1",
      "models": ["deepseek-ai/DeepSeek-V4-Flash-0731-TEE", "zai-org/GLM-5-TEE", "Qwen/Qwen3.8-27B-TEE", "MiniMaxAI/MiniMax-M2.5-TEE", "google/gemma-4-31B-turbo-TEE"],

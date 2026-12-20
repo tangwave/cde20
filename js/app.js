@@ -2209,7 +2209,7 @@ const App = {
           }
           html += '<div class="class-sub-foot">';
           html += '<button class="cls-prod-jump" data-cls-prod-jump="' + cat.id + '">🏭 按产品分类查看生产工艺 →</button>';
-          html += '<a class="cls-gloss-jump" href="gmp-glossary-network.html" target="_self" title="GMP 核心术语知识网络：112 个术语可交互图谱，贯通质量体系/厂房设备/QC/验证/偏差CAPA">🔗 术语网络</a>';
+          html += '<a class="cls-gloss-jump" href="gmp-glossary-network.html" target="_self" title="GMP 核心术语知识网络：154 个术语可交互图谱，贯通质量体系/厂房设备/QC/验证/偏差CAPA">🔗 术语网络</a>';
           html += '<button class="cls-req-jump" data-cls-req-jump="' + cat.id + '" title="下钻研发要求体系：各阶段工艺·质量·GMP 门槛">📐 研发要求体系</button>';
           html += '</div>';
           html += '</div></div>';
@@ -2449,7 +2449,7 @@ const App = {
     /* 跨界面跳转：术语网络 / 注册分类 / 分类矩阵（复用已绑定的 data-cls-lens-jump） */
     html += '<div class="cls-pd-jumps">';
     html += '<span class="cls-pd-jumps-label">🧭 相关界面：</span>';
-    html += '<a class="cls-pd-jump" href="gmp-glossary-network.html" target="_self" title="GMP 核心术语知识网络：112 个术语可交互图谱">🔗 术语网络</a>';
+    html += '<a class="cls-pd-jump" href="gmp-glossary-network.html" target="_self" title="GMP 核心术语知识网络：154 个术语可交互图谱">🔗 术语网络</a>';
     html += '<button class="cls-pd-jump" data-cls-lens-jump="reg" title="返回按注册分类视图（特殊要求 / 考量 / 申报资料 / 法规）">📋 注册分类</button>';
     html += '<button class="cls-pd-jump" data-cls-lens-jump="map" title="返回药品分类矩阵总览（四体系互通）">🗺️ 分类矩阵</button>';
     html += '</div>';

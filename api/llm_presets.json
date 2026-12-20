@@ -265,15 +265,16 @@
   },
   {
     "id": "cohere",
-    "name": "Cohere（La Plateforme · 免费试用 Key · Command/Rerank）",
-    "base_url": "https://api.cohere.com/v2",
+    "name": "Cohere（Command A/R 系列 · 试用密钥 1000 次/月 · OpenAI 兼容 /compatibility/v1）",
+    "base_url": "https://api.cohere.ai/compatibility/v1",
     "models": [
+      "command-a-plus-05-2026",
+      "command-a-03-2026",
       "command-r-plus",
       "command-r",
-      "aya-expanse-32b",
-      "command-light"
+      "command-a-reasoning-08-2025"
     ],
-    "default_model": "command-r-plus",
+    "default_model": "command-a-plus-05-2026",
     "custom": false
   },
   {
