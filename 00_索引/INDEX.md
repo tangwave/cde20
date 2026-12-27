@@ -1,6 +1,6 @@
 # 药品法规知识库 · 总索引
 
-> 自动生成于 2026-12-20 ｜ 共 2340 篇文档 ｜ 由 `scripts/update_kb.py` 维护
+> 自动生成于 2026-12-27 ｜ 共 2348 篇文档 ｜ 由 `scripts/update_kb.py` 维护
 
 > 分类：法律 · 行政法规 · 部门规章 · 技术指导原则 · 行业共识
 
@@ -8,8 +8,8 @@
 
 - 法律：31 篇
 - 行政法规：31 篇
-- 部门规章：319 篇
-- 技术指导原则：1951 篇
+- 部门规章：321 篇
+- 技术指导原则：1957 篇
 - 行业共识：8 篇
 
 ## 法律（31 篇）
@@ -84,7 +84,7 @@
 | ["国务院修改《中药品种保护条例》等行政法规部分条款"](https://www.nmpa.gov.cn/xxgk/fgwj/flxzhfg/20180930120001458.html) | 国家市场监督管理总局 | 发布之日 | 现行有效 | [本地](02_行政法规/国务院修改中药品种保护条例等行政法规部分条款.md) |
 | ["国务院关于加强食品等产品安全监督管理的特别规定"](https://www.nmpa.gov.cn/xxgk/fgwj/flxzhfg/20250415150318155.html) | 国家市场监督管理总局 | 发布之日 | 现行有效 | [本地](02_行政法规/国务院关于加强食品等产品安全监督管理的特别规定.md) |
 
-## 部门规章（319 篇）
+## 部门规章（321 篇）
 
 | 标题 | 发布机构 | 生效日期 | 状态 | 来源 |
 |------|----------|----------|------|------|
@@ -370,6 +370,8 @@
 | ["国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）"](https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html) | 国家药监局 | 2026-12-01 | 现行有效 | [本地](03_部门规章/国家药监局关于适用E2D（R1）上市后安全数据个例安全性报告管理和报告的定义与标准ICH指导原则的公告（2026年第116号）.md) |
 | ["国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）"](https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261204150407154.html) | 国家药监局 | 2026-12-04 | 现行有效 | [本地](03_部门规章/国家药监局关于优化细胞与基因治疗药品审评审批有关事项的公告（2026年第115号）.md) |
 | ["国家药监局关于修订氟康唑片等全身用氟康唑制剂说明书的公告（2026年第120号）"](https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypshmshxdgg/20261209154018135.html) | 国家药监局 | 2026-12-09 | 现行有效 | [本地](03_部门规章/国家药监局关于修订氟康唑片等全身用氟康唑制剂说明书的公告（2026年第120号）.md) |
+| ["国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）"](https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html) | 国家药品监督管理局（NMPA） | 2026-12-22 | 现行有效 | [本地](03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md) |
+| ["国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）"](https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml) | 国家卫生健康委办公厅 | 2026-12-24 | 现行有效 | [本地](03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md) |
 | ["国家药监局关于适用《M11：电子结构化协调的临床方案》国际人用药品注册技术协调会指导原则、模板和技术规范文件的公告（2026年第118号）"](https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165509136.html) | 国家药监局 | 2027-06-08 | 现行有效 | [本地](03_部门规章/国家药监局关于适用M11电子结构化协调的临床方案ICH指导原则的公告（2026年第118号）.md) |
 | ["国家药监局关于适用《M15：模型引导的药物研发一般原则》国际人用药品注册技术协调会指导原则的公告（2026年第119号）"](https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261209165628139.html) | 国家药监局 | 2027-06-08 | 现行有效 | [本地](03_部门规章/国家药监局关于适用M15模型引导的药物研发一般原则ICH指导原则的公告（2026年第119号）.md) |
 | ["国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》国际人用药品注册技术协调会指导原则问答文件的公告（2026年第123号）"](https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html) | 国家药监局 | 2027-06-15 | 现行有效 | [本地](03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md) |
@@ -408,7 +410,7 @@
 | [关于加强中药品种保护工作的公告（征求意见稿）](https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20260709173122148.html) | 国家药监局综合司 | （征求意见中） | 征求意见中（截止 2026-08-06） | [本地](03_部门规章/加强中药品种保护公告征求意见稿.md) |
 | ["国家药监局综合司公开征求《关于药品委托分段生产有关事项的公告（征求意见稿）》意见"](https://www.nmpa.gov.cn/xxgk/zhqyj/zhqyjyp/20261113111413106.html) | 国家药监局综合司 | （征求意见中，尚未施行） | 征求意见中（截止 2026-11-30） | [本地](03_部门规章/关于药品委托分段生产有关事项的公告征求意见稿.md) |
 
-## 技术指导原则（1951 篇）
+## 技术指导原则（1957 篇）
 
 | 标题 | 发布机构 | 生效日期 | 状态 | 来源 |
 |------|----------|----------|------|------|
@@ -596,6 +598,7 @@
 | ["E9.临床试验的统计学指导原则"](https://www.cde.org.cn/zdyz/guideGwView/b8e112904f86f3836b5668fb85fcc5a0) | 1998年2月ICH发布 | — | 现行有效 | [本地](04_技术指导原则/国外指导原则参考/E9.临床试验的统计学指导原则.md) |
 | ["Early-Phase IND Protocol Recommendations for Solid Tumors（实体瘤早期 IND 方案推荐意见，草案）"](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry) | "U.S. FDA 肿瘤卓越中心(OCE) / CDER / CBER" | — | 草案征求意见 | [本地](04_技术指导原则/国外指导原则参考/Early-Phase IND Protocol Recommendations for Solid Tumors（实体瘤早期IND方案草案）.md) |
 | ["FDA Providing Submissions in Electronic Format — Postmarketing Safety Reports (Revised Draft Guidance, 2026-12)"](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/providing-submissions-electronic-format-postmarketing-safety-reports-0) | 美国食品药品监督管理局（FDA，CDER/CBER） | — | 现行有效 | [本地](04_技术指导原则/国外指导原则参考/FDA以电子格式提交上市后安全性报告修订草案（2026-12）.md) |
+| ["FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)"](https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological) | U.S. Food and Drug Administration (FDA), HHS | — | 征求意见中 | [本地](04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md) |
 | ["FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)"](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements) | 美国食品药品监督管理局（FDA，CDER/CBER） | — | 现行有效 | [本地](04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md) |
 | ["FDA/DIA GCP inspection and data Reliability workshop was held successfully"](https://www.cfdi.org.cn/cfdi/resource/news/8310.html) | 国家药监局食品药品审核查验中心 | — | 现行有效 | [本地](04_技术指导原则/CFDI_检查指南/FDADIAGCPinspectionanddataReliabilityworkshopwasheldsuccessfully.md) |
 | ["FDA与生物仿制药申办方或申请人之间的正式会议"](https://www.cde.org.cn/zdyz/guideGwView/55f204dd1026229840eceeea26e60235) | 2013年3月美国FDA发布 | — | 现行有效 | [本地](04_技术指导原则/国外指导原则参考/FDA与生物仿制药申办方或申请人之间的正式会议.md) |
@@ -843,6 +846,7 @@
 | ["关于全面监督实施药品GMP认证有关问题的通告"](https://www.cfdi.org.cn/cfdi/resource/news/2414.html) | 国家药监局食品药品审核查验中心 | — | 现行有效 | [本地](04_技术指导原则/CFDI_检查指南/关于全面监督实施药品GMP认证有关问题的通告.md) |
 | ["关于全面监督实施药品GMP认证有关问题的通告【失效】"](https://www.cfdi.org.cn/cfdi/resource/news/2521.html) | 国家药监局食品药品审核查验中心 | — | 已废止 | [本地](04_技术指导原则/CFDI_检查指南/关于全面监督实施药品GMP认证有关问题的通告【失效】.md) |
 | ["关于公开征求ICH《E6(R3):药物临床试验质量管理规范(GCP)》附件2草案意见的通知"](https://www.cfdi.org.cn/cfdi/resource/news/16166.html) | 国家药监局食品药品审核查验中心 | — | 征求意见（已截止） | [本地](04_技术指导原则/ICH_转化/关于公开征求ICHE6(R3)药物临床试验质量管理规范(GCP)附件2草案意见的通知.md) |
+| ["关于公开征求ICH《M13B：口服固体速释制剂的生物等效性：其他规格的生物等效性豁免》指导原则及问答文件实施建议和中文翻译稿意见的通知"](https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67) | 国家药监局药品审评中心（CDE） | — | 征求意见中 | [本地](04_技术指导原则/ICH_转化/关于公开征求ICH M13B指导原则及问答文件实施建议和中文翻译稿意见的通知.md) |
 | ["关于公开征求ICH《Q3C（R10）：杂质：残留溶剂的指导原则》草案等相关文件意见的通知"](https://www.cde.org.cn/main/news/viewInfoCommon/2784316a4608800f377bc37fc6c8db31) | 国家药监局药品审评中心（CDE，ICH工作办公室） | — | 征求意见中 | [本地](04_技术指导原则/ICH_转化/ICH Q3C（R10）杂质残留溶剂的指导原则草案征求意见（2026-12-10）.md) |
 | ["关于公开征求ICH《Q7:原料药的药品生产质量管理规范指南》中文翻译稿意见的通知"](https://www.cfdi.org.cn/cfdi/resource/news/12845.html) | 国家药监局食品药品审核查验中心 | — | 征求意见（已截止） | [本地](04_技术指导原则/ICH_转化/关于公开征求ICHQ7原料药的药品生产质量管理规范指南中文翻译稿意见的通知.md) |
 | ["关于公开征求ICH指导原则《Q9(R1):质量风险管理》中文翻译稿意见的通知"](https://www.cfdi.org.cn/cfdi/resource/news/15117.html) | 国家药监局食品药品审核查验中心 | — | 征求意见（已截止） | [本地](04_技术指导原则/ICH_转化/关于公开征求ICH指导原则Q9(R1)质量风险管理中文翻译稿意见的通知.md) |
@@ -2275,6 +2279,10 @@
 | ["国家药监局药审中心关于发布《慢性乙型肝炎肝纤维化治疗药物临床试验技术指导原则》的通告（2026年第63号）"](https://www.cde.org.cn/main/news/viewInfoCommon/2ac84aac943ac7ad2b106c4b13d29696) | 国家药监局药品审评中心（CDE） | 2026-12-07 | 现行有效 | [本地](04_技术指导原则/CDE_指导原则/慢性乙型肝炎肝纤维化治疗药物临床试验技术指导原则2026年第63号.md) |
 | ["国家药监局药审中心关于发布《已上市中药变更规格研究技术指导原则》的通告（2026年第64号）"](https://www.cde.org.cn/main/news/viewInfoCommon/0db45df662cfa0db054621c88e0c5706) | 国家药监局药品审评中心（CDE） | 2026-12-16 | 现行有效 | [本地](04_技术指导原则/CDE_指导原则/已上市中药变更规格研究技术指导原则（2026年第64号）.md) |
 | ["关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知"](https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html) | 国家药品监督管理局药品评价中心（CDR-ADR） | 2026-12-18 | 现行有效 | [本地](04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md) |
+| ["国家药监局药审中心关于发布《流感病毒疫苗药学研究与评价技术指导原则》的通告（2026年第65号）"](https://www.cde.org.cn/main/news/viewInfoCommon/3c1e7295ce74b174978615baacfb99c0) | 国家药监局药品审评中心（CDE） | 2026-12-21 | 现行有效 | [本地](04_技术指导原则/CDE_指导原则/流感病毒疫苗药学研究与评价技术指导原则2026年第65号.md) |
+| ["国家药监局药审中心关于发布《化学原料药登记主体变更申报资料要求》的通告（2026年第67号）"](https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b) | 国家药监局药品审评中心（CDE） | 2026-12-23 | 现行有效 | [本地](04_技术指导原则/CDE_指导原则/化学原料药登记主体变更申报资料要求2026年第67号.md) |
+| ["国家药监局药审中心关于发布《原发免疫性血小板减少症创新药临床研发技术指导原则》的通告（2026年第68号）"](https://www.cde.org.cn/main/news/viewInfoCommon/8d855f73af9663a431ef08658aa5832e) | 国家药监局药品审评中心（CDE） | 2026-12-24 | 现行有效 | [本地](04_技术指导原则/CDE_指导原则/原发免疫性血小板减少症创新药临床研发技术指导原则2026年第68号.md) |
+| ["国家药监局药审中心关于发布《肿瘤主动免疫治疗产品非临床研究技术指导原则》的通告（2026年第66号）"](https://www.cde.org.cn/main/news/viewInfoCommon/6554788e49ee5d2d1a9d5a8611008f9a) | 国家药监局药品审评中心（CDE） | 2026-12-24 | 现行有效 | [本地](04_技术指导原则/CDE_指导原则/肿瘤主动免疫治疗产品非临床研究技术指导原则2026年第66号.md) |
 | ["国家药监局药审中心关于发布《化学药生物等效性试验备案范围和程序》及共性问题解答的通告（2026年第51号）"](https://www.cde.org.cn/main/news/viewInfoCommon/1f54924a85bedc8459599f83e1923852) | 国家药品监督管理局药品审评中心 | 2027-02-01 | 现行有效（2027-02-01起施行） | [本地](04_技术指导原则/CDE_指导原则/化学药生物等效性试验备案范围和程序2026年第51号.md) |
 | ["FDA Nonclinical Testing Terminology Direct Final Rule（非临床研究术语直接最终规则）"]("https://www.federalregister.gov/documents/2026/09/22/2026-19350/nonclinical-testing-terminology") | U.S. Food and Drug Administration (FDA, HHS) | 2027-02-04 | 直接最终规则（征求意见中，评论截止2026-12-07） | [本地](04_技术指导原则/国外指导原则参考/FDA非临床研究术语直接最终规则NonclinicalTestingTerminology2026.md) |
 | ["ICH Q4B：ICH 地区使用的药典正文评价与推荐 (Evaluation and Recommendation of Pharmacopoeial Texts)"](https://database.ich.org/sites/default/files/Q4B%20Guideline.pdf) | ICH | 以2025年版《中华人民共和国药典》实施公告为准 | 现行有效（与中国药典协调） | [本地](04_技术指导原则/ICH_转化/ICH-Q4B药典文本评价与推荐.md) |

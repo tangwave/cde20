@@ -317,15 +317,15 @@
   },
   {
     "id": "modelscope",
-    "name": "魔搭 ModelScope（阿里达摩院 · 每日 2000 次免费，国内直连）",
-    "base_url": "https://api.modelscope.cn/v1",
+    "name": "魔搭 ModelScope（API-Inference 魔粒每日续杯 · 国内直连 · OpenAI 兼容）",
+    "base_url": "https://api-inference.modelscope.cn/v1",
     "models": [
-      "Qwen/Qwen2.5-72B-Instruct",
-      "Qwen/Qwen3-32B",
-      "deepseek-ai/DeepSeek-V3",
-      "ZhipuAI/GLM-4-9B"
+      "Qwen/Qwen3.5-27B",
+      "Qwen/Qwen4-35B-A3B",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ZhipuAI/GLM-5.2"
     ],
-    "default_model": "Qwen/Qwen2.5-72B-Instruct",
+    "default_model": "Qwen/Qwen3.5-27B",
     "custom": false
   },
   {
@@ -880,6 +880,41 @@
       "openai/gpt-oss-20b:free"
     ],
     "default_model": "vaaya/free",
+    "custom": false
+  },
+  {
+    "id": "amd_radeon_token_factory",
+    "name": "AMD Radeon Cloud Token Factory（每日免费 pts · 国内直连 · 不消耗积分）",
+    "base_url": "https://developer.amd.com.cn/radeon/api/v1",
+    "models": [
+      "DeepSeek-V4-Flash",
+      "GLM-5.3-Flash",
+      "Qwen4-35B-A3B"
+    ],
+    "default_model": "DeepSeek-V4-Flash",
+    "custom": false
+  },
+  {
+    "id": "fortytwo",
+    "name": "Fortytwo（DeepSeek V4.1 Flash 每日 300万输入+100万输出 Token 免费 · 1M 上下文）",
+    "base_url": "https://api.fortytwo.network/v1",
+    "models": [
+      "deepseek/deepseek-v4.1-flash-1017:free"
+    ],
+    "default_model": "deepseek/deepseek-v4.1-flash-1017:free",
+    "custom": false
+  },
+  {
+    "id": "grexlabs",
+    "name": "GrexLabs（21个 :free 模型免注册免 Key · auto:free 无限量 fair use）",
+    "base_url": "https://www.grexlabs.in/api/v1",
+    "models": [
+      "auto:free",
+      "deepseek/deepseek-v4:free",
+      "nvidia/nemotron-3.5-super-vl:free",
+      "google/gemma-4-31b-it:free"
+    ],
+    "default_model": "auto:free",
     "custom": false
   }
 ]

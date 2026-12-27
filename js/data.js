@@ -1,9 +1,9 @@
 const KB_DATA = {
   "meta": {
     "title": "海云AI · 药品研发生产 QA 专家",
-    "version": "3.6",
-    "lastUpdated": "2026-12-20",
-    "totalDocs": 2340,
+    "version": "3.7",
+    "lastUpdated": "2026-12-27",
+    "totalDocs": 2348,
     "description": "深耕药品研发生产数十年的 QA 专家，熟悉全生命周期法规与各项注册申报要求"
   },
   "stages": [
@@ -1383,6 +1383,11 @@ const KB_DATA = {
                     "title": "关于公开征求《基于已上市多组分生化药按化药改良型新药注册申报药学相关技术要求（征求意见稿）》意见的通知",
                     "path": "04_技术指导原则/CDE_指导原则/基于已上市多组分生化药按化药改良型新药注册申报药学相关技术要求（征求意见稿）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/88437bf83c6d704e189af3a5b34c0010"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《肿瘤主动免疫治疗产品非临床研究技术指导原则》的通告（2026年第66号）",
+                    "path": "04_技术指导原则/CDE_指导原则/肿瘤主动免疫治疗产品非临床研究技术指导原则2026年第66号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/6554788e49ee5d2d1a9d5a8611008f9a"
                   }
                 ]
               },
@@ -1881,6 +1886,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
                     "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《原发免疫性血小板减少症创新药临床研发技术指导原则》的通告（2026年第68号）",
+                    "path": "04_技术指导原则/CDE_指导原则/原发免疫性血小板减少症创新药临床研发技术指导原则2026年第68号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/8d855f73af9663a431ef08658aa5832e"
                   }
                 ]
               },
@@ -1924,6 +1934,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -2912,6 +2927,11 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
+                    "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html"
                   }
                 ]
               },
@@ -3033,7 +3053,7 @@ const KB_DATA = {
           "gmpAppendix": "GMP 附录2 / ICH Q7",
           "icon": "🧪",
           "color": "#1565C0",
-          "description": "原料药（Active Pharmaceutical Ingredients）是指用于药品制造中的任何一种物质或物质的混合物，在疾病诊断、治疗、症状缓解、处理或预防中提供药理活性或其他直接作用。",
+          "description": "原料药（Active Pharmaceutical Ingredients）是指用于药品制造中的任何一种物质或物质的混合物，在疾病诊断、治疗、症状缓解、处理或预防中提供药理活性或其他直接作用。 【2026-12法规动态】NMPA第125号公告正式发布《化学原料药登记主体变更管理规定》，CDE第67号配套发布申报资料要求，自2026-12-22起施行。",
           "subCategories": [
             "化学合成原料药",
             "发酵来源原料药",
@@ -4791,6 +4811,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -4944,6 +4969,16 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
+                },
+                {
+                  "text": "登记主体变更申报资料与前置核查（CDE 67号）",
+                  "guidance": "配套NMPA第125号公告，受让方在省局完成生产许可范围审核、前置注册核查/检验后向CDE提出补充申请。",
+                  "detail": "CDE 2026年第67号通告规定化学原料药登记主体变更（含伴随生产场地变更及技术变更）的申报资料要求；CDE 5个工作日内决定受理/补正/不予受理，不涉场地20个工作日审批，涉及场地按补充申请时限审评；省级药监部门同步开展GMP符合性检查，可与注册核查合并。",
+                  "ref": {
+                    "title": "国家药监局药审中心关于发布《化学原料药登记主体变更申报资料要求》的通告（2026年第67号）",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b",
+                    "path": "04_技术指导原则/CDE_指导原则/化学原料药登记主体变更申报资料要求2026年第67号.md"
                   }
                 }
               ],
@@ -5113,6 +5148,16 @@ const KB_DATA = {
                     "title": "关于公开征求《基于已上市多组分生化药按化药改良型新药注册申报药学相关技术要求（征求意见稿）》意见的通知",
                     "path": "04_技术指导原则/CDE_指导原则/基于已上市多组分生化药按化药改良型新药注册申报药学相关技术要求（征求意见稿）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/88437bf83c6d704e189af3a5b34c0010"
+                  },
+                  {
+                    "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
+                    "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《化学原料药登记主体变更申报资料要求》的通告（2026年第67号）",
+                    "path": "04_技术指导原则/CDE_指导原则/化学原料药登记主体变更申报资料要求2026年第67号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b"
                   }
                 ]
               },
@@ -5219,6 +5264,16 @@ const KB_DATA = {
                     "按法规履行注册变更申报（ICH Q12 PACMP/既定条件）",
                     "更新文件与质量标准，跟踪变更后批次趋势并闭环"
                   ]
+                },
+                {
+                  "text": "原料药登记主体变更技术转移与连续3批商业规模验证",
+                  "guidance": "依据NMPA第125号公告：受让方在其质量管理体系下连续生产3批商业规模样品开展注册检验，转出方完整移交技术资料并指导技术转移。",
+                  "detail": "涉及生产场地变更时，应评估厂房设施、设备、原辅料来源、工艺参数与质量体系的差异，完成工艺验证、清洁验证、分析方法转移与稳定性对比；转出方需具备近5年至少3批出厂放行记录（跨度≥24个月），短缺药/创新药/罕见病药等可提交替代证明。",
+                  "ref": {
+                    "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html",
+                    "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md"
+                  }
                 }
               ],
               "quality_focus": [
@@ -5367,6 +5422,16 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
+                    "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《化学原料药登记主体变更申报资料要求》的通告（2026年第67号）",
+                    "path": "04_技术指导原则/CDE_指导原则/化学原料药登记主体变更申报资料要求2026年第67号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b"
                   }
                 ]
               },
@@ -5514,6 +5579,24 @@ const KB_DATA = {
                     "评估计算机化系统对 E2D(R1) 数据要素的支持能力",
                     "按 116号公告时点（2027-06-01起应适用）完成体系切换"
                   ]
+                },
+                {
+                  "text": "化学原料药登记主体变更（NMPA 125号 / CDE 67号）",
+                  "guidance": "已登记标识为\"A\"的化学原料药变更生产企业须由受让方提出补充申请；原则上在受让方质量管理体系下连续生产3批商业规模样品开展注册检验，转出方完整移交技术资料并履行制剂MAH告知义务。",
+                  "detail": "依据《化学原料药登记主体变更管理规定》（NMPA 2026年第125号公告，自2026-12-22施行）及配套《化学原料药登记主体变更申报资料要求》（CDE 2026年第67号）：不涉及场地变更的20个工作日内审批，涉及场地变更按补充申请时限审评；涉及场地变更的转出方需近5年至少3批出厂放行记录且时间跨度24个月以上；受让方所在地省局同步开展生产许可审核、前置注册核查与注册检验，并开展GMP符合性检查；获批后原登记号与有效期不变，转出方原批准证书失效。",
+                  "plan": [
+                    "转出方整理研究及生产历史并完整移交全部技术资料",
+                    "受让方完成技术转移、风险评估、工艺/质量标准研究及验证",
+                    "连续生产3批商业规模样品，在受让方质量体系下完成注册检验",
+                    "省局办理生产许可范围并同步完成前置注册核查/检验",
+                    "向CDE提出登记主体变更（含伴随场地/技术变更）补充申请",
+                    "双方向相关制剂MAH通报，制剂MAH按上市后变更管理办法办理"
+                  ],
+                  "ref": {
+                    "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html",
+                    "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -5665,6 +5748,16 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
+                    "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《化学原料药登记主体变更申报资料要求》的通告（2026年第67号）",
+                    "path": "04_技术指导原则/CDE_指导原则/化学原料药登记主体变更申报资料要求2026年第67号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b"
                   }
                 ]
               },
@@ -7660,6 +7753,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -8631,6 +8729,11 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
+                    "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html"
                   }
                 ]
               },
@@ -9962,6 +10065,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "ICH M13B 其他规格生物等效性豁免（征求意见）",
+                  "guidance": "CDE 2026-12-24征求M13B实施建议与中文翻译稿意见（为期1个月）：口服固体速释制剂在满足溶出、处方比例与规格差异等条件下可豁免其他规格BE。",
+                  "detail": "M13B与M13A、化学药BE备案范围与程序（CDE 51号）衔接，用于多规格口服固体制剂临床/上市申报减负；开展豁免论证时需提供处方比例一致性、各规格溶出曲线相似性及生物药剂学分类依据，并留意本文件尚处征求意见阶段。",
+                  "ref": {
+                    "title": "关于公开征求ICH《M13B：口服固体速释制剂的生物等效性：其他规格的生物等效性豁免》指导原则及问答文件实施建议和中文翻译稿意见的通知",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67",
+                    "path": "04_技术指导原则/ICH_转化/关于公开征求ICH M13B指导原则及问答文件实施建议和中文翻译稿意见的通知.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -10217,6 +10330,16 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
                     "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《原发免疫性血小板减少症创新药临床研发技术指导原则》的通告（2026年第68号）",
+                    "path": "04_技术指导原则/CDE_指导原则/原发免疫性血小板减少症创新药临床研发技术指导原则2026年第68号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/8d855f73af9663a431ef08658aa5832e"
+                  },
+                  {
+                    "title": "关于公开征求ICH《M13B：口服固体速释制剂的生物等效性：其他规格的生物等效性豁免》指导原则及问答文件实施建议和中文翻译稿意见的通知",
+                    "path": "04_技术指导原则/ICH_转化/关于公开征求ICH M13B指导原则及问答文件实施建议和中文翻译稿意见的通知.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67"
                   }
                 ]
               },
@@ -10245,6 +10368,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -10540,6 +10668,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "关于公开征求ICH《M13B：口服固体速释制剂的生物等效性：其他规格的生物等效性豁免》指导原则及问答文件实施建议和中文翻译稿意见的通知",
+                    "path": "04_技术指导原则/ICH_转化/关于公开征求ICH M13B指导原则及问答文件实施建议和中文翻译稿意见的通知.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67"
                   }
                 ]
               },
@@ -11021,6 +11154,11 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
+                    "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html"
                   }
                 ]
               },
@@ -12146,6 +12284,16 @@ const KB_DATA = {
                     "开展实验室间重现性确认，明确适用范围",
                     "结合监管决策定位，评估在药物开发决策中的证据权重"
                   ]
+                },
+                {
+                  "text": "肿瘤主动免疫治疗产品非临床研究与作用机制验证（CDE 66号）",
+                  "guidance": "CDE 2026年第66号通告（自发布施行）指导肿瘤主动免疫治疗产品非临床药效、免疫原性与安全性评价，与2023临床试验指导原则配套。",
+                  "detail": "主动免疫治疗产品（肿瘤疫苗等）非临床研究应证明抗原递呈与T细胞免疫应答机制、体内抗肿瘤药效及剂量/给药方案合理性，关注免疫相关不良反应、自身免疫与细胞因子释放风险；试验设计、生物分析与方法验证须符合GLP要求。",
+                  "ref": {
+                    "title": "国家药监局药审中心关于发布《肿瘤主动免疫治疗产品非临床研究技术指导原则》的通告（2026年第66号）",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/6554788e49ee5d2d1a9d5a8611008f9a",
+                    "path": "04_技术指导原则/CDE_指导原则/肿瘤主动免疫治疗产品非临床研究技术指导原则2026年第66号.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -12438,6 +12586,11 @@ const KB_DATA = {
                     "title": "关于公开征求《基于已上市多组分生化药按化药改良型新药注册申报药学相关技术要求（征求意见稿）》意见的通知",
                     "path": "04_技术指导原则/CDE_指导原则/基于已上市多组分生化药按化药改良型新药注册申报药学相关技术要求（征求意见稿）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/88437bf83c6d704e189af3a5b34c0010"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《肿瘤主动免疫治疗产品非临床研究技术指导原则》的通告（2026年第66号）",
+                    "path": "04_技术指导原则/CDE_指导原则/肿瘤主动免疫治疗产品非临床研究技术指导原则2026年第66号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/6554788e49ee5d2d1a9d5a8611008f9a"
                   }
                 ]
               },
@@ -12963,6 +13116,16 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
                     "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《原发免疫性血小板减少症创新药临床研发技术指导原则》的通告（2026年第68号）",
+                    "path": "04_技术指导原则/CDE_指导原则/原发免疫性血小板减少症创新药临床研发技术指导原则2026年第68号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/8d855f73af9663a431ef08658aa5832e"
+                  },
+                  {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
                   }
                 ]
               },
@@ -13001,6 +13164,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -13324,6 +13492,11 @@ const KB_DATA = {
                     "title": "关于公开征求《基于已上市多组分生化药按化药改良型新药注册申报药学相关技术要求（征求意见稿）》意见的通知",
                     "path": "04_技术指导原则/CDE_指导原则/基于已上市多组分生化药按化药改良型新药注册申报药学相关技术要求（征求意见稿）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/88437bf83c6d704e189af3a5b34c0010"
+                  },
+                  {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
                   }
                 ]
               },
@@ -14048,7 +14221,7 @@ const KB_DATA = {
           "gmpAppendix": "GMP 附录4",
           "icon": "🩸",
           "color": "#2E7D32",
-          "description": "血液制品是指由人类血液或血浆制备的用于治疗、被动免疫或预防的制品，包括白蛋白、免疫球蛋白、凝血因子等。",
+          "description": "血液制品是指由人类血液或血浆制备的用于治疗、被动免疫或预防的制品，包括白蛋白、免疫球蛋白、凝血因子等。 【2026-12法规动态】CDE第68号正式发布《原发免疫性血小板减少症创新药临床研发技术指导原则》，与静注人免疫球蛋白ITP临床指导原则配套。",
           "subCategories": [
             "人血白蛋白",
             "静注人免疫球蛋白",
@@ -15314,6 +15487,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "ITP 创新药临床研发终点与评价（CDE 68号）",
+                  "guidance": "CDE 2026年第68号正式指导原则，与库内《静注人免疫球蛋白治疗ITP临床试验技术指导原则（试行）》配套，明确血小板计数主要终点、出血事件与治疗失败定义。",
+                  "detail": "原发免疫性血小板减少症（ITP）创新药临床研发应围绕疾病病理机制、目标人群分层、血小板计数应答与持久应答、出血终点及安全性风险（如血栓形成、免疫原性）设计，兼顾既往治疗线数与替代治疗选择；建议早期与CDE沟通交流。",
+                  "ref": {
+                    "title": "国家药监局药审中心关于发布《原发免疫性血小板减少症创新药临床研发技术指导原则》的通告（2026年第68号）",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/8d855f73af9663a431ef08658aa5832e",
+                    "path": "04_技术指导原则/CDE_指导原则/原发免疫性血小板减少症创新药临床研发技术指导原则2026年第68号.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -15504,6 +15687,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
                     "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《原发免疫性血小板减少症创新药临床研发技术指导原则》的通告（2026年第68号）",
+                    "path": "04_技术指导原则/CDE_指导原则/原发免疫性血小板减少症创新药临床研发技术指导原则2026年第68号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/8d855f73af9663a431ef08658aa5832e"
                   }
                 ]
               },
@@ -15528,6 +15716,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -16458,7 +16651,7 @@ const KB_DATA = {
           "gmpAppendix": "GMP附录3",
           "icon": "💉",
           "color": "#2E7D32",
-          "description": "疫苗是指为预防、控制疾病的发生、流行，用于人体免疫接种的预防性生物制品，包括灭活疫苗、减毒活疫苗、重组蛋白疫苗、mRNA疫苗等。",
+          "description": "疫苗是指为预防、控制疾病的发生、流行，用于人体免疫接种的预防性生物制品，包括灭活疫苗、减毒活疫苗、重组蛋白疫苗、mRNA疫苗等。 【2026-12法规动态】CDE第65号正式发布《流感病毒疫苗药学研究与评价技术指导原则》，规范流感疫苗药学研究与质量控制。",
           "subCategories": [
             "灭活疫苗",
             "减毒活疫苗",
@@ -17202,6 +17395,16 @@ const KB_DATA = {
                     "形成安全性评估报告支持申报与放行",
                     "上市后持续监测安全性并联动药物警戒"
                   ]
+                },
+                {
+                  "text": "流感病毒疫苗种子批、细胞基质与灭活工艺开发",
+                  "guidance": "依据CDE第65号正式指导原则，围绕生产用毒株/种子批、细胞基质、培养与灭活/裂解/纯化工艺开展系统研究与验证。",
+                  "detail": "建立三级种子批与毒株溯源体系，评估细胞基质外源因子与残留宿主细胞蛋白/DNA；验证灭活工艺的病毒灭活对数下降值与工艺稳健性，明确关键工艺参数（CPP）与关键质量属性（CQA）的关联。",
+                  "ref": {
+                    "title": "国家药监局药审中心关于发布《流感病毒疫苗药学研究与评价技术指导原则》的通告（2026年第65号）",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c1e7295ce74b174978615baacfb99c0",
+                    "path": "04_技术指导原则/CDE_指导原则/流感病毒疫苗药学研究与评价技术指导原则2026年第65号.md"
+                  }
                 }
               ],
               "quality_focus": [
@@ -17492,6 +17695,11 @@ const KB_DATA = {
                     "title": "中检院关于公开征求《类器官与器官芯片技术验证的一般考虑（征求意见稿）》意见的通知",
                     "path": "04_技术指导原则/NMPA_指导原则/类器官与器官芯片技术验证的一般考虑（征求意见稿）.md",
                     "url": "https://www.cnpharm.com/c/2026-12-18/1112870.shtml"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《流感病毒疫苗药学研究与评价技术指导原则》的通告（2026年第65号）",
+                    "path": "04_技术指导原则/CDE_指导原则/流感病毒疫苗药学研究与评价技术指导原则2026年第65号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c1e7295ce74b174978615baacfb99c0"
                   }
                 ]
               },
@@ -17862,6 +18070,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -17989,6 +18202,16 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md"
+                  }
+                },
+                {
+                  "text": "流感病毒疫苗药学研究与评价（CDE第65号）",
+                  "guidance": "CDE 2026年第65号正式发布《流感病毒疫苗药学研究与评价技术指导原则》（12-18落款、12-21发布并施行），为库内2026-07征求意见稿的正式版，与流感病毒疫苗临床试验指导原则配套。",
+                  "detail": "流感病毒疫苗具有毒株 annually 更新、种子批与细胞基质体系特殊、灭活/减毒/重组等技术路线并存的特点；药学研究应围绕生产用种子批、细胞基质与原料控制、生产工艺与灭活/裂解验证、质量控制与效价测定、批间一致性及稳定性开展系统评价，并与上市后毒株变更管理衔接。",
+                  "ref": {
+                    "title": "国家药监局药审中心关于发布《流感病毒疫苗药学研究与评价技术指导原则》的通告（2026年第65号）",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c1e7295ce74b174978615baacfb99c0",
+                    "path": "04_技术指导原则/CDE_指导原则/流感病毒疫苗药学研究与评价技术指导原则2026年第65号.md"
                   }
                 }
               ],
@@ -18124,6 +18347,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《流感病毒疫苗药学研究与评价技术指导原则》的通告（2026年第65号）",
+                    "path": "04_技术指导原则/CDE_指导原则/流感病毒疫苗药学研究与评价技术指导原则2026年第65号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c1e7295ce74b174978615baacfb99c0"
                   }
                 ]
               },
@@ -18237,6 +18465,16 @@ const KB_DATA = {
                     "对超警戒/行动限的趋势启动调查与CAPA",
                     "将趋势结论纳入年度质量回顾与标准复评"
                   ]
+                },
+                {
+                  "text": "流感病毒疫苗毒株更新与批间一致性评价（CDE 65号）",
+                  "guidance": "CDE 2026年第65号正式版指导原则规范流感病毒疫苗药学研究与评价，毒株变更需与生产工艺及质量控制策略联动。",
+                  "detail": "流感病毒疫苗因季节性毒株更新，应建立种子批与细胞基质管理体系、明确灭活/裂解/纯化工艺验证与病毒清除/灭活确认，采用血凝素含量、效价、纯度与安全性等质量控制项目评价批间一致性，并按上市后变更要求管理毒株与工艺调整。",
+                  "ref": {
+                    "title": "国家药监局药审中心关于发布《流感病毒疫苗药学研究与评价技术指导原则》的通告（2026年第65号）",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c1e7295ce74b174978615baacfb99c0",
+                    "path": "04_技术指导原则/CDE_指导原则/流感病毒疫苗药学研究与评价技术指导原则2026年第65号.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -18354,6 +18592,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《流感病毒疫苗药学研究与评价技术指导原则》的通告（2026年第65号）",
+                    "path": "04_技术指导原则/CDE_指导原则/流感病毒疫苗药学研究与评价技术指导原则2026年第65号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c1e7295ce74b174978615baacfb99c0"
                   }
                 ]
               },
@@ -18722,7 +18965,7 @@ const KB_DATA = {
           "gmpAppendix": "GMP附录(细胞治疗产品)",
           "icon": "🧬",
           "color": "#2E7D32",
-          "description": "细胞与基因治疗产品包括CAR-T、TCR-T、干细胞和基因治疗产品，是前沿的治疗手段。需关注细胞鉴别、无菌控制、载体拷贝数和效价测定。 【2026-12 动态】ICH Q1 合并版将 ATMP/基因治疗纳入稳定性范围，生命周期管理要求强化。",
+          "description": "细胞与基因治疗产品包括CAR-T、TCR-T、干细胞和基因治疗产品，是前沿的治疗手段。需关注细胞鉴别、无菌控制、载体拷贝数和效价测定。 【2026-12 动态】ICH Q1 合并版将 ATMP/基因治疗纳入稳定性范围，生命周期管理要求强化。 【2026-12法规动态】NHC国卫办科教发〔2026〕20号发布《生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）》，覆盖制备工艺、质量体系、非临床/临床证据与全生命周期监测。",
           "subCategories": [
             "CAR-T",
             "TCR-T",
@@ -19183,6 +19426,16 @@ const KB_DATA = {
                     "形成安全性评估报告支持申报与放行",
                     "上市后持续监测安全性并联动药物警戒"
                   ]
+                },
+                {
+                  "text": "生物医学新技术转化路径风险分级与制备工艺可复制性设计",
+                  "guidance": "国卫办科教发〔2026〕20号按《生物医学新技术风险分级指南》实施差异化评估，重点审查制备工艺与质量体系适配性及医疗机构独立实施一致性。",
+                  "detail": "早期即应按风险等级设计标准化操作流程（SOP）、即时制备环境监测、放行检验与冷链转运方案；对核心基因组操作、影响子代等高风险技术预留现场核查与长期随访/主动监测能力。",
+                  "ref": {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md"
+                  }
                 }
               ],
               "quality_focus": [
@@ -19295,6 +19548,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
                   }
                 ]
               },
@@ -19457,6 +19715,16 @@ const KB_DATA = {
                     "开展实验室间重现性确认，明确适用范围",
                     "结合监管决策定位，评估在药物开发决策中的证据权重"
                   ]
+                },
+                {
+                  "text": "临床转化前制备工艺与质量体系评估（NHC 20号）",
+                  "guidance": "国卫办科教发〔2026〕20号要求技术评估覆盖受试物制备、储存、运输、检验检测、放行全过程合规性、稳定性、可溯源性与批间一致性。",
+                  "detail": "对细胞与基因治疗等生物医学新技术，材料核查阶段即核验原始记录与底层数据可溯源性；高风险技术（核心基因组操作、颅内手术、异种移植等）触发现场核查；即时制备环境及质量体系适配性、不同医疗机构独立实施一致性为重点评估项。",
+                  "ref": {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -19683,6 +19951,16 @@ const KB_DATA = {
                     "title": "中检院关于公开征求《类器官与器官芯片技术验证的一般考虑（征求意见稿）》意见的通知",
                     "path": "04_技术指导原则/NMPA_指导原则/类器官与器官芯片技术验证的一般考虑（征求意见稿）.md",
                     "url": "https://www.cnpharm.com/c/2026-12-18/1112870.shtml"
+                  },
+                  {
+                    "title": "国家药监局药审中心关于发布《肿瘤主动免疫治疗产品非临床研究技术指导原则》的通告（2026年第66号）",
+                    "path": "04_技术指导原则/CDE_指导原则/肿瘤主动免疫治疗产品非临床研究技术指导原则2026年第66号.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/6554788e49ee5d2d1a9d5a8611008f9a"
+                  },
+                  {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
                   }
                 ]
               },
@@ -19849,6 +20127,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "生物医学新技术临床转化技术/伦理评估（国卫办科教发〔2026〕20号）",
+                  "guidance": "NHC 2026-12-24印发评估工作规则（试行）：覆盖技术原理、制备工艺、质量控制、非临床研究、临床研究、伦理合规性与临床应用方案全链条，实行基于风险分级的递进评估。",
+                  "detail": "依据《生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）》：材料核查（书面不少于5名专家，必要时现场核查）；综合评估采取网络函审（≥11名）、会议评估（≥15名）与现场评估，技术评估涵盖制备工艺与质量管理体系、非临床证据、临床证据、全生命周期风险管理与持续监测（含基因治疗迟发风险主动监测/长期随访），伦理评估对禁止性技术实行\"一票否决\"；结论需三分之二及以上记名投票通过。",
+                  "ref": {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -20062,6 +20350,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
                     "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
+                  },
+                  {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
                   }
                 ]
               },
@@ -20085,6 +20378,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -20383,6 +20681,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
                   }
                 ]
               },
@@ -20604,6 +20907,11 @@ const KB_DATA = {
                     "title": "药品生产质量管理规范(2010年修订)临床试验用药品附录",
                     "path": "03_部门规章/国家药监局关于发布药品生产质量管理规范(2010年修订)临床试验用药品附录的公告(2022年第43号).md",
                     "url": "https://www.cfdi.org.cn/cfdi/resource/news/14654.html"
+                  },
+                  {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
                   }
                 ]
               },
@@ -20883,6 +21191,11 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
+                    "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
+                    "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
                   }
                 ]
               },
@@ -22495,6 +22808,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -24836,6 +25154,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -26917,6 +27240,11 @@ const KB_DATA = {
                     "title": "FDA E6(R3) Good Clinical Practice: Annex 2（最终指南，2026-12）",
                     "path": "04_技术指导原则/国外指导原则参考/FDA E6(R3) GCP Annex 2最终指南（2026-12）.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2"
+                  },
+                  {
+                    "title": "FDA Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products (Proposed Rule, 91 FR 84430)",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA Responsibilities of Sponsors and Investigators for Clinical Investigations Proposed Rule 2026-25972.md",
+                    "url": "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
                   }
                 ]
               },
@@ -28709,6 +29037,76 @@ const KB_DATA = {
           "药物警戒GVP",
           "ICSR",
           "上市后研究",
+          "ICH"
+        ]
+      },
+      {
+        "term": "化学原料药登记主体变更（2026第125号）",
+        "definition": "NMPA 2026年第125号公告（12-22落款/12-23发布，自2026-12-22施行）规范已登记标识为\"A\"的化学原料药批准证书载明生产企业变更：受让方提补充申请、原则上连续生产3批商业规模样品注册检验，不涉场地20个工作日审批，转出方与受让方须告知相关制剂MAH；配套CDE第67号申报资料要求。",
+        "see": [
+          "原料药",
+          "上市后变更",
+          "补充申请",
+          "GMP符合性检查"
+        ]
+      },
+      {
+        "term": "原发免疫性血小板减少症创新药临床研发（第68号）",
+        "definition": "CDE 2026年第68号通告（12-22落款、12-24发布，自发布施行）：规范ITP创新药临床研发路径与评价要点，为库内2026-07征求意见稿正式版；与《静注人免疫球蛋白治疗原发免疫性血小板减少症临床试验技术指导原则（试行）》形成互补。",
+        "see": [
+          "临床研究",
+          "血液制品",
+          "生物制品",
+          "创新药"
+        ]
+      },
+      {
+        "term": "肿瘤主动免疫治疗产品非临床研究（第66号）",
+        "definition": "CDE 2026年第66号通告（12-21落款、12-24发布，自发布施行）：指导肿瘤主动免疫治疗产品（含肿瘤疫苗等）非临床药效、安全性与作用机制研究，与库内2023年《肿瘤主动免疫治疗产品临床试验技术指导原则（试行）》配套。",
+        "see": [
+          "GLP",
+          "非临床与临床申报",
+          "生物制品",
+          "细胞与基因治疗产品"
+        ]
+      },
+      {
+        "term": "流感病毒疫苗药学研究与评价（第65号）",
+        "definition": "CDE 2026年第65号通告（12-18落款、12-21发布，自发布施行）：规范流感病毒疫苗生产用种子批、工艺与灭活验证、质量控制与批间一致性等药学研究要求，为2026-07征求意见稿正式版。",
+        "see": [
+          "疫苗",
+          "药学研究",
+          "质量控制",
+          "批间一致性"
+        ]
+      },
+      {
+        "term": "ICH M13B 其他规格生物等效性豁免",
+        "definition": "CDE 2026-12-24公开征求ICH《M13B：口服固体速释制剂的生物等效性：其他规格的生物等效性豁免》指导原则及问答文件实施建议与中文翻译稿意见（为期1个月，gkzhqyj@cde.org.cn）；与ICH M13A及BE备案程序衔接，用于口服固体制剂多规格开发。",
+        "see": [
+          "生物等效性",
+          "口服固体制剂",
+          "ICH",
+          "上市申报"
+        ]
+      },
+      {
+        "term": "生物医学新技术临床转化评估规则（国卫办科教发〔2026〕20号）",
+        "definition": "NHC办公厅12-17落款、12-24发布并施行，共六章二十五条；配套《生物医学新技术临床研究和临床转化应用管理条例》，建立材料核查+风险分级递进综合评估（网络函审/会议评估/现场评估）、技术评估与伦理评估双轨机制，覆盖制备工艺与质量体系、原始资料可溯源、全生命周期监测，对细胞与基因治疗临床转化直接适用。",
+        "see": [
+          "细胞与基因治疗产品",
+          "伦理审查",
+          "数据可靠性",
+          "临床研究"
+        ]
+      },
+      {
+        "term": "FDA申办者/研究者职责拟议规则（2026-25972）",
+        "definition": "FDA 2026-12-21拟议规则（91 FR 84430，Docket FDA-2026-N-14105，意见截止2027-03-22，尚未生效）：近40年来首次大修21 CFR 312 Subpart D，新增§312.51基于风险的质量管理义务、以服务提供者取代CRO框架、拟取消Form FDA 1572、更新基本记录/源记录/核证副本定义，与ICH E6(R3)接轨。",
+        "see": [
+          "GCP",
+          "基于风险的质量管理",
+          "数据可靠性",
           "ICH"
         ]
       }
