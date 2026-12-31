@@ -374,6 +374,18 @@ LLM_PRESETS_DEFAULT = [
      "base_url": "https://www.grexlabs.in/api/v1",
      "models": ["auto:free", "deepseek/deepseek-v4:free", "nvidia/nemotron-3.5-super-vl:free", "google/gemma-4-31b-it:free"],
      "default_model": "auto:free", "custom": False},
+    {"id": "munito", "name": "Munito AI（欧盟托管 · 免费档每日100万Token · 默认零留存）",
+     "base_url": "https://api.munito.ai/inference/v1",
+     "models": ["deepseek-ai/deepseek-v4.1-flash-1214", "zai-org/glm-5.3-flash", "deepseek-ai/deepseek-v4.1-flash-1017"],
+     "default_model": "deepseek-ai/deepseek-v4.1-flash-1214", "custom": False},
+    {"id": "unisound", "name": "云知声 Token Hub（U Plan Free · 每周2500积分 · U2医疗/办公）",
+     "base_url": "https://maas-api.unisound.com/v1",
+     "models": ["u2-flash", "u2-med"],
+     "default_model": "u2-flash", "custom": False},
+    {"id": "mancer", "name": "Mancer（MythoLite免费 · 短文本轻量推理 · OpenAI兼容）",
+     "base_url": "https://neuro.mancer.tech/oai/v1",
+     "models": ["mytholite"],
+     "default_model": "mytholite", "custom": False},
 ]
 
 LLM_PRESETS_FILE = os.path.join(APP_DIR, "llm_presets.json")

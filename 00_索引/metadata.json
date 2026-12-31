@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T20:03:55",
-  "total": 2348,
+  "generated_at": "2026-12-31T20:06:30",
+  "total": 2357,
   "documents": [
     {
       "file": "01_法律\\专利法.md",
@@ -2031,6 +2031,19 @@
       "summary": "\"医疗机构制剂配制质量管理规范（试行）(2001年3月13日国家食品药品监督管理局令第27号公布自发布之日起施行)第一章总则第一条根据《中华人民共和国药品管理法》的规定,参照《药品生产质量管理规范》的基本原则,制定本规范。第二条医疗机构制剂是指医疗机构根据本单位临床需要而常规配制、自用的固定处方制剂。第三条医疗机构配制制\""
     },
     {
+      "file": "03_部门规章\\医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+      "title": "\"医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）\"",
+      "type": "\"部门规章\"",
+      "issuer": "\"国家卫生健康委员会\"",
+      "publish_date": "\"2026-12-31\"",
+      "effective_date": "\"2027-06-01\"",
+      "source_url": "\"https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml\"",
+      "status": "\"已公布待施行\"",
+      "category": "\"03_部门规章\"",
+      "category_label": "部门规章",
+      "summary": "\"推荐性卫生行业标准，规定医疗机构短缺药品分类评估维度、库存与替代药品管理等要求，2027年6月1日起施行。\""
+    },
+    {
       "file": "03_部门规章\\医疗机构药事管理规定.md",
       "title": "医疗机构药事管理规定",
       "type": "部门规章",
@@ -2419,6 +2432,19 @@
       "category": "03_部门规章",
       "category_label": "部门规章",
       "summary": "NMPA 根据药品不良反应评估结果，统一修订降脂灵制剂（片、分散片、颗粒）和乳块消口服制剂（片、颗粒、胶囊、软胶囊、丸、口服液、糖浆）说明书的【警示语】【不良反应】【禁忌】【注意事项】，要求 MAH 于 2027-01-18 前报省级药监局备案。"
+    },
+    {
+      "file": "03_部门规章\\国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+      "title": "\"国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）\"",
+      "type": "\"部门规章\"",
+      "issuer": "\"国家药品监督管理局\"",
+      "publish_date": "\"2026-12-28\"",
+      "effective_date": "\"2027-03-01\"",
+      "source_url": "\"https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html\"",
+      "status": "\"已公布待施行\"",
+      "category": "\"03_部门规章\"",
+      "category_label": "部门规章",
+      "summary": "\"自2027年3月1日起全面实施网络传输提交药品注册申请、补充资料及关联审评辅料/药包材资料，CDE原则上不再接收纸质和光盘申报资料。\""
     },
     {
       "file": "03_部门规章\\国家药监局关于加强中药品种保护工作的公告2026年第97号.md",
@@ -5749,6 +5775,19 @@
       "summary": "\"适用范围**：中药-**专业分类**：临床-**版本状态**：颁布---1附件1中药新药用于慢性胃炎的临床疗效评价技术指导原则（试行）一、概述慢性胃炎（Chronicgastritis，CG）是由多种原因引起的胃黏膜的慢性炎症，是消化系统常见病之一。该病症状易反复发作，严重影响患者的生存质量，慢性萎缩性胃炎伴肠化生、上\""
     },
     {
+      "file": "04_技术指导原则\\CDE_指导原则\\中药新药用于慢性阻塞性肺疾病临床研究技术指导原则（征求意见稿）.md",
+      "title": "\"中药新药用于慢性阻塞性肺疾病临床研究技术指导原则（征求意见稿）\"",
+      "type": "\"技术指导原则\"",
+      "issuer": "\"国家药品监督管理局药品审评中心\"",
+      "publish_date": "\"2026-12-30\"",
+      "effective_date": "\"\"",
+      "source_url": "\"https://www.cde.org.cn/main/news/viewInfoCommon/a4f59e408cbf1800ea68963c430a75da\"",
+      "status": "\"征求意见中（自发布之日起1个月）\"",
+      "category": "\"04_技术指导原则\"",
+      "category_label": "技术指导原则",
+      "summary": "\"面向处方源自临床经验方、医疗机构中药制剂的中药新药，按照“三结合”审评证据体系规范慢阻肺临床研究，突出中西医结合诊疗与中医药特色疗效评价。\""
+    },
+    {
       "file": "04_技术指导原则\\CDE_指导原则\\中药新药用于类风湿关节炎临床研究技术指导原则.md",
       "title": "\"中药新药用于类风湿关节炎临床研究技术指导原则\"",
       "type": "技术指导原则",
@@ -6670,6 +6709,19 @@
       "category": "04_技术指导原则",
       "category_label": "技术指导原则",
       "summary": "CDE 就全身型重症肌无力（gMG）治疗药物临床试验技术指导原则公开征求意见，规范早期与确证性临床试验设计、研究人群、对照选择、疗效评价与安全性考量，适用于化学药品及治疗用生物制品。"
+    },
+    {
+      "file": "04_技术指导原则\\CDE_指导原则\\全身型重症肌无力治疗药物临床试验技术指导原则.md",
+      "title": "\"全身型重症肌无力治疗药物临床试验技术指导原则\"",
+      "type": "\"技术指导原则\"",
+      "issuer": "\"国家药品监督管理局药品审评中心\"",
+      "publish_date": "\"2026-12-30\"",
+      "effective_date": "\"2026-12-30\"",
+      "source_url": "\"https://www.cde.org.cn/main/news/viewInfoCommon/ca46864b950db395621eafbcbe27ee1b\"",
+      "status": "\"现行有效\"",
+      "category": "\"04_技术指导原则\"",
+      "category_label": "技术指导原则",
+      "summary": "\"CDE 2026年第69号正式发布，规范和指导全身型重症肌无力治疗药物临床试验，自发布之日起施行；为库内2026年8月征求意见稿的正式版本。\""
     },
     {
       "file": "04_技术指导原则\\CDE_指导原则\\关于开发适宜药品包装规格的指导原则.md",
@@ -8932,6 +8984,19 @@
       "category": "上市后变更/药学变更",
       "category_label": "技术指导原则",
       "summary": "适用于已上市中药的上市后药学变更研究，遵循中医药特点与规律，按风险分为重大、中等、微小三类变更，并明确研究验证要求，是中药全生命周期管理的重要配套文件。"
+    },
+    {
+      "file": "04_技术指导原则\\CDE_指导原则\\已上市中药贴膏剂辅料变更与成型工艺变更研究技术指导原则（征求意见稿）.md",
+      "title": "\"已上市中药贴膏剂辅料变更与成型工艺变更研究技术指导原则（征求意见稿）\"",
+      "type": "\"技术指导原则\"",
+      "issuer": "\"国家药品监督管理局药品审评中心\"",
+      "publish_date": "\"2026-12-28\"",
+      "effective_date": "\"\"",
+      "source_url": "\"https://www.cde.org.cn/main/news/viewInfoCommon/d10463bd00b02f57b9e3db039d92340a\"",
+      "status": "\"征求意见中（自发布之日起1个月）\"",
+      "category": "\"04_技术指导原则\"",
+      "category_label": "技术指导原则",
+      "summary": "\"细化已上市中药贴膏剂辅料变更与成型工艺变更的研究与评价要求，衔接《已上市中药药学变更研究技术指导原则（试行）》。\""
     },
     {
       "file": "04_技术指导原则\\CDE_指导原则\\已上市化学药品变更研究的技术指导原则(一).md",
@@ -13495,6 +13560,19 @@
       "category": "04_技术指导原则",
       "category_label": "技术指导原则",
       "summary": "\"适用范围**：生物制品-**专业分类**：临床-**版本状态**：颁布-**关键词**：个药指导原则---贝伐珠单抗注射液生物类似药临床试验指导原则2020年08月目录一、概述........................................................................\""
+    },
+    {
+      "file": "04_技术指导原则\\CDE_指导原则\\轮状病毒疫苗临床试验技术指导原则.md",
+      "title": "\"轮状病毒疫苗临床试验技术指导原则\"",
+      "type": "\"技术指导原则\"",
+      "issuer": "\"国家药品监督管理局药品审评中心\"",
+      "publish_date": "\"2026-12-30\"",
+      "effective_date": "\"2026-12-30\"",
+      "source_url": "\"https://www.cde.org.cn/main/news/viewInfoCommon/d467b6b035f24f05bb77149f91ad110d\"",
+      "status": "\"现行有效\"",
+      "category": "\"04_技术指导原则\"",
+      "category_label": "技术指导原则",
+      "summary": "\"CDE 2026年第70号正式发布，指导预防轮状病毒胃肠炎疫苗的临床研发与评价，覆盖型别选择、免疫程序、探索性与确证性试验、保护效力终点及上市后研究。\""
     },
     {
       "file": "04_技术指导原则\\CDE_指导原则\\轮状病毒疫苗临床试验技术指导原则征求意见稿.md",
@@ -25795,6 +25873,19 @@
       "summary": "FDA 发布生物类似药及可互换生物类似药上市后生产变更问答的最终指南，定稿 2024-07-23 同名草案；就依据《公共卫生服务法》（PHS Act）许可的生物类似药/可互换生物类似药上市后生产变更的常见问题提供答案，供申办方及相关方参考。"
     },
     {
+      "file": "04_技术指导原则\\国外指导原则参考\\FDA用于诊断或治疗食物过敏的在研过敏原产品CMC要求（草案）.md",
+      "title": "\"Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy（Draft Guidance）\"",
+      "type": "\"技术指导原则\"",
+      "issuer": "\"美国食品药品监督管理局（FDA）CBER\"",
+      "publish_date": "\"2026-12-28\"",
+      "effective_date": "\"\"",
+      "source_url": "\"https://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose\"",
+      "status": "\"草案（征求意见中，不可实施）\"",
+      "category": "\"04_技术指导原则\"",
+      "category_label": "技术指导原则",
+      "summary": "\"FDA CBER草案，针对用于食物过敏免疫治疗或体内诊断的在研过敏原产品，提出IND申报中的CMC资料建议；docket FDA-2026-D-15184。\""
+    },
+    {
       "file": "04_技术指导原则\\国外指导原则参考\\FDA细胞与基因治疗产品效价保证最终指南2026.md",
       "title": "\"Guidance for Industry: Potency Assurance for Cellular and Gene Therapy Products\"",
       "type": "指导原则",
@@ -25819,6 +25910,19 @@
       "category": "04_技术指导原则",
       "category_label": "技术指导原则",
       "summary": "FDA 发布肝功能受损患者药代动力学研究草案，取代 2003 版同名指南，明确何时开展专项肝损伤 PK 研究、研究设计与数据分析要点，并首次将治疗性生物制品纳入考量。"
+    },
+    {
+      "file": "04_技术指导原则\\国外指导原则参考\\FDA降低输血传播疟疾风险指南（最终版）.md",
+      "title": "\"Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria（Final Guidance）\"",
+      "type": "\"技术指导原则\"",
+      "issuer": "\"美国食品药品监督管理局（FDA）CBER\"",
+      "publish_date": "\"2026-12-23\"",
+      "effective_date": "\"2026-12-23\"",
+      "source_url": "\"https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-0\"",
+      "status": "\"最终指南（现行）\"",
+      "category": "\"04_技术指导原则\"",
+      "category_label": "技术指导原则",
+      "summary": "\"最终版血液机构指南，建议使用FDA许可的疟原虫核酸供血者筛查NAT，并更新供血者筛查、暂缓、产品管理和标签建议；替代2022版。\""
     },
     {
       "file": "04_技术指导原则\\国外指导原则参考\\FDA非临床研究术语直接最终规则NonclinicalTestingTerminology2026.md",
@@ -26092,6 +26196,19 @@
       "category": "04_技术指导原则",
       "category_label": "技术指导原则",
       "summary": "\"专业分类**：美国食品药品监督管理局(FDA)-**翻译日期**：2010年03月-**发布通告**：1997年9月美国FDA发布---SUPAC-MR：固体口服缓控释制剂放大生产和批准后变更：体外释放度和体内生物等效性的要求SUPAC-MR:ModifiedReleaseSolidOralDosageForms:Sc\""
+    },
+    {
+      "file": "04_技术指导原则\\国外指导原则参考\\WHO亚硝胺污染政策（2026年12月21日更新）.md",
+      "title": "\"WHO Nitrosamines contamination policy for APIMFs and FPP dossiers（2026-12-21更新）\"",
+      "type": "\"技术指导原则\"",
+      "issuer": "\"世界卫生组织预认证团队药品部门（WHO PQT/MED）\"",
+      "publish_date": "\"2026-12-21\"",
+      "effective_date": "\"2026-12-21\"",
+      "source_url": "\"https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy\"",
+      "status": "\"现行有效（WHO预认证适用）\"",
+      "category": "\"04_技术指导原则\"",
+      "category_label": "技术指导原则",
+      "summary": "\"汇总API和制剂亚硝胺风险评估、确认检测、可接受摄入限及less-than-lifetime实施建议；发现污染须立即通报并调查整改。\""
     },
     {
       "file": "04_技术指导原则\\国外指导原则参考\\WHO关于婴儿和儿童感染艾滋病病毒的诊断建议.md",

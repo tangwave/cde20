@@ -1,9 +1,9 @@
 const KB_DATA = {
   "meta": {
     "title": "海云AI · 药品研发生产 QA 专家",
-    "version": "3.7",
-    "lastUpdated": "2026-12-27",
-    "totalDocs": 2348,
+    "version": "3.8",
+    "lastUpdated": "2026-12-31",
+    "totalDocs": 2357,
     "description": "深耕药品研发生产数十年的 QA 专家，熟悉全生命周期法规与各项注册申报要求"
   },
   "stages": [
@@ -1490,6 +1490,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -1891,6 +1896,11 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《原发免疫性血小板减少症创新药临床研发技术指导原则》的通告（2026年第68号）",
                     "path": "04_技术指导原则/CDE_指导原则/原发免疫性血小板减少症创新药临床研发技术指导原则2026年第68号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/8d855f73af9663a431ef08658aa5832e"
+                  },
+                  {
+                    "title": "全身型重症肌无力治疗药物临床试验技术指导原则",
+                    "path": "04_技术指导原则/CDE_指导原则/全身型重症肌无力治疗药物临床试验技术指导原则.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/ca46864b950db395621eafbcbe27ee1b"
                   }
                 ]
               },
@@ -2285,6 +2295,11 @@ const KB_DATA = {
                     "title": "关于公开征求《基于已上市多组分生化药按化药改良型新药注册申报药学相关技术要求（征求意见稿）》意见的通知",
                     "path": "04_技术指导原则/CDE_指导原则/基于已上市多组分生化药按化药改良型新药注册申报药学相关技术要求（征求意见稿）.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/88437bf83c6d704e189af3a5b34c0010"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -2327,6 +2342,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -2932,6 +2952,11 @@ const KB_DATA = {
                     "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
                     "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -2995,6 +3020,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -4425,6 +4455,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -4898,6 +4933,16 @@ const KB_DATA = {
                     "建立起始物料质量标准与来料检验/放行规则",
                     "监控起始物料质量趋势，变更时评估对CQA影响"
                   ]
+                },
+                {
+                  "text": "注册申报资料eCTD发布、验证与传输管理",
+                  "guidance": "按NMPA第50号建立eCTD发布、生命周期操作、技术验证与网络传输SOP，确保2027-03-01后全面无纸化申报。",
+                  "detail": "对XML骨干、超链接、书签、样式表、PDF属性与文件大小进行预验证；建立申报资料版本控制、审计追踪和传输回执归档，超过30GB提前与CDE沟通。",
+                  "ref": {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
+                  }
                 }
               ],
               "quality_focus": [
@@ -4979,6 +5024,16 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《化学原料药登记主体变更申报资料要求》的通告（2026年第67号）",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b",
                     "path": "04_技术指导原则/CDE_指导原则/化学原料药登记主体变更申报资料要求2026年第67号.md"
+                  }
+                },
+                {
+                  "text": "eCTD网络提交与30GB传输阈值（NMPA 50号）",
+                  "guidance": "自2027-03-01全面实施网络传输提交药品注册申请、补充资料及关联审评辅料/药包材资料，未通过eCTD或电子申报验证的资料无法进入后续流程。",
+                  "detail": "注册申报资料原则上小于30GB；超过30GB须经CDE同意后采用光盘等适当形式。2027-02-28前鼓励网络提交但仍可选择纸质/光盘；2027-03-01起无需再单独提交注册核查光盘。",
+                  "ref": {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 }
               ],
@@ -5158,6 +5213,11 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《化学原料药登记主体变更申报资料要求》的通告（2026年第67号）",
                     "path": "04_技术指导原则/CDE_指导原则/化学原料药登记主体变更申报资料要求2026年第67号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -5200,6 +5260,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -5597,6 +5662,16 @@ const KB_DATA = {
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html",
                     "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md"
                   }
+                },
+                {
+                  "text": "API/FPP亚硝胺风险评估与LTL控制（WHO 2026更新）",
+                  "guidance": "WHO PQT/MED 2026-12-21更新政策：APIMF与FPP申报应提交亚硝胺风险评估，检出的应采用验证分析方法确认并控制至可接受摄入限。",
+                  "detail": "新增less-than-lifetime（LTL）概念实施建议；API制备或储存变更、制剂处方/工艺/包装变更均应重新评估亚硝胺风险。发现污染应立即通知PQT/MED、调查根因并实施缓解措施。",
+                  "ref": {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -5758,6 +5833,11 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《化学原料药登记主体变更申报资料要求》的通告（2026年第67号）",
                     "path": "04_技术指导原则/CDE_指导原则/化学原料药登记主体变更申报资料要求2026年第67号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c6e22e729fce326f48841748c0ce41b"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -5816,6 +5896,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -8074,6 +8159,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -8734,6 +8824,11 @@ const KB_DATA = {
                     "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
                     "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -9945,6 +10040,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -10340,6 +10440,11 @@ const KB_DATA = {
                     "title": "关于公开征求ICH《M13B：口服固体速释制剂的生物等效性：其他规格的生物等效性豁免》指导原则及问答文件实施建议和中文翻译稿意见的通知",
                     "path": "04_技术指导原则/ICH_转化/关于公开征求ICH M13B指导原则及问答文件实施建议和中文翻译稿意见的通知.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67"
+                  },
+                  {
+                    "title": "全身型重症肌无力治疗药物临床试验技术指导原则",
+                    "path": "04_技术指导原则/CDE_指导原则/全身型重症肌无力治疗药物临床试验技术指导原则.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/ca46864b950db395621eafbcbe27ee1b"
                   }
                 ]
               },
@@ -10673,6 +10778,11 @@ const KB_DATA = {
                     "title": "关于公开征求ICH《M13B：口服固体速释制剂的生物等效性：其他规格的生物等效性豁免》指导原则及问答文件实施建议和中文翻译稿意见的通知",
                     "path": "04_技术指导原则/ICH_转化/关于公开征求ICH M13B指导原则及问答文件实施建议和中文翻译稿意见的通知.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/1202aa99b8e0be25cc85e93a5d6cda67"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -10701,6 +10811,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -11159,6 +11274,11 @@ const KB_DATA = {
                     "title": "国家药监局关于发布《化学原料药登记主体变更管理规定》的公告（2026年第125号）",
                     "path": "03_部门规章/国家药监局关于发布化学原料药登记主体变更管理规定的公告2026年第125号.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261223182732136.html"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -11187,6 +11307,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -12674,6 +12799,16 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "FDA用于诊断或治疗食物过敏的在研过敏原产品CMC要求（草案）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA用于诊断或治疗食物过敏的在研过敏原产品CMC要求（草案）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -12840,6 +12975,16 @@ const KB_DATA = {
                     "评估并监测产品免疫原性风险",
                     "趋势异常时调查并联动可比性/变更评估"
                   ]
+                },
+                {
+                  "text": "全身型重症肌无力治疗药物临床试验设计（CDE 69号）",
+                  "guidance": "CDE 2026年第69号正式版，规范和指导全身型重症肌无力治疗药物临床试验，自发布施行。",
+                  "detail": "该指导原则为库内2026-08征求意见稿的正式版本。临床研发应结合gMG疾病机制、目标人群、既往治疗与生物制品/化药特点设计疗效和安全性评价；具体试验设计要求以CDE正式附件为准。",
+                  "ref": {
+                    "title": "全身型重症肌无力治疗药物临床试验技术指导原则",
+                    "path": "04_技术指导原则/CDE_指导原则/全身型重症肌无力治疗药物临床试验技术指导原则.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/ca46864b950db395621eafbcbe27ee1b"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -13126,6 +13271,16 @@ const KB_DATA = {
                     "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
                     "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
                     "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
+                  },
+                  {
+                    "title": "全身型重症肌无力治疗药物临床试验技术指导原则",
+                    "path": "04_技术指导原则/CDE_指导原则/全身型重症肌无力治疗药物临床试验技术指导原则.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/ca46864b950db395621eafbcbe27ee1b"
+                  },
+                  {
+                    "title": "轮状病毒疫苗临床试验技术指导原则",
+                    "path": "04_技术指导原则/CDE_指导原则/轮状病毒疫苗临床试验技术指导原则.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/d467b6b035f24f05bb77149f91ad110d"
                   }
                 ]
               },
@@ -13497,6 +13652,11 @@ const KB_DATA = {
                     "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
                     "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
                     "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -13539,6 +13699,16 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "FDA用于诊断或治疗食物过敏的在研过敏原产品CMC要求（草案）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA用于诊断或治疗食物过敏的在研过敏原产品CMC要求（草案）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -13800,6 +13970,11 @@ const KB_DATA = {
                     "title": "ICH Q5E: Comparability of Biotechnological Products",
                     "source": "ICH",
                     "url": "https://www.ich.org/"
+                  },
+                  {
+                    "title": "FDA降低输血传播疟疾风险指南（最终版）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA降低输血传播疟疾风险指南（最终版）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-0"
                   }
                 ]
               },
@@ -14092,6 +14267,16 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "轮状病毒疫苗临床试验技术指导原则",
+                    "path": "04_技术指导原则/CDE_指导原则/轮状病毒疫苗临床试验技术指导原则.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/d467b6b035f24f05bb77149f91ad110d"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -14155,6 +14340,16 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "FDA降低输血传播疟疾风险指南（最终版）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA降低输血传播疟疾风险指南（最终版）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-0"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -15991,6 +16186,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -16272,6 +16472,11 @@ const KB_DATA = {
                     "title": "FDA: Biological Product Deviation Reports",
                     "source": "FDA",
                     "url": "https://www.fda.gov/"
+                  },
+                  {
+                    "title": "FDA降低输血传播疟疾风险指南（最终版）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA降低输血传播疟疾风险指南（最终版）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-0"
                   }
                 ]
               },
@@ -16327,6 +16532,16 @@ const KB_DATA = {
                     "整合病毒灭活/去除步骤保证病毒安全",
                     "运行原料血浆管理SOP并对筛查数据做趋势分析"
                   ]
+                },
+                {
+                  "text": "疟原虫NAT筛查阳性产品处置流程",
+                  "guidance": "建立供血者筛查、NAT检测、阳性隔离、召回/追溯与重新资格判定联动流程。",
+                  "detail": "明确检测窗口期与复检规则、产品状态锁定、 consignee 通知、召回评估及监管报告路径，并定期更新Information Circular。",
+                  "ref": {
+                    "title": "FDA降低输血传播疟疾风险指南（最终版）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA降低输血传播疟疾风险指南（最终版）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-0"
+                  }
                 }
               ],
               "quality_focus": [
@@ -16387,6 +16602,16 @@ const KB_DATA = {
                     "评估计算机化系统对 E2D(R1) 数据要素的支持能力",
                     "按 116号公告时点（2027-06-01起应适用）完成体系切换"
                   ]
+                },
+                {
+                  "text": "输血传播疟疾供血者筛查与NAT（FDA最终指南）",
+                  "guidance": "FDA 2026-12最终指南建议使用FDA许可的疟原虫供血者筛查NAT，更新供血者问卷、暂缓、产品管理与标签建议。",
+                  "detail": "适用于全血及血液成分采集，不适用于Source Plasma。血液机构应建立 donor screening NAT、阳性结果产品隔离/召回、供血者暂缓与重新资格、标签与Information Circular更新流程；本指南为美国监管要求，作为国际合规参考。",
+                  "ref": {
+                    "title": "FDA降低输血传播疟疾风险指南（最终版）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA降低输血传播疟疾风险指南（最终版）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-0"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -16543,6 +16768,11 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -16597,6 +16827,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "FDA降低输血传播疟疾风险指南（最终版）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA降低输血传播疟疾风险指南（最终版）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-0"
                   }
                 ]
               },
@@ -17740,6 +17975,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "FDA用于诊断或治疗食物过敏的在研过敏原产品CMC要求（草案）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA用于诊断或治疗食物过敏的在研过敏原产品CMC要求（草案）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose"
                   }
                 ]
               },
@@ -17852,6 +18092,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "轮状病毒疫苗保护效力与肠套叠风险评价（CDE 70号）",
+                  "guidance": "CDE 2026年第70号正式版：以RVGE保护效力试验确证有效性，建议绝对保护效力点估计≥60%、95%置信区间下限≥40%，并持续监测肠套叠。",
+                  "detail": "确证性试验应为多中心随机对照研究，主要终点为任何严重程度RVGE，关键次要终点为重度RVGE；随访一般至第二个流行季结束且不少于2年。减毒活疫苗需设计排毒监测并鉴别野毒株与疫苗株；上市后按风险开展肠套叠与型别保护真实世界研究。",
+                  "ref": {
+                    "title": "轮状病毒疫苗临床试验技术指导原则",
+                    "path": "04_技术指导原则/CDE_指导原则/轮状病毒疫苗临床试验技术指导原则.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/d467b6b035f24f05bb77149f91ad110d"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -18039,6 +18289,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
                     "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
+                  },
+                  {
+                    "title": "轮状病毒疫苗临床试验技术指导原则",
+                    "path": "04_技术指导原则/CDE_指导原则/轮状病毒疫苗临床试验技术指导原则.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/d467b6b035f24f05bb77149f91ad110d"
                   }
                 ]
               },
@@ -18352,6 +18607,11 @@ const KB_DATA = {
                     "title": "国家药监局药审中心关于发布《流感病毒疫苗药学研究与评价技术指导原则》的通告（2026年第65号）",
                     "path": "04_技术指导原则/CDE_指导原则/流感病毒疫苗药学研究与评价技术指导原则2026年第65号.md",
                     "url": "https://www.cde.org.cn/main/news/viewInfoCommon/3c1e7295ce74b174978615baacfb99c0"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -18383,6 +18643,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "FDA用于诊断或治疗食物过敏的在研过敏原产品CMC要求（草案）",
+                    "path": "04_技术指导原则/国外指导原则参考/FDA用于诊断或治疗食物过敏的在研过敏原产品CMC要求（草案）.md",
+                    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemistry-manufacturing-and-controls-requirements-investigational-allergenic-products-used-diagnose"
                   }
                 ]
               },
@@ -18887,6 +19152,16 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "轮状病毒疫苗临床试验技术指导原则",
+                    "path": "04_技术指导原则/CDE_指导原则/轮状病毒疫苗临床试验技术指导原则.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/d467b6b035f24f05bb77149f91ad110d"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -20686,6 +20961,11 @@ const KB_DATA = {
                     "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
                     "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
                     "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -21196,6 +21476,11 @@ const KB_DATA = {
                     "title": "国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则（试行）的通知（国卫办科教发〔2026〕20号）",
                     "path": "03_部门规章/国家卫生健康委办公厅关于印发生物医学新技术临床转化应用技术评估和伦理评估工作规则试行的通知.md",
                     "url": "https://www.nhc.gov.cn/qjjys/c100016/202612/aa81cf90420546b2be0c762b9d72e5cc.shtml"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -22464,6 +22749,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -22597,6 +22887,16 @@ const KB_DATA = {
                     "依长期数据确定有效期与储存条件",
                     "上市后持续开展年度稳定性并纳入PQR"
                   ]
+                },
+                {
+                  "text": "慢阻肺中药新药“三结合”临床评价（征求意见）",
+                  "guidance": "CDE 2026-12-30征求意见稿，推动处方源自临床经验方、医疗机构中药制剂的中药新药按“三结合”证据体系研发。",
+                  "detail": "临床研究应契合中西医结合诊疗实际，疗效评价体现中医药特色，并将中医药理论、人用经验与临床试验证据相互支撑。征求意见稿尚未生效，不能替代正式版要求。",
+                  "ref": {
+                    "title": "中药新药用于慢性阻塞性肺疾病临床研究技术指导原则（征求意见稿）",
+                    "path": "04_技术指导原则/CDE_指导原则/中药新药用于慢性阻塞性肺疾病临床研究技术指导原则（征求意见稿）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/a4f59e408cbf1800ea68963c430a75da"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -22788,6 +23088,11 @@ const KB_DATA = {
                     "title": "国家药监局关于适用《E14/S7B：致QT/QTc间期延长及潜在致心律失常作用的临床与非临床评价问答》ICH指导原则问答文件的公告（2026年第123号）",
                     "path": "03_部门规章/国家药监局关于适用E14S7B致QTQTc间期延长及潜在致心律失常作用的临床与非临床评价问答ICH指导原则问答文件的公告（2026年第123号）.md",
                     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261217171830189.html"
+                  },
+                  {
+                    "title": "中药新药用于慢性阻塞性肺疾病临床研究技术指导原则（征求意见稿）",
+                    "path": "04_技术指导原则/CDE_指导原则/中药新药用于慢性阻塞性肺疾病临床研究技术指导原则（征求意见稿）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/a4f59e408cbf1800ea68963c430a75da"
                   }
                 ]
               },
@@ -23103,6 +23408,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -23127,6 +23437,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -23417,6 +23732,16 @@ const KB_DATA = {
                     "按法规履行注册变更申报（ICH Q12 PACMP/既定条件）",
                     "更新文件与质量标准，跟踪变更后批次趋势并闭环"
                   ]
+                },
+                {
+                  "text": "贴膏剂辅料/成型工艺变更研究矩阵",
+                  "guidance": "按征求意见稿提前建立辅料种类/用量/功能与成型工艺参数变更的研究矩阵。",
+                  "detail": "比较变更前后外观、黏附性、含量均匀度、释放度、稳定性与关键辅料残留；结合人用经验与必要的桥接研究评估疗效安全性影响。",
+                  "ref": {
+                    "title": "已上市中药贴膏剂辅料变更与成型工艺变更研究技术指导原则（征求意见稿）",
+                    "path": "04_技术指导原则/CDE_指导原则/已上市中药贴膏剂辅料变更与成型工艺变更研究技术指导原则（征求意见稿）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/d10463bd00b02f57b9e3db039d92340a"
+                  }
                 }
               ],
               "quality_focus": [
@@ -23501,6 +23826,16 @@ const KB_DATA = {
                     "评估计算机化系统对 E2D(R1) 数据要素的支持能力",
                     "按 116号公告时点（2027-06-01起应适用）完成体系切换"
                   ]
+                },
+                {
+                  "text": "中药贴膏剂辅料与成型工艺变更可比性（征求意见）",
+                  "guidance": "CDE 2026-12-28征求意见稿，细化已上市中药贴膏剂辅料变更与成型工艺变更的研究与评价。",
+                  "detail": "变更研究应围绕辅料功能、成型工艺参数、制剂质量属性、稳定性及疗效安全性影响开展，并与《已上市中药药学变更研究技术指导原则（试行）》衔接。征求意见稿尚未生效，正式发布前仅作研发准备参考。",
+                  "ref": {
+                    "title": "已上市中药贴膏剂辅料变更与成型工艺变更研究技术指导原则（征求意见稿）",
+                    "path": "04_技术指导原则/CDE_指导原则/已上市中药贴膏剂辅料变更与成型工艺变更研究技术指导原则（征求意见稿）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/d10463bd00b02f57b9e3db039d92340a"
+                  }
                 }
               ],
               "quality_mgmt": [
@@ -23715,6 +24050,16 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "已上市中药贴膏剂辅料变更与成型工艺变更研究技术指导原则（征求意见稿）",
+                    "path": "04_技术指导原则/CDE_指导原则/已上市中药贴膏剂辅料变更与成型工艺变更研究技术指导原则（征求意见稿）.md",
+                    "url": "https://www.cde.org.cn/main/news/viewInfoCommon/d10463bd00b02f57b9e3db039d92340a"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -23756,6 +24101,11 @@ const KB_DATA = {
                     "title": "FDA Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements (Draft Guidance, 2026-12)",
                     "path": "04_技术指导原则/国外指导原则参考/FDA原料药制剂稳定性考虑及标签声明草案2026.md",
                     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/stability-considerations-drug-substances-drug-products-and-associated-labeling-statements"
+                  },
+                  {
+                    "title": "WHO亚硝胺污染政策（2026年12月21日更新）",
+                    "path": "04_技术指导原则/国外指导原则参考/WHO亚硝胺污染政策（2026年12月21日更新）.md",
+                    "url": "https://extranet.who.int/prequal/news/updated-nitrosamines-contamination-policy"
                   }
                 ]
               },
@@ -25408,6 +25758,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -25907,6 +26262,11 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -27472,6 +27832,11 @@ const KB_DATA = {
                     "title": "ICH Q1：原料药和制剂的稳定性试验（Q1 Stability Testing of Drug Substances and Drug Products，Step 4 合并版）",
                     "path": "04_技术指导原则/ICH_转化/ICH-Q1原料药和制剂稳定性试验（Step4合并版2026）.md",
                     "url": "https://ich.org/wp-content/uploads/2026/11/ICH_Q1_Step4_FinalGuideline_2026_1711.pdf"
+                  },
+                  {
+                    "title": "国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）",
+                    "path": "03_部门规章/国家药监局关于全面实施网络提交药品注册申报资料的通告（2026年第50号）.md",
+                    "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261228154044104.html"
                   }
                 ]
               },
@@ -27934,6 +28299,11 @@ const KB_DATA = {
                     "title": "关于发布《关于与ICH E2D（R1）指导原则协同的信息文件》的通知",
                     "path": "04_技术指导原则/ICH_转化/关于与ICH E2D（R1）指导原则协同的信息文件（正式发布版）.md",
                     "url": "https://www.cdr-adr.org.cn/drug_1/ICHzd_1/ICH_E2B/202612/t20261218_51881.html"
+                  },
+                  {
+                    "title": "医疗机构短缺药品分类评估与应对管理标准（WS/T 917—2026）",
+                    "path": "03_部门规章/医疗机构短缺药品分类评估与应对管理标准（WS-T917-2026）.md",
+                    "url": "https://www.nhc.gov.cn/fzs/c100048/202612/c6b4bd3413b34c8db2b53060e28c7213.shtml"
                   }
                 ]
               },
@@ -29108,6 +29478,96 @@ const KB_DATA = {
           "基于风险的质量管理",
           "数据可靠性",
           "ICH"
+        ]
+      },
+      {
+        "term": "全身型重症肌无力临床试验指导原则（CDE 69号）",
+        "definition": "CDE 2026年第69号，2026-12-30发布并施行，为2026-08征求意见稿正式版，规范全身型重症肌无力治疗药物临床试验。",
+        "see": [
+          "GCP",
+          "临床研究",
+          "生物制品",
+          "化学药品"
+        ]
+      },
+      {
+        "term": "轮状病毒疫苗保护效力试验（CDE 70号）",
+        "definition": "CDE 2026年第70号，2026-12-30发布并施行；以RVGE保护效力试验确证有效性，建议绝对保护效力≥60%且95%CI下限≥40%，关注肠套叠与排毒风险。",
+        "see": [
+          "疫苗",
+          "临床试验",
+          "上市后研究",
+          "药物警戒"
+        ]
+      },
+      {
+        "term": "中药贴膏剂变更研究（征求意见）",
+        "definition": "CDE 2026-12-28征求意见，细化已上市中药贴膏剂辅料变更与成型工艺变更研究与评价，衔接已上市中药药学变更指导原则；尚未生效。",
+        "see": [
+          "中药制剂",
+          "上市后变更",
+          "工艺验证",
+          "质量控制"
+        ]
+      },
+      {
+        "term": "慢阻肺中药新药三结合临床评价（征求意见）",
+        "definition": "CDE 2026-12-30征求意见，面向临床经验方和医疗机构中药制剂，按中医药理论、人用经验和临床试验三结合证据体系开展慢阻肺临床研究；尚未生效。",
+        "see": [
+          "中药新药",
+          "慢阻肺",
+          "三结合",
+          "临床研究"
+        ]
+      },
+      {
+        "term": "药品注册申报全面网络提交（NMPA 50号）",
+        "definition": "NMPA 2026年第50号通告：2027-03-01起全面实施注册申请、补充资料及关联审评资料网络传输，原则上不再接收纸质/光盘；单次资料原则上小于30GB。",
+        "see": [
+          "eCTD",
+          "注册申报",
+          "上市申请",
+          "数据可靠性"
+        ]
+      },
+      {
+        "term": "医疗机构短缺药品分类评估（WS/T 917—2026）",
+        "definition": "NHC推荐性卫生行业标准，2027-06-01施行；从临床必需性、可替代性、短缺程度等维度评估，并规范库存、替代药品遴选与使用管理。",
+        "see": [
+          "短缺药品",
+          "供应保障",
+          "替代药品",
+          "上市后研究"
+        ]
+      },
+      {
+        "term": "在研过敏原产品CMC（FDA草案）",
+        "definition": "FDA CBER 2026-12-28草案（FDA-2026-D-15184），为食物过敏免疫治疗或体内诊断在研过敏原产品IND的CMC资料提供建议；不可实施。",
+        "see": [
+          "生物制品",
+          "CMC",
+          "IND",
+          "过敏原"
+        ]
+      },
+      {
+        "term": "输血传播疟疾防控（FDA最终指南）",
+        "definition": "FDA CBER 2026-12最终指南，建议对全血及血液成分使用FDA许可的疟原虫供血者筛查NAT，替代2022版；不适用于Source Plasma。",
+        "see": [
+          "血液制品",
+          "供血者筛查",
+          "NAT",
+          "上市后研究"
+        ]
+      },
+      {
+        "term": "WHO亚硝胺污染政策与LTL（2026更新）",
+        "definition": "WHO PQT/MED 2026-12-21更新，覆盖API/FPP亚硝胺风险评估、确认检测、可接受摄入限与less-than-lifetime实施；发现污染须立即通报、调查和整改。",
+        "see": [
+          "原料药",
+          "杂质控制",
+          "可接受摄入限",
+          "质量风险管理"
         ]
       }
     ]

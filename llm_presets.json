@@ -916,5 +916,38 @@
     ],
     "default_model": "auto:free",
     "custom": false
+  },
+  {
+    "id": "munito",
+    "name": "Munito AI（欧盟托管 · 免费档每日100万Token · 默认零留存）",
+    "base_url": "https://api.munito.ai/inference/v1",
+    "models": [
+      "deepseek-ai/deepseek-v4.1-flash-1214",
+      "zai-org/glm-5.3-flash",
+      "deepseek-ai/deepseek-v4.1-flash-1017"
+    ],
+    "default_model": "deepseek-ai/deepseek-v4.1-flash-1214",
+    "custom": false
+  },
+  {
+    "id": "unisound",
+    "name": "云知声 Token Hub（U Plan Free · 每周2500积分 · U2医疗/办公）",
+    "base_url": "https://maas-api.unisound.com/v1",
+    "models": [
+      "u2-flash",
+      "u2-med"
+    ],
+    "default_model": "u2-flash",
+    "custom": false
+  },
+  {
+    "id": "mancer",
+    "name": "Mancer（MythoLite免费 · 短文本轻量推理 · OpenAI兼容）",
+    "base_url": "https://neuro.mancer.tech/oai/v1",
+    "models": [
+      "mytholite"
+    ],
+    "default_model": "mytholite",
+    "custom": false
   }
 ]

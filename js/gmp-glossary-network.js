@@ -14,6 +14,15 @@ const CATS = {
 };
 
 const TERMS = [
+  {id:"mg69",t:"gMG临床69号",e:"2026-12",c:"reg",d:"CDE第69号正式版：全身型重症肌无力治疗药物临床试验技术指导原则。",r:["gcp","shengwu","ich"]},
+  {id:"rota70",t:"轮状病毒70号",e:"2026-12",c:"reg",d:"CDE第70号：RVGE保护效力试验、排毒与肠套叠风险、上市后型别监测。",r:["gcp","ich","ich"]},
+  {id:"plaster2026",t:"贴膏剂变更",e:"2026-12",c:"reg",d:"CDE征求意见：已上市中药贴膏剂辅料与成型工艺变更研究。",r:["ich","biangeng","gmp"]},
+  {id:"copdzy2026",t:"慢阻肺中药临床",e:"2026-12",c:"reg",d:"CDE征求意见：中药新药用于慢阻肺临床研究，三结合证据体系。",r:["ich","gcp","ich"]},
+  {id:"ectd50",t:"注册全面网报",e:"2026-12",c:"reg",d:"NMPA第50号：2027-03-01全面网络提交，eCTD验证、30GB阈值。",r:["ich","ich","ich"]},
+  {id:"shortage917",t:"短缺药品评估",e:"2026-12",c:"reg",d:"WS/T917—2026：临床必需性、可替代性、短缺程度与替代药品管理。",r:["ich","ich","qrm"]},
+  {id:"fdaallergen",t:"过敏原CMC草案",e:"2026-12",c:"reg",d:"FDA-2026-D-15184：在研食物过敏产品IND的CMC建议，草案不可实施。",r:["ich","shengwu","ich"]},
+  {id:"fdamalaria",t:"疟疾输血防控",e:"2026-12",c:"reg",d:"FDA最终指南：疟原虫供血者筛查NAT、产品管理与标签，替代2022版。",r:["ich","gmp","ich"]},
+  {id:"whonitro",t:"WHO亚硝胺LTL",e:"2026-12",c:"reg",d:"WHO 2026更新：API/FPP亚硝胺风险、AI限与less-than-lifetime实施。",r:["yuanliao","ich","qrm"]},
   {id:"api125",t:"原料药登记主体变更",e:"2026-12",c:"reg",d:"NMPA第125号+CDE第67号：受让方提补充申请、3批商业规模注册检验、20工作日审批、告知制剂MAH。",r:["yuanliao","biangeng","gmp","imp"]},
   {id:"itp68",t:"ITP创新药68号",e:"2026-12",c:"reg",d:"CDE第68号正式版：原发免疫性血小板减少症创新药临床研发指导原则。",r:["gcp","xuezhipin","shengwu"]},
   {id:"tumvac66",t:"肿瘤主动免疫66号",e:"2026-12",c:"reg",d:"CDE第66号：肿瘤主动免疫治疗产品非临床研究技术指导原则，与2023临床版配套。",r:["glp","shengwu","xibao"]},
